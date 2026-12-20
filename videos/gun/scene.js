@@ -461,7 +461,7 @@ const Y = BENCH + 0.2;
 const K = [
   [0, [0.13, Y - 0.03, 0.50], [-0.01, Y - 0.035, 0], 40],
   [E(0), [0.03, Y - 0.02, 0.52], [-0.01, Y - 0.035, 0], 40],
-  [L(1) + 0.05, [0.255, BENCH + 0.085, 0.38], [0.245, BENCH + 0.04, 0], 38, 'cut'],
+  [L(1) + 0.05, [0.245, BENCH + 0.085, 0.38], [0.235, BENCH + 0.04, 0], 38, 'cut'],
   [E(2), [0.27, BENCH + 0.085, 0.33], [0.28, BENCH + 0.05, 0], 38],
   [E(3), [0.31, BENCH + 0.07, 0.27], [0.30, BENCH + 0.05, 0], 38],
   [L(4) + 0.05, [-0.03, Y - 0.02, 0.33], [-0.035, Y - 0.025, 0], 40, 'cut'],
@@ -566,9 +566,9 @@ window.renderAt = function (t) {
   const fire = win(t, Wt(1, 'gunpowder.') + 0.3, Wt(2, 'pack'), 0.3) * heapOn;
   flames.visible = fire > 0.01;
   flames.children.forEach((f, i) => { if (f.isMesh) f.scale.set(1, (0.5 + 0.6 * Math.abs(Math.sin(t * (7 + i) + i))) * fire, 1); });
-  flameMs.forEach((m, i) => m.color.setRGB(2.2 * fire, (i % 2 ? 0.7 : 1.3) * fire, 0.15 * fire));
-  heapLight.intensity = 1.5 * fire * (0.8 + 0.2 * Math.sin(t * 23));
-  heap.material.emissiveIntensity = 2.5 * fire;
+  flameMs.forEach((m, i) => m.color.setRGB(0.9 * fire, (i % 2 ? 0.3 : 0.55) * fire, 0.06 * fire));
+  heapLight.intensity = 0.25 * fire * (0.8 + 0.2 * Math.sin(t * 23));
+  heap.material.emissiveIntensity = 0.8 * fire;
   // cut stays open while building, closes at the end to show the finished gun
   clipPlane.constant = lerp(0.0, 0.05, ramp(t, END - 1.6, END - 0.5));
   // highlights
