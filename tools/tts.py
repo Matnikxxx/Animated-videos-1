@@ -31,16 +31,18 @@ def eleven(text, out):
     return words
 
 
+# fenrir median F0 ~138 Hz, Mike ~154 Hz: lift ~1.9 semitones, brighten, normalise.
+MIKE_MATCH = ("rubberband=pitch=1.115:formant=preserved,highshelf=f=4000:g=3,"
+              "acompressor=threshold=-18dB:ratio=3,loudnorm=I=-16:TP=-1.5")
+
+
 def kokoro(text, out):
     import soundfile as sf
     from kokoro_onnx import Kokoro
     k = Kokoro(f"{MODELS}/kokoro-v1.0.onnx", f"{MODELS}/voices-v1.0.bin")
     a, sr = k.create(text, voice="am_fenrir", speed=1.08)
     sf.write(out + ".raw.wav", a, sr)
-    # fenrir median F0 ~138 Hz, Mike ~154 Hz: lift ~1.9 semitones, brighten, normalise.
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", out + ".raw.wav", "-af",
-                    "rubberband=pitch=1.115:formant=preserved,highshelf=f=4000:g=3,"
-                    "acompressor=threshold=-18dB:ratio=3,loudnorm=I=-16:TP=-1.5",
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", out + ".raw.wav", "-af", MIKE_MATCH,
                     "-ar", "44100", "-ac", "1", out], check=True)
     return None  # word timing comes from align()
 
