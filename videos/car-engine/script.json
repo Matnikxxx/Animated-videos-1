@@ -1,0 +1,19 @@
+{
+  "title": "How a Car Engine Works",
+  "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+  "speed": 1.15,
+  "gap": 0.3,
+  "lines": [
+    "At highway speed, your car's engine makes about a hundred little explosions every second.",
+    "Inside are four cylinders. In each one, a piston slides up and down.",
+    "Every piston repeats four steps. Step one, intake: the piston drops and sucks in air and fuel.",
+    "Step two, compression: the valves close, and the piston squeezes the mix into a tiny space.",
+    "Step three, power: the spark plug fires, the fuel burns, and hot gas slams the piston down.",
+    "Step four, exhaust: the piston rises and pushes the burnt gas out the exhaust pipe.",
+    "Each piston shoves a crankshaft, which turns that up and down motion into spinning.",
+    "The four cylinders take turns firing, so the crank gets a push every half turn.",
+    "That spin goes through the gearbox to the wheels, and your car moves.",
+    "Four simple steps, repeated thousands of times a minute. That's your engine."
+  ],
+  "highlight": ["hundred", "explosions", "four", "cylinders.", "piston", "intake:", "air", "fuel.", "compression:", "squeezes", "power:", "spark", "plug", "burns,", "slams", "exhaust:", "burnt", "crankshaft,", "spinning.", "turns", "firing,", "half", "turn.", "gearbox", "wheels,", "moves.", "steps,", "thousands", "engine."]
+}
