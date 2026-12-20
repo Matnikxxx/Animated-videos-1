@@ -7,15 +7,22 @@ Writes out.wav plus out.words.json (per-word start/end seconds) for centre-scree
 import json, os, subprocess, sys, base64, urllib.request
 
 MODELS = os.environ.get("KOKORO_DIR", "/tmp/claude-0/s/184413811886/scratchpad/models")
-MIKE_VOICE_ID = os.environ.get("MIKE_VOICE_ID", "")  # ElevenLabs voice id of "Mike"
+MIKE_VOICE_ID = os.environ.get("MIKE_VOICE_ID", "cBTYF7NiJbR8Bvmdeuse")  # "Mike - Animation, Explainers & Gaming"
+ELEVEN_SPEED = 1.0  # 0.7-1.2
+KEY_FILE = os.environ.get("ELEVEN_KEY_FILE", "/tmp/claude-0/s/184413811886/scratchpad/.eleven_key")  # never commit the key
 
 
-def eleven(text, out):
-    # Key is injected by the environment proxy as xi-api-key; a dummy value satisfies the header.
+def eleven_key():
+    return os.environ.get("ELEVEN_API_KEY") or (open(KEY_FILE).read().strip() if os.path.exists(KEY_FILE) else "")
+
+
+def eleven(text, out, prev="", nxt=""):
+    # prev/next text keep intonation continuous across separately generated lines
     req = urllib.request.Request(
         f"https://api.elevenlabs.io/v1/text-to-speech/{MIKE_VOICE_ID}/with-timestamps",
-        data=json.dumps({"text": text, "model_id": "eleven_multilingual_v2"}).encode(),
-        headers={"xi-api-key": "dummy", "Content-Type": "application/json"})
+        data=json.dumps({"text": text, "model_id": "eleven_multilingual_v2", "previous_text": prev, "next_text": nxt,
+                         "voice_settings": {"speed": ELEVEN_SPEED, "stability": 0.45, "similarity_boost": 0.8, "style": 0.3}}).encode(),
+        headers={"xi-api-key": eleven_key() or "dummy", "Content-Type": "application/json"})
     r = json.load(urllib.request.urlopen(req, timeout=120))
     open(out + ".mp3", "wb").write(base64.b64decode(r["audio_base64"]))
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", out + ".mp3", "-ar", "44100", "-ac", "1", out], check=True)
@@ -50,7 +57,7 @@ def kokoro(text, out):
 if __name__ == "__main__":
     text, out = sys.argv[1], sys.argv[2]
     words = None
-    if MIKE_VOICE_ID:
+    if eleven_key():
         try: words = eleven(text, out)
         except Exception as e: print("ElevenLabs failed, using Kokoro fallback:", e, file=sys.stderr)
     if words is None:

@@ -463,13 +463,16 @@ const aByp = anchor(engine, 1.12, -1.4, -0.3), aCore = anchor(engine, 0.55, -0.7
 label('BYPASS AIR', aByp, Wt(3, 'around') - 0.1, E(4), 'blue', 230);
 label('CORE', aCore, Wt(3, 'core.'), E(3) + 0.2, 'white');
 label('COMPRESSOR', aComp, Wt(5, 'rows'), E(5));
-badge('×40<small>PRESSURE</small>', Wt(5, 'forty'), E(5) + 0.1, 260);
+badge('×40<small>SQUEEZED UP TO</small>', Wt(5, 'forty'), E(5) + 0.1, 380);
 label('FUEL', aFuel, Wt(6, 'fuel'), Wt(6, 'heating'), 'blue', 560);
 label('COMBUSTOR', aComb, Wt(6, 'combustor,'), E(6), 'red', 260);
-badge('1,500°C+<small>FLAME TEMPERATURE</small>', Wt(6, 'fifteen'), E(6) + 0.1, 260);
+badge('1,500°C+<small>HOTTER THAN LAVA</small>', Wt(6, 'fifteen'), E(6) + 0.1, 380);
 label('TURBINE', aTurb, Wt(7, 'turbine,'), E(7));
-label('SHAFTS', aShaft, Wt(8, 'Shafts'), E(8), 'blue', 330);
+label('SHAFT', aShaft, Wt(8, 'Shafts'), E(8), 'blue', 330);
 label('NOZZLE', aNoz, Wt(9, 'nozzle.'), Wt(9, 'Air'));
+// the four steps, so viewers can follow where they are
+const step = (n, w, a, b) => badge(`<span class="st">STEP ${n} OF 4</span>${w}`, a, b, 120);
+step(1, 'SUCK', L(3), E(4) + 0.1); step(2, 'SQUEEZE', L(5), E(5) + 0.1); step(3, 'BANG', L(6), E(6) + 0.1); step(4, 'BLOW', L(7), E(9) + 0.1);
 const aAir = anchor(scene, -5.4, 1.35, 1.0), aThrust = anchor(scene, 0.6, 4.9, 0);
 label('AIR BACK', aAir, Wt(9, 'Air'), E(9) + 0.2, 'red', 150);
 label('PLANE FORWARD', aThrust, Wt(9, 'plane'), E(9) + 0.2, '', 120);

@@ -8,7 +8,7 @@
 **Recommended:** How a Jet Engine Actually Works (3D Breakdown)
 
 ## Description
-A big jet engine swallows over a tonne of air every second. So where does it all go?
+A jet engine gulps over a tonne of air every second. So where does it all go?
 
 This 3D cutaway follows the air through a modern turbofan. It passes the giant fan, then the compressor, the combustor, the turbine and the nozzle. You'll see why most of the thrust comes from air that never enters the core. You'll also see how the engine keeps powering itself through its shafts.
 
@@ -23,17 +23,17 @@ Suck. Squeeze. Bang. Blow. ✈️
 how a jet engine works, jet engine explained, turbofan engine, jet engine animation, jet engine 3d, how planes fly, bypass air, jet engine compressor, combustor, turbine, suck squeeze bang blow, aviation explained, engineering animation, newton's third law
 
 ## Final script (narration)
-A big jet engine can swallow over a tonne of air, every single second.
-So what does it do with all of it?
-Inside are five key parts: the fan, the compressor, the combustor, the turbine, and the nozzle.
-It starts with the fan. Its giant blades pull air in, and most of it flows around the core.
-This bypass air makes most of the thrust in a modern airliner.
-The rest enters the core, where rows of spinning blades squeeze it to about forty times outside pressure.
-In the combustor, fuel is sprayed in and burned, heating the air to over fifteen hundred degrees.
-The hot gas expands and blasts through the turbine, spinning it like a windmill.
-Shafts connect the turbine to the fan and compressor, so the engine keeps powering itself.
-Then the gas shoots out of the nozzle. Air is pushed back, so the plane is pushed forward.
-Pilots sum it up in four words: suck, squeeze, bang, blow.
+A jet engine gulps over a tonne of air every single second.
+So where does all that air go?
+There are five main parts: the fan, the compressor, the combustor, the turbine, and the nozzle.
+First, the fan. Its huge blades suck air in, and most of that air flows around the middle part, the core.
+This outside air is called bypass air, and it makes most of the push.
+The rest goes into the core. Rows of spinning blades squeeze it really hard, up to forty times.
+Next, the combustor. Fuel is sprayed in and burned, heating the air to over fifteen hundred degrees.
+The hot gas rushes out and spins the turbine, like wind spinning a windmill.
+Shafts connect the turbine to the fan, so the engine keeps itself spinning.
+Finally, the hot gas blasts out of the nozzle. Air goes back, so the plane goes forward.
+Remember it in four words: suck, squeeze, bang, blow.
 
 ## Research sources
 - NASA Glenn, Beginner's Guide to Aeronautics: Turbofan Engine. Covers fan, core and bypass ratio, and that thrust comes from both the fan and the core. https://www.grc.nasa.gov/www/k-12/airplane/aturbf.html
@@ -48,5 +48,6 @@ Pilots sum it up in four words: suck, squeeze, bang, blow.
 ## Production notes
 - 3D: Three.js, rendered frame by frame in headless Chromium on the CPU. Every engine part is modelled procedurally.
 - Environment: Poly Haven `hangar_interior` HDRI (CC0) with a projected ground, a Poly Haven `concrete_floor_worn_001` floor (CC0), and 3D props (engine stand, stairs, tool cart, cones).
-- Voice: Kokoro TTS voice `am_fenrir`, pitch-matched to the "Mike" reference. This is a stand-in until an ElevenLabs key is set up.
+- Voice: ElevenLabs "Liam" (premade voice, free plan) at 1.15x speed, with exact word timestamps for captions. The "Mike" library voice needs a paid ElevenLabs plan to use through the API.
+- Simpler version: plainer script and on-screen STEP 1–4 badges (SUCK / SQUEEZE / BANG / BLOW).
 - Music and SFX: synthesised from scratch in `audio.py`. No third-party audio, so no licensing issues.

@@ -5,13 +5,14 @@ usage: narrate.py script.json outdir
 script.json: {"lines": ["sentence", ...], "gap": 0.28}
 Writes outdir/voice.wav (44.1 kHz mono) and outdir/words.json:
   [{"w": word, "s": start, "e": end, "line": i}, ...] and line starts/ends.
-Kokoro gives no timestamps: words are placed between the detected pauses by phoneme count.
+ElevenLabs (Mike) returns exact timestamps. Kokoro fallback has none: words are placed between the detected pauses by phoneme count.
 Good to ~0.1 s, enough for captions.
 """
 import json, subprocess, sys, os
 import numpy as np, soundfile as sf
 sys.path.insert(0, os.path.dirname(__file__))
-from tts import MODELS, MIKE_MATCH
+import tts
+from tts import MODELS, MIKE_MATCH, eleven, eleven_key
 from kokoro_onnx import Kokoro
 from kokoro_onnx.tokenizer import Tokenizer
 TOK = Tokenizer()
@@ -73,21 +74,34 @@ def word_times(a, sr, toks):
 def main(script, outdir):
     cfg = json.load(open(script))
     gap = cfg.get("gap", 0.28)
-    k = Kokoro(f"{MODELS}/kokoro-v1.0.onnx", f"{MODELS}/voices-v1.0.bin")
+    if cfg.get("voice_id"): tts.MIKE_VOICE_ID = cfg["voice_id"]  # per-video ElevenLabs voice
+    tts.ELEVEN_SPEED = cfg.get("speed", 1.0)
+    use_eleven = bool(eleven_key())  # ElevenLabs Mike with exact timestamps, else Kokoro estimate
+    k = None if use_eleven else Kokoro(f"{MODELS}/kokoro-v1.0.onnx", f"{MODELS}/voices-v1.0.bin")
     chunks, words, lines, t = [], [], [], 0.0
-    for li, line in enumerate(cfg["lines"]):
-        a, sr = k.create(line, voice=VOICE, speed=SPEED)
-        s0 = speech_start(a, sr)
-        a = a[int(s0 * sr): int(speech_len(a, sr) * sr) + int(0.05 * sr)]
-        toks = line.split()
-        for w, (ws, we) in zip(toks, word_times(a, sr, toks)):
+    L = cfg["lines"]
+    for li, line in enumerate(L):
+        if use_eleven:
+            tmp = os.path.join(outdir, f"line{li:02d}.wav")
+            ws_ = eleven(line, tmp, L[li - 1] if li else "", L[li + 1] if li + 1 < len(L) else "")
+            a, sr = sf.read(tmp, dtype="float32")
+            s0, e0 = max(0.0, ws_[0]["s"] - 0.03), min(len(a) / sr, ws_[-1]["e"] + 0.08)
+            a = a[int(s0 * sr): int(e0 * sr)]
+            assert [w["w"] for w in ws_] == line.split(), f"word mismatch in line {li}"
+            times = [(w["s"] - s0, w["e"] - s0) for w in ws_]
+        else:
+            a, sr = k.create(line, voice=VOICE, speed=SPEED)
+            s0 = speech_start(a, sr)
+            a = a[int(s0 * sr): int(speech_len(a, sr) * sr) + int(0.05 * sr)]
+            times = word_times(a, sr, line.split())
+        for w, (ws, we) in zip(line.split(), times):
             words.append({"w": w, "s": round(t + ws, 3), "e": round(t + we, 3), "line": li})
         lines.append({"s": round(t, 3), "e": round(t + len(a) / sr, 3), "text": line})
         chunks += [a, np.zeros(int(gap * sr), dtype=a.dtype)]
         t += len(a) / sr + gap
     raw = os.path.join(outdir, "voice_raw.wav")
     sf.write(raw, np.concatenate(chunks), sr)
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-af", MIKE_MATCH, "-ar", "44100", "-ac", "1",
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-af", "loudnorm=I=-16:TP=-1.5" if use_eleven else MIKE_MATCH, "-ar", "44100", "-ac", "1",
                     os.path.join(outdir, "voice.wav")], check=True)
     assert all(w["e"] > w["s"] for w in words), "non-increasing word timing"
     json.dump({"words": words, "lines": lines, "duration": round(t, 3)}, open(os.path.join(outdir, "words.json"), "w"), indent=1)

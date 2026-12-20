@@ -1,17 +1,20 @@
 {
- "gap": 0.28,
+ "gap": 0.3,
+ "speed": 1.15,
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "voice_name": "ElevenLabs Liam (free plan; Mike needs a paid plan)",
  "lines": [
-  "A big jet engine can swallow over a tonne of air, every single second.",
-  "So what does it do with all of it?",
-  "Inside are five key parts: the fan, the compressor, the combustor, the turbine, and the nozzle.",
-  "It starts with the fan. Its giant blades pull air in, and most of it flows around the core.",
-  "This bypass air makes most of the thrust in a modern airliner.",
-  "The rest enters the core, where rows of spinning blades squeeze it to about forty times outside pressure.",
-  "In the combustor, fuel is sprayed in and burned, heating the air to over fifteen hundred degrees.",
-  "The hot gas expands and blasts through the turbine, spinning it like a windmill.",
-  "Shafts connect the turbine to the fan and compressor, so the engine keeps powering itself.",
-  "Then the gas shoots out of the nozzle. Air is pushed back, so the plane is pushed forward.",
-  "Pilots sum it up in four words: suck, squeeze, bang, blow."
+  "A jet engine gulps over a tonne of air every single second.",
+  "So where does all that air go?",
+  "There are five main parts: the fan, the compressor, the combustor, the turbine, and the nozzle.",
+  "First, the fan. Its huge blades suck air in, and most of that air flows around the middle part, the core.",
+  "This outside air is called bypass air, and it makes most of the push.",
+  "The rest goes into the core. Rows of spinning blades squeeze it really hard, up to forty times.",
+  "Next, the combustor. Fuel is sprayed in and burned, heating the air to over fifteen hundred degrees.",
+  "The hot gas rushes out and spins the turbine, like wind spinning a windmill.",
+  "Shafts connect the turbine to the fan, so the engine keeps itself spinning.",
+  "Finally, the hot gas blasts out of the nozzle. Air goes back, so the plane goes forward.",
+  "Remember it in four words: suck, squeeze, bang, blow."
  ],
- "highlight": ["tonne", "air,", "second.", "five", "fan,", "compressor,", "combustor,", "turbine,", "nozzle.", "fan.", "around", "core.", "bypass", "thrust", "core,", "squeeze", "forty", "fuel", "burned,", "fifteen", "hundred", "degrees.", "turbine,", "windmill.", "Shafts", "itself.", "nozzle.", "back,", "forward.", "suck,", "squeeze,", "bang,", "blow."]
+ "highlight": ["tonne", "air", "second.", "five", "fan,", "compressor,", "combustor,", "turbine,", "nozzle.", "fan.", "suck", "around", "core.", "bypass", "push.", "core.", "squeeze", "forty", "combustor.", "fuel", "burned,", "fifteen", "hundred", "degrees.", "turbine,", "windmill.", "shafts", "spinning.", "nozzle.", "back,", "forward.", "suck,", "squeeze,", "bang,", "blow."]
 }
