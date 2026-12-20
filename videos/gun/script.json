@@ -1,0 +1,19 @@
+{
+ "gap": 0.3,
+ "speed": 1.15,
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "voice_name": "ElevenLabs Liam (free plan)",
+ "lines": [
+  "Let's build a gun from scratch, one problem at a time.",
+  "Problem one: how do you throw a bullet super fast? Gunpowder.",
+  "But loose powder just burns. So we pack it in a brass case, sealed by the bullet.",
+  "Problem two: how do we light it? A primer, a tiny cap that sparks when hit.",
+  "Something has to hit it. That's the striker, a spring-loaded pin, released by the trigger.",
+  "Problem three: the blast goes everywhere. A strong barrel points all that gas one way.",
+  "Spiral grooves inside, called rifling, spin the bullet so it flies straight.",
+  "Problem four: reloading by hand is slow. So the kick shoves the slide back, and it throws out the empty case.",
+  "A spring pushes it forward again, grabbing a new round from the magazine.",
+  "Put it all together, and every pull of the trigger does it all again, in a split second."
+ ],
+ "highlight": ["build", "scratch,", "problem", "one:", "fast?", "gunpowder.", "burns.", "brass", "case,", "bullet.", "two:", "light", "primer,", "sparks", "hit.", "striker,", "spring-loaded", "trigger.", "three:", "everywhere.", "barrel", "gas", "way.", "rifling,", "spin", "straight.", "four:", "slow.", "kick", "slide", "empty", "case.", "spring", "forward", "new", "round", "magazine.", "together,", "trigger", "split", "second."]
+}
