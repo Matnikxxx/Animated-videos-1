@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>What if every man disappeared</title>
+<style>
+@font-face { font-family: G; src: url(/assets/fonts/EBGaramond.ttf); font-weight: 400 800; }
+@font-face { font-family: G; src: url(/assets/fonts/EBGaramond-Italic.ttf); font-style: italic; font-weight: 400 800; }
+html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+canvas { display: block; }
+#ui { position: absolute; inset: 0; pointer-events: none; font-family: G, serif; color: #fff; }
+.sh { text-shadow: 0 2px 16px rgba(0,0,0,.75), 0 0 34px rgba(0,0,0,.45), 0 0 3px rgba(0,0,0,.8); }
+#title { position: absolute; left: 90px; right: 90px; top: 330px; text-align: center; font-size: 76px; line-height: 1.12; font-weight: 500; }
+#counter { position: absolute; left: 70px; top: 905px; }
+#counter .lab { font-size: 30px; letter-spacing: 5px; font-weight: 700; }
+#counter .num { font-size: 84px; line-height: 1.0; margin-top: 4px; font-weight: 500; font-variant-numeric: lining-nums tabular-nums; }
+#counter .sub { font-size: 25px; letter-spacing: 4px; font-weight: 600; opacity: .8; margin-top: 10px; }
+#cap { position: absolute; left: 60px; right: 60px; top: 1270px; text-align: center; font-size: 50px; font-style: italic; font-weight: 500; }
+#flash { position: absolute; inset: 0; background: #fff; opacity: 0; }
+#dark { position: absolute; inset: 0; background: #0b0b0d; opacity: 0; }
+#end { position: absolute; inset: 0; background: #0e0f14; opacity: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+#end .t { font-size: 72px; font-weight: 500; text-align: center; padding: 0 110px; line-height: 1.12; }
+#end .f { margin-top: 46px; font-size: 25px; letter-spacing: 4px; line-height: 1.7; text-align: center; padding: 0 150px; opacity: .75; font-weight: 600; }
+</style>
+<script type="importmap">{ "imports": { "three": "/node_modules/three/build/three.module.js", "three/addons/": "/node_modules/three/examples/jsm/" } }</script>
+</head><body>
+<div id="ui">
+  <div id="flash"></div>
+  <div id="dark"></div>
+  <div id="title" class="sh">What if every man on Earth disappeared?</div>
+  <div id="counter" class="sh"><div class="lab"></div><div class="num"></div><div class="sub"></div></div>
+  <div id="cap" class="sh"></div>
+  <div id="end"><div class="t">What if every man on Earth disappeared?</div><div class="f">OVER 98% OF SAILORS AND<br>80% OF ENERGY WORKERS ARE MEN.<br><br>THANK THE MEN IN YOUR LIFE.</div></div>
+</div>
+<style>#ui,#title,#counter,#cap,#flash,#dark,#end{display:none!important}</style><script>window.THUMB=true</script><script type="module" src="scene.js"></script></body></html>
