@@ -200,6 +200,35 @@ mesh(boxG(0.16, 0.24, 0.16), new THREE.MeshPhysicalMaterial({ color: 0xffffff, t
 const flame = mesh(new THREE.SphereGeometry(0.03, 10, 8), glow(0xffb050, 4), lantern, 0, 0.1, 0, false); flame.scale.y = 1.6;
 const lanternL = new THREE.PointLight(0xffa040, 6, 10, 1.8); lanternL.position.set(0, 0.2, 0); lantern.add(lanternL);
 
+// ---- thumbnail-only hero shot (window.THUMB): a woman dissolving into light beside a man reaching for her ----
+if (window.THUMB) {
+  renderer.localClippingEnabled = true;
+  const man = person({ skin: SKIN[2], top: 0x2f4b7c, legs: 0x22252b, hair: 0x1c1612 }); man.position.set(-0.5, 0, 10); man.rotation.y = 1.15; city.add(man);
+  man.userData.arms[1].rotation.x = -1.35; man.userData.arms[1].rotation.z = 0.25; man.userData.head.rotation.y = 0.15;
+  const her = person({ skin: SKIN[1], top: 0xb5343b, legs: 0xb5343b, hair: 0x3a2618 }); her.position.set(0.45, 0, 10); her.rotation.y = -1.0; city.add(her);
+  const hm = std(0x3a2618, { roughness: 0.85 });
+  mesh(new THREE.CapsuleGeometry(0.1, 0.32, 4, 12), hm, her.userData.head, 0, -0.18, -0.06).scale.set(1.15, 1, 0.8);
+  mesh(new THREE.ConeGeometry(0.34, 0.75, 20, 1, true), std(0xb5343b, { side: THREE.DoubleSide }), her, 0, 0.72, 0);
+  her.updateMatrixWorld(true);
+  const n = new THREE.Vector3(-0.5, -1, 0).normalize(), c = 1.38; // keep y < 1.38 - 0.5x (woman-local)
+  const plane = new THREE.Plane(n, c).applyMatrix4(her.matrixWorld);
+  her.traverse(o => { if (o.isMesh) { o.material = o.material.clone(); o.material.clippingPlanes = [plane]; o.material.side = THREE.DoubleSide; } });
+  const NP = 1800, dust = new THREE.InstancedMesh(new THREE.SphereGeometry(0.008, 6, 5), new THREE.MeshBasicMaterial({ color: new THREE.Color(1.5, 1.15, 0.7), toneMapped: false }), NP);
+  const o = new THREE.Object3D(); let k = 0;
+  while (k < NP) {
+    const x = (rand() - 0.5) * 0.5, y = 1.0 + rand() * 0.85, z = (rand() - 0.5) * 0.26;
+    const cut = c - 0.5 * x; if (y < cut - 0.03) continue;                 // only the missing part
+    if (y > 1.47 && (Math.abs(x) > 0.13 || Math.abs(z) > 0.13)) continue;  // head silhouette
+    if (y <= 1.47 && Math.abs(x) > 0.25) continue;
+    const d = Math.pow(rand(), 1.1) * 1.4, onEdge = Math.abs(y - cut) < 0.06;
+    o.position.set(x + d * 0.55 + (rand() - 0.5) * d * 0.4, y + d * 0.55 + (rand() - 0.5) * d * 0.3, z + d * 0.6 + (rand() - 0.5) * d * 0.3);
+    o.scale.setScalar((onEdge ? 1.4 : 1) * (1.3 - Math.min(1, d) * 0.8) * (0.5 + rand()));
+    o.updateMatrix(); dust.setMatrixAt(k++, o.matrix);
+  }
+  her.add(dust);
+  const halo = new THREE.PointLight(0xffc27a, 1.2, 4, 1.6); halo.position.set(0.2, 1.5, 0.3); her.add(halo);
+}
+
 // ===== 2. hospital corridor =====
 const hosp = newSet('hospital', 1000, 0x10090a, [0x1a0d0e, 0.02]);
 {
@@ -547,6 +576,7 @@ window.renderAt = function (t) {
     flames.forEach((f, j) => { f.scale.y = 0.7 + 0.5 * Math.abs(Math.sin(t * (6 + j) + j)); }); fireL.intensity = 22 * (0.85 + 0.15 * Math.sin(t * 17));
     cam('ruins', L2([3.5, 2.6, 8], [2.4, 2.0, 6], smooth(k)), [0, 0.9, 0], 45); }
 
+  if (window.CAM) { const [p, q, f] = window.CAM, ox = sets[setKey].g.position.x; camera.position.set(p[0] + ox, p[1], p[2]); camera.lookAt(q[0] + ox, q[1], q[2]); camera.fov = f || 45; camera.updateProjectionMatrix(); } // stills/thumbnail override
   composer.render();
   updateUI(t);
 };
