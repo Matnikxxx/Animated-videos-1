@@ -1,0 +1,13 @@
+{
+  "_": "shot cuts and story beats as [line, word, offset_s, nth]; read by scene.js and audio.py",
+  "cuts": [[0,"In",0],[1,"And",-0.1],[2,"Most",-0.1],[2,"But",-0.1],[3,"Then",-0.1],[3,"His",-0.1],[3,"giant",-0.1],
+           [4,"Nobody",-0.1],[4,"Everyone",-0.1],[5,"So",-0.1],[5,"held",-0.1],[6,"But",-0.1],[6,"Jake",-0.1],[7,"So",-0.1],[7,"He",-0.1],
+           [8,"For",-0.1],[8,"Then",-0.1],[9,"Someone",-0.1],[9,"But",-0.1],[10,"So",-0.1],[11,"He",-0.1],[11,"expecting",-0.1],[11,"But",-0.1],
+           [12,"Jake",-0.1],[12,"whispered",-0.1],[13,"And",-0.1],[14,"The",-0.1],[15,"The",-0.1],[16,"When",-0.1],[16,"every",-0.1],
+           [17,"You're",-0.1],[17,"You're",-0.1,1],[17,"You",-0.1],[18,"The",-0.1],[18,"until",-0.1],[19,"Sam",-0.1],[20,"Jake",-0.1],[20,"I'm",-0.1],[21,"And",-0.1]],
+  "beats": {"cloudPop": [0,"cloud",0], "kind": [1,"kind",0], "thunder": [3,"thunderstorm",0], "umb": [5,"umbrella",0], "around": [6,"around",0],
+            "drawing": [7,"drawing",0], "sun": [8,"sun",0], "back": [8,"back",0], "peek": [11,"peeked",0], "alone": [11,"alone",0],
+            "useless": [12,"useless",0], "nobody": [12,"Nobody",0], "l1": [13,"every",0], "l2": [13,"lightning",0], "l3": [13,"cracked",0],
+            "meanest": [14,"meanest",0], "wasJake": [14,"Jake",0,1], "funny": [17,"funny",0], "soccer": [17,"soccer",0], "sit": [17,"sit",0],
+            "s1": [18,"smaller",0], "s2": [18,"smaller",0,1], "tiny": [18,"tiny",0], "now": [19,"now",0], "cool": [20,"cool",0], "rainbow": [21,"rainbow",0]}
+}

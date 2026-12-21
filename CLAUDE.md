@@ -30,9 +30,11 @@ Finished files go in `output/`.
   - Every story is an "In this town, …" video. The narration's first words are "In this town," followed by the town's one strange rule (e.g. "In this town, every lie makes you shrink one inch.").
   - The rule drives the whole story. Show an "IN THIS TOWN..." badge over the opening shot. The recommended title starts "In This Town, …".
   - 70–140 s long and told in the first or third person.
-  - Hook in the first 2 s. A twist about every 15–20 s. End on a payoff or cliffhanger.
+  - Hook in the first 2 s. A twist about every 15–20 s.
+  - Every video is one complete story that ends on a payoff. No series, no "part 2", no "follow for part two" and no cliffhanger endings. Do not continue an earlier story.
   - Examples of the genre: rich town vs poor town; footprints that glow to show who is lying; a town where everyone's name sets their price.
-- **Voice:** ElevenLabs "Liam" (`TX3LPaxmHKxFdv7VOQHJ`, free premade), speed 1.1. The user chose Liam for all future story videos; the first one, liar-town, stays with Matilda.
+- **Voice (until the ElevenLabs free allowance resets on 20 Jan 2027):** Kokoro "am_puck" (set `"engine": "kokoro", "kokoro_voice": "am_puck", "kokoro_speed": 1.0` in script.json). The user chose it.
+- **Voice (normally):** ElevenLabs "Liam" (`TX3LPaxmHKxFdv7VOQHJ`, free premade), speed 1.1. The user chose Liam for all future story videos; the first one, liar-town, stays with Matilda.
 - **Captions:** `tools/captions_word.py`, one word at a time, yellow with a thick black outline, pop-in, centre-low (y≈1240).
 - **Pacing:**
   - Cut every 2–4 s. Bright, saturated day scenes or moody blue/red night scenes.

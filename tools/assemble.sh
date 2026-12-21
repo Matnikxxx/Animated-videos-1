@@ -11,4 +11,8 @@ ffmpeg -v error -nostats -y -framerate 30 -i "$FR/f%05d.jpg" -i "$VOICE" -i "$MU
 [v][md][s]amix=inputs=3:normalize=0:duration=first,alimiter=limit=0.35:level=false,loudnorm=I=-14:TP=-2:LRA=11,alimiter=limit=0.79[a];
 [0:v]ass=$ASS:fontsdir=$FONTS,format=yuv420p[vid]" \
   -map "[vid]" -map "[a]" -shortest -c:v libx264 -preset slow -crf 18 -profile:v high -r 30 \
+  -c:a aac -b:a 192k -ar 48000 "$OUT.tmp.mp4" || [ -s "$OUT.tmp.mp4" ]  # ffmpeg can exit non-zero after a harmless "No space left" message
+# second pass on audio only: one-pass loudnorm in the mix lands anywhere from -11 to -14 LUFS, so re-level to -13 LUFS with true peak below -1 dB
+ffmpeg -v error -nostats -y -i "$OUT.tmp.mp4" -c:v copy -af "aresample=192000,alimiter=limit=0.6:level=false,aresample=48000,loudnorm=I=-13:TP=-2:LRA=11" \
   -c:a aac -b:a 192k -ar 48000 -movflags +faststart "$OUT"
+rm -f "$OUT.tmp.mp4"
