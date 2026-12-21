@@ -18,7 +18,7 @@ In this town, every lie you tell makes you one inch shorter. Leo never told a si
 ## Search keywords
 what if lies made you shrink, story animation, what if story, liar town, honest kid story, plot twist short, animated story short, blocky animation story
 
-## Final script (narration, voice: Adam)
+## Final script (narration, voice: Matilda)
 In this town, every time you tell a lie, you shrink by one inch.
 That's why honest people are tall, and liars are tiny.
 Leo was the tallest kid in school, because he had never told a single lie.
@@ -41,5 +41,5 @@ Why did Leo's best friend lie? Was he secretly working for the tiny mayor?
 
 ## Production notes
 - An original fictional story. The blocky characters, town, music and sound effects are all made in code (`../blocky-stories/kit.js`, `audio.py`). There are no third-party assets, logos or game footage.
-- Voice: ElevenLabs "Adam" (free premade voice).
+- Voice: ElevenLabs "Matilda" (free premade voice).
 - Captions: one word at a time, yellow (`tools/captions_word.py`). Font: Montserrat ExtraBold (SIL OFL).
