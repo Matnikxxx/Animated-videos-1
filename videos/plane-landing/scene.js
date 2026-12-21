@@ -126,21 +126,23 @@ asphaltTex.repeat.set(3120 / 24, 45 / 24);
 const ground = new THREE.Mesh(new THREE.PlaneGeometry(40000, 40000).rotateX(-Math.PI / 2), new THREE.MeshStandardMaterial({ map: grassTex, roughness: 1 }));
 ground.receiveShadow = true; scene.add(ground);
 function box(w, h, d, m, x, y, z, parent = scene, shadow = false) { const o = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), m); o.position.set(x, y, z); o.receiveShadow = true; o.castShadow = shadow; parent.add(o); return o; }
-const rwM = new THREE.MeshStandardMaterial({ map: asphaltTex, roughness: 0.85, color: 0xb0b0b0 });
+// ground layers sit millimetres apart: polygonOffset (depth-scaled) stops them z-fighting in far shots
+const layer = (m, k) => Object.assign(m, { polygonOffset: true, polygonOffsetFactor: -k, polygonOffsetUnits: -4 * k });
+const rwM = layer(new THREE.MeshStandardMaterial({ map: asphaltTex, roughness: 0.85, color: 0xb0b0b0 }), 2);
 box(3120, 0.1, 45, rwM, 1500, 0.0, 0);
-box(3400, 0.06, 120, new THREE.MeshStandardMaterial({ color: 0x8d9a74, roughness: 1 }), 1500, -0.02, 0); // mown strip
-const paint = new THREE.MeshStandardMaterial({ color: 0xf2f2ee, roughness: 0.7 });
+box(3400, 0.04, 120, layer(new THREE.MeshStandardMaterial({ map: grassTex.clone(), color: 0xe4eed8, roughness: 1 }), 1), 1500, 0.0, 0).material.map.repeat.set(3400 / 25, 120 / 25); // mown strip
+const paint = layer(new THREE.MeshStandardMaterial({ color: 0xf2f2ee, roughness: 0.7 }), 3);
 for (let i = 0; i < 8; i++) for (const s of [-1, 1]) box(30, 0.02, 1.8, paint, 21, 0.06, s * (3 + i * 2.4));
 for (let x = 110; x < 2950; x += 50) box(30, 0.02, 0.9, paint, x + 15, 0.06, 0);
 for (const s of [-1, 1]) box(3080, 0.02, 0.9, paint, 1520, 0.06, s * 21.6);
 for (const s of [-1, 1]) box(55, 0.02, 9, paint, 400, 0.06, s * 7.5);
 for (const x of [150, 300, 550, 700, 850]) for (const s of [-1, 1]) for (let k = 0; k < (x < 500 ? 3 : 2); k++) box(22, 0.02, 1.8, paint, x + 11, 0.06, s * (5 + k * 2.6));
 { const num = canvasTex(256, 256, (g) => { g.fillStyle = '#000'; g.fillRect(0, 0, 256, 256); g.fillStyle = '#fff'; g.font = 'bold 200px sans-serif'; g.textAlign = 'center'; g.fillText('09', 128, 200); }, 1);
-  const m = new THREE.Mesh(new THREE.PlaneGeometry(18, 18), new THREE.MeshStandardMaterial({ alphaMap: num, transparent: true, color: 0xf2f2ee, roughness: 0.7, depthWrite: false }));
-  m.rotation.set(-Math.PI / 2, 0, -Math.PI / 2); m.position.set(58, 0.07, 0); scene.add(m); }
+  const m = new THREE.Mesh(new THREE.PlaneGeometry(18, 18), layer(new THREE.MeshStandardMaterial({ alphaMap: num, transparent: true, color: 0xf2f2ee, roughness: 0.7, depthWrite: false }), 4));
+  m.rotation.set(-Math.PI / 2, 0, -Math.PI / 2); m.position.set(58, 0.075, 0); scene.add(m); }
 // tyre marks in the touchdown zone
 { const tm = canvasTex(512, 64, (g, w, h) => { g.clearRect(0, 0, w, h); for (let i = 0; i < 60; i++) { g.fillStyle = `rgba(20,20,20,${0.05 + rand() * 0.12})`; const x = rand() * w; g.fillRect(x, 8 + rand() * 6, 40 + rand() * 200, 4 + rand() * 6); g.fillRect(x, 44 + rand() * 6, 40 + rand() * 200, 4 + rand() * 6); } }, 1);
-  for (const s of [-1, 1]) { const m = new THREE.Mesh(new THREE.PlaneGeometry(420, 8).rotateX(-Math.PI / 2), new THREE.MeshStandardMaterial({ map: tm, transparent: true, depthWrite: false, roughness: 0.9 })); m.position.set(560, 0.065, s * 3.6); scene.add(m); } }
+  for (const s of [-1, 1]) { const m = new THREE.Mesh(new THREE.PlaneGeometry(420, 8).rotateX(-Math.PI / 2), layer(new THREE.MeshStandardMaterial({ map: tm, transparent: true, depthWrite: false, roughness: 0.9 }), 4)); m.position.set(560, 0.065, s * 3.6); scene.add(m); } }
 // lights: runway edges, approach lights, PAPI
 const lightM = new THREE.MeshBasicMaterial({ color: new THREE.Color(2, 1.9, 1.6) });
 const edge = new THREE.InstancedMesh(new THREE.CylinderGeometry(0.15, 0.2, 0.4, 8), lightM, 220); let ne = 0; const _o = new THREE.Object3D();
@@ -154,7 +156,7 @@ appr.count = na; poleM.count = np; scene.add(appr, poleM);
 for (let k = 0; k < 4; k++) { const m = new THREE.MeshBasicMaterial({ color: k < 2 ? new THREE.Color(3, 2.9, 2.6) : new THREE.Color(3, 0.15, 0.1) });
   box(1.2, 0.8, 0.8, new THREE.MeshStandardMaterial({ color: 0x333333 }), 340, 0.4, -32 - k * 9); box(0.3, 0.3, 0.3, m, 340.6, 0.55, -32 - k * 9); }
 // taxiway, terminal, tower, hangars, trees, hills
-box(12, 0.06, 360, rwM, 1700, 0.0, 200); box(2200, 0.06, 20, rwM, 1500, 0.0, 380);
+box(12, 0.06, 360, rwM, 1700, 0.01, 200); box(2200, 0.06, 20, rwM, 1500, 0.01, 380);
 box(900, 4, 160, new THREE.MeshStandardMaterial({ color: 0x9da4a8, roughness: 0.8 }), 1500, 2, 520, scene, true);
 { const glass = canvasTex(256, 64, (g, w, h) => { g.fillStyle = '#29404f'; g.fillRect(0, 0, w, h); g.fillStyle = '#5d7f94'; for (let x = 0; x < w; x += 16) g.fillRect(x, 0, 10, h); }, 1); glass.repeat.set(40, 1);
   box(800, 18, 60, new THREE.MeshStandardMaterial({ map: glass, roughness: 0.2, metalness: 0.6 }), 1500, 11, 500, scene, true); }
