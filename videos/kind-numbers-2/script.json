@@ -24,6 +24,6 @@
   "Follow for part three."
  ],
  "engine": "kokoro",
- "kokoro_voice": "am_liam",
- "kokoro_speed": 1.1
+ "kokoro_voice": "am_puck",
+ "kokoro_speed": 1.0
 }
