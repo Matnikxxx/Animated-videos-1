@@ -11,3 +11,8 @@ canvas { display: block; }
 .badge.red { color: #ff3b3b; } .badge.yel { color: #ffe433; } .badge.grn { color: #4dff6a; }
 #fade { position: absolute; inset: 0; background: #000; opacity: 0; }
 #flash { position: absolute; inset: 0; background: #fff; opacity: 0; }
+.num { position: absolute; transform-origin: 50% 100%; white-space: nowrap; color: #fff; font-size: 78px; line-height: 1;
+  -webkit-text-stroke: 4px #111; paint-order: stroke fill; text-shadow: 0 6px 0 #111, 0 0 24px rgba(255,255,255,.35); }
+.num.gold { color: #ffd84a; text-shadow: 0 6px 0 #111, 0 0 40px rgba(255,200,40,.9); }
+.num.grey { color: #9aa0a6; } .num.red { color: #ff3030; text-shadow: 0 6px 0 #111, 0 0 30px rgba(255,0,0,.8); }
+#tint { position: absolute; inset: 0; background: #ff2a1a; mix-blend-mode: multiply; opacity: 0; }
