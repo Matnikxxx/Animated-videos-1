@@ -13,6 +13,18 @@ Finished files go in `output/`.
 5. Assemble with `bash tools/assemble.sh frames voice music sfx captions.ass <fontsdir> out.mp4`. The "No space left" message it prints is harmless.
 6. Verify the result: ffprobe, a full decode, loudness of about −13 LUFS with true peak under 0, and a contact sheet.
 
+## Visual quality bar (all channels, every new video)
+The user finds the old videos dull. Every new video must look like a short movie, not a few props on a flat ground.
+Reference frames from the user's examples are in `docs/style-refs/` (ex1: channel 1, ex2–ex5: channel 3).
+- **Rich, open-world settings.** Every shot has a lot going on: streets, water (rivers, pools, sea), modern and varied houses, shops with signs, palms and trees, cars, string lights, street furniture, distant skyline or mountains. No empty grass plane or bare floor.
+- **Background life.** Other people walk, talk, ride or work in the background of most shots.
+- **Unique characters.** Each character has their own outfit (hats, hoodies, jackets, turbans, vests, logos, accessories) and hairstyle. No palette-swapped clones.
+- **Lighting.** Vibrant, saturated colour. Golden hour, sunsets, or night scenes with lit windows, lamps, glow and bloom. Use depth of field and atmospheric fog for depth.
+- **Fresh build per video.** Do not copy an earlier video's sets and models and only change the words. Shared helpers are fine, but every video gets new locations, new models and new camera work.
+- **Channel 1:** semi-realistic. Put the mechanism inside a real environment (street, houses, water, sky) like ex1. Cutaways are welcome.
+- **Channel 2:** realistic-looking places and people, different for every video.
+- **Channel 3:** blocky characters with more detail and realism (shading, textured clothes, accessories) and lively towns like ex2–ex5.
+
 ## Channel 1: narrated "how it works" explainers
 - Voice: Liam, speed 1.12.
 - Style: semi-realistic 3D CGI.
