@@ -1,0 +1,20 @@
+{
+  "title": "How a Submarine Stays Underwater",
+  "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+  "speed": 1.12,
+  "gap": 0.3,
+  "lines": [
+    "A submarine weighs thousands of tons, yet it can float, sink, or hover wherever it wants.",
+    "The secret is that water pushes up on everything in it, with a force equal to the weight of the water it moves aside.",
+    "So a submarine floats when it is lighter than the water it displaces.",
+    "Inside its hull are huge ballast tanks. To dive, vents open, and seawater floods in.",
+    "Now the sub is heavier than the water it displaces, so it sinks.",
+    "Smaller trim tanks pump water in or out until it weighs exactly the same as that water. Now it hovers.",
+    "Fins called dive planes tilt it up or down as it moves, like wings on an airplane.",
+    "A thick steel pressure hull holds back the sea, which squeezes harder with every metre deeper.",
+    "To surface, compressed air blasts the water out of the ballast tanks, and up it goes.",
+    "With a nuclear reactor, and machines that make oxygen from seawater, it can stay down for months.",
+    "Heavier to sink, lighter to rise. That's how a submarine stays underwater."
+  ],
+  "highlight": ["thousands", "tons,", "float,", "sink,", "hover", "pushes", "up", "weight", "lighter", "ballast", "tanks.", "seawater", "floods", "heavier", "sinks.", "trim", "exactly", "hovers.", "dive", "planes", "tilt", "wings", "pressure", "hull", "squeezes", "compressed", "air", "blasts", "up", "nuclear", "reactor,", "oxygen", "months.", "Heavier", "lighter", "rise.", "underwater."]
+}
