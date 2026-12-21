@@ -8,7 +8,7 @@ ffmpeg -v error -nostats -y -framerate 30 -i "$FR/f%05d.jpg" -i "$VOICE" -i "$MU
 [2:a]volume=0.30[m];
 [m][key]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=350[md];
 [3:a]volume=0.45[s];
-[v][md][s]amix=inputs=3:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11,alimiter=limit=0.89[a];
+[v][md][s]amix=inputs=3:normalize=0:duration=first,alimiter=limit=0.35:level=false,loudnorm=I=-14:TP=-1.5:LRA=11,alimiter=limit=0.89[a];
 [0:v]ass=$ASS:fontsdir=$FONTS,format=yuv420p[vid]" \
   -map "[vid]" -map "[a]" -shortest -c:v libx264 -preset slow -crf 18 -profile:v high -r 30 \
   -c:a aac -b:a 192k -ar 48000 -movflags +faststart "$OUT"
