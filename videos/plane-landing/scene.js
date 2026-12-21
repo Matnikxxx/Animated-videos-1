@@ -78,7 +78,7 @@ function heightAt(t) { // main wheel bottom above the runway
 const pitchAt = t => (t < T.flare ? 2.5 : t < T.td ? lerp(2.5, 5.5, ramp(t, T.flare, T.td - 0.3)) : lerp(5.5, 0, ramp(t, T.td + 1.9, T.td + 4.6))) * DEG;
 
 // ---------- renderer ----------
-const renderer = new THREE.WebGLRenderer({ antialias: false, preserveDrawingBuffer: true });
+const renderer = new THREE.WebGLRenderer({ antialias: false, preserveDrawingBuffer: true, logarithmicDepthBuffer: true }) // log depth: runway/grass layers are cm apart, seen from km away;
 renderer.setPixelRatio(1); renderer.setSize(W, H);
 renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 0.95;
 renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
@@ -115,7 +115,7 @@ scene.add(new THREE.HemisphereLight(0xcfe3ff, 0x5a6a4a, 0.7));
 // ---------- textures ----------
 function canvasTex(w, h, draw, rep = 1, srgb = true) { const c = document.createElement('canvas'); c.width = w; c.height = h; draw(c.getContext('2d'), w, h);
   const t = new THREE.CanvasTexture(c); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(rep, rep); if (srgb) t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 16; return t; }
-const grassTex = canvasTex(512, 512, (g, w, h) => { g.fillStyle = '#6f8a4a'; g.fillRect(0, 0, w, h);
+const grassTex = canvasTex(512, 512, (g, w, h) => { g.fillStyle = '#6f8a4a'; g.fillRect(0, 0, w, h); g.filter = 'blur(1.5px)';
   for (let i = 0; i < 9000; i++) { const v = rand(); g.fillStyle = `rgba(${60 + v * 70 | 0},${90 + v * 70 | 0},${40 + v * 30 | 0},0.35)`; g.fillRect(rand() * w, rand() * h, 1 + rand() * 6, 1 + rand() * 6); } });
 grassTex.repeat.set(1600, 1600);
 const asphaltTex = canvasTex(512, 512, (g, w, h) => { g.fillStyle = '#4a4c4f'; g.fillRect(0, 0, w, h);
@@ -123,14 +123,14 @@ const asphaltTex = canvasTex(512, 512, (g, w, h) => { g.fillStyle = '#4a4c4f'; g
 asphaltTex.repeat.set(3120 / 24, 45 / 24);
 
 // ---------- airfield ----------
-const ground = new THREE.Mesh(new THREE.PlaneGeometry(40000, 40000).rotateX(-Math.PI / 2), new THREE.MeshStandardMaterial({ map: grassTex, roughness: 1 }));
+const ground = new THREE.Mesh(new THREE.PlaneGeometry(40000, 40000, 200, 200).rotateX(-Math.PI / 2).translate(0, -0.3, 0), new THREE.MeshStandardMaterial({ map: grassTex, roughness: 1 }));
 ground.receiveShadow = true; scene.add(ground);
 function box(w, h, d, m, x, y, z, parent = scene, shadow = false) { const o = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), m); o.position.set(x, y, z); o.receiveShadow = true; o.castShadow = shadow; parent.add(o); return o; }
 // ground layers sit millimetres apart: polygonOffset (depth-scaled) stops them z-fighting in far shots
 const layer = (m, k) => Object.assign(m, { polygonOffset: true, polygonOffsetFactor: -k, polygonOffsetUnits: -4 * k });
 const rwM = layer(new THREE.MeshStandardMaterial({ map: asphaltTex, roughness: 0.85, color: 0xb0b0b0 }), 2);
-box(3120, 0.1, 45, rwM, 1500, 0.0, 0);
-box(3400, 0.04, 120, layer(new THREE.MeshStandardMaterial({ map: grassTex.clone(), color: 0xe4eed8, roughness: 1 }), 1), 1500, 0.0, 0).material.map.repeat.set(3400 / 25, 120 / 25); // mown strip
+const rw = box(3120, 0.6, 45, rwM, 1500, -0.25, 0); // top at 0.05; sits deep so the far grass plane never pokes through
+box(3400, 0.4, 120, layer(new THREE.MeshStandardMaterial({ map: grassTex.clone(), color: 0xe4eed8, roughness: 1 }), 1), 1500, -0.18, 0).material.map.repeat.set(3400 / 25, 120 / 25); // mown strip
 const paint = layer(new THREE.MeshStandardMaterial({ color: 0xf2f2ee, roughness: 0.7 }), 3);
 for (let i = 0; i < 8; i++) for (const s of [-1, 1]) box(30, 0.02, 1.8, paint, 21, 0.06, s * (3 + i * 2.4));
 for (let x = 110; x < 2950; x += 50) box(30, 0.02, 0.9, paint, x + 15, 0.06, 0);
@@ -156,7 +156,7 @@ appr.count = na; poleM.count = np; scene.add(appr, poleM);
 for (let k = 0; k < 4; k++) { const m = new THREE.MeshBasicMaterial({ color: k < 2 ? new THREE.Color(3, 2.9, 2.6) : new THREE.Color(3, 0.15, 0.1) });
   box(1.2, 0.8, 0.8, new THREE.MeshStandardMaterial({ color: 0x333333 }), 340, 0.4, -32 - k * 9); box(0.3, 0.3, 0.3, m, 340.6, 0.55, -32 - k * 9); }
 // taxiway, terminal, tower, hangars, trees, hills
-box(12, 0.06, 360, rwM, 1700, 0.01, 200); box(2200, 0.06, 20, rwM, 1500, 0.01, 380);
+box(12, 0.5, 360, rwM, 1700, -0.21, 200); box(2200, 0.5, 20, rwM, 1500, -0.21, 380);
 box(900, 4, 160, new THREE.MeshStandardMaterial({ color: 0x9da4a8, roughness: 0.8 }), 1500, 2, 520, scene, true);
 { const glass = canvasTex(256, 64, (g, w, h) => { g.fillStyle = '#29404f'; g.fillRect(0, 0, w, h); g.fillStyle = '#5d7f94'; for (let x = 0; x < w; x += 16) g.fillRect(x, 0, 10, h); }, 1); glass.repeat.set(40, 1);
   box(800, 18, 60, new THREE.MeshStandardMaterial({ map: glass, roughness: 0.2, metalness: 0.6 }), 1500, 11, 500, scene, true); }
@@ -486,6 +486,6 @@ window.renderAt = function (t) {
   updateUI(t);
 };
 window.END = END;
-window.__s = { pivot, plane, camera, T, tab, tabAt, heightAt, S_TD };
+window.__s = { scene, ground, rw, pivot, plane, camera, T, tab, tabAt, heightAt, S_TD };
 window.renderAt(0);
 window.ready = true;
