@@ -76,7 +76,7 @@ def main(script, outdir):
     gap = cfg.get("gap", 0.28)
     if cfg.get("voice_id"): tts.MIKE_VOICE_ID = cfg["voice_id"]  # per-video ElevenLabs voice
     tts.ELEVEN_SPEED = cfg.get("speed", 1.0)
-    use_eleven = bool(eleven_key())  # ElevenLabs Mike with exact timestamps, else Kokoro estimate
+    use_eleven = cfg.get("engine") != "kokoro" and bool(eleven_key())  # ElevenLabs Mike with exact timestamps, else Kokoro estimate
     k = None if use_eleven else Kokoro(f"{MODELS}/kokoro-v1.0.onnx", f"{MODELS}/voices-v1.0.bin")
     chunks, words, lines, t = [], [], [], 0.0
     L = cfg["lines"]
@@ -90,7 +90,7 @@ def main(script, outdir):
             assert [w["w"] for w in ws_] == line.split(), f"word mismatch in line {li}"
             times = [(w["s"] - s0, w["e"] - s0) for w in ws_]
         else:
-            a, sr = k.create(line, voice=VOICE, speed=SPEED)
+            a, sr = k.create(line, voice=cfg.get("kokoro_voice", VOICE), speed=cfg.get("kokoro_speed", SPEED))
             s0 = speech_start(a, sr)
             a = a[int(s0 * sr): int(speech_len(a, sr) * sr) + int(0.05 * sr)]
             times = word_times(a, sr, line.split())
