@@ -8,7 +8,7 @@ import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
 import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
 import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
 
-const W = 1080, H = 1920;
+const [W, H] = window.SIZE || [1080, 1920];
 // ---------- timeline ----------
 const S = { // scene start times (s)
   crowd: 0, vanish: 10.5, hospital: 19, nursery: 30, school: 41, port: 52, kitchen: 63, lab: 75, ruins: 87, snow: 99, out: 113, end: 119, END: 127,
@@ -522,6 +522,7 @@ window.renderAt = function (t) {
     for (const p of crowd) {
       let sc = p.s * (isSnow ? 0 : 1);
       if (p.woman && t >= p.gone) sc *= 1 - clamp((t - p.gone) / 0.25);
+      if (window.THUMB && Math.abs(p.x) < 3.5 && p.z > 7) sc = 0; // clear the hero shot's foreground
       const bob = Math.abs(Math.sin(t * 5 + p.ph)) * 0.08 * (p.cheer && t < S.vanish ? 1 : 0.2);
       _o.position.set(p.x, bob, p.z); _o.rotation.set(0, p.ry + Math.PI, 0); _o.scale.setScalar(sc); _o.updateMatrix();
       for (const k of ['legs', 'torso', 'head', 'hair']) IM[k].setMatrixAt(i, _o.matrix);
