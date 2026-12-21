@@ -232,3 +232,29 @@ export function shots(camera, list, getTarget) {
     camera.position.set(p[0] + d[0] * u, p[1] + d[1] * u, p[2] + d[2] * u); camera.lookAt(g[0], g[1], g[2]);
     camera.fov = s.fov || 40; camera.updateProjectionMatrix(); return k; };
 }
+
+// flat sign with text (canvas texture); returns mesh facing +z
+export function sign(text, w = 6, h = 1.5, bg = '#1e3a8a', fg = '#ffffff', font = 'bold 120px sans-serif') {
+  const t = canvasTex(1024, Math.round(1024 * h / w), (g, cw, ch) => { g.fillStyle = bg; g.fillRect(0, 0, cw, ch); g.fillStyle = fg; g.font = font;
+    g.textAlign = 'center'; g.textBaseline = 'middle'; let f = parseInt(font.match(/(\d+)px/)[1]);
+    while (g.measureText(text).width > cw * 0.9 && f > 20) { f -= 4; g.font = font.replace(/\d+px/, f + 'px'); } g.fillText(text, cw / 2, ch / 2); });
+  const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshStandardMaterial({ map: t, roughness: 0.6 })); return m;
+}
+export { canvasTex };
+
+// screen-space overlays: speech bubbles over 3D anchors, and centre badges. Needs #ui div and the CSS in story.css.
+export function overlays(camera) {
+  const ui = document.getElementById('ui'), items = [], v = new THREE.Vector3();
+  const bubble = (html, obj, t0, t1, lift = 0.6) => { const el = document.createElement('div'); el.className = 'bub'; el.innerHTML = html; ui.appendChild(el); items.push({ el, obj, t0, t1, lift, kind: 'b' }); };
+  const badge = (html, t0, t1, y = 330, cls = '') => { const el = document.createElement('div'); el.className = 'badge ' + cls; el.innerHTML = html; ui.appendChild(el); items.push({ el, t0, t1, y, kind: 'g' }); };
+  const update = t => { for (const it of items) {
+    const on = t >= it.t0 && t < it.t1; it.el.style.display = on ? 'block' : 'none'; if (!on) continue;
+    const a = clamp((t - it.t0) / 0.18), pop = a < 1 ? 0.4 + 0.75 * a - 0.15 * Math.sin(a * Math.PI) : 1 + 0.03 * Math.sin((t - it.t0) * 5);
+    const f = clamp((it.t1 - t) / 0.12);
+    if (it.kind === 'b') { it.obj.getWorldPosition(v); v.y += it.lift; v.project(camera);
+      if (v.z > 1) { it.el.style.display = 'none'; continue; }
+      const x = clamp((v.x * 0.5 + 0.5) * W, 250, W - 250), y = clamp((-v.y * 0.5 + 0.5) * H, 260, H - 700);
+      it.el.style.left = x + 'px'; it.el.style.top = y + 'px'; it.el.style.transform = `translate(-50%,-100%) scale(${pop * f})`; }
+    else { it.el.style.top = it.y + 'px'; it.el.style.transform = `translateX(-50%) scale(${pop * f}) rotate(-3deg)`; } } };
+  return { bubble, badge, update };
+}
