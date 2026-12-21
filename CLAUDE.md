@@ -27,7 +27,8 @@ Finished files go in `output/`.
   - Original blocky toy-figure characters and towns, built with `videos/blocky-stories/kit.js`.
   - Do not use Roblox logos, its name on screen, its assets or its sounds. "Roblox" is only the user's name for the genre.
 - **Story:**
-  - Make up a random, gripping "what if" or "a kid who…" premise.
+  - Every story is an "In this town, …" video. The narration's first words are "In this town," followed by the town's one strange rule (e.g. "In this town, every lie makes you shrink one inch.").
+  - The rule drives the whole story. Show an "IN THIS TOWN..." badge over the opening shot. The recommended title starts "In This Town, …".
   - 70–140 s long and told in the first or third person.
   - Hook in the first 2 s. A twist about every 15–20 s. End on a payoff or cliffhanger.
   - Examples of the genre: rich town vs poor town; footprints that glow to show who is lying; a town where everyone's name sets their price.

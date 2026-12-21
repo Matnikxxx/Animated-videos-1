@@ -93,11 +93,12 @@ function updateNums(t) {
 }
 
 // ---------- overlays ----------
-O.badge('WHAT ARE<br>THESE NUMBERS?', B.pop1 + 0.2, CUT[2], 300, 'yel');
+O.badge('IN THIS TOWN...', 0.05, CUT[1], 300, 'yel');
+O.badge('BUT WHAT DO<br>THEY MEAN?', B.pop1 + 0.2, CUT[2], 300, 'yel');
 O.badge('ONLY 12?!', B.twelve + 0.1, E(2) + 0.2, 300, 'red');
 O.badge('$ MONEY? $', B.money, CUT[8], 300, 'grn');
 O.badge('ONLY 3?!', B.three + 0.1, E(4) + 0.2, 300, 'red');
-O.bubble('You can see<br>them too?', oldman.head, Wt(7, 'You'), E(7) + 0.2, 1.3);
+O.bubble('Nobody ever<br>asks.', oldman.head, Wt(7, 'Nobody'), E(7) + 0.2, 1.0);
 O.badge('= KIND THINGS<small>THEY HAVE EVER DONE</small>', B.kind, E(8) + 0.2, 300, 'yel');
 O.badge('+1', B.plus1, B.plus1 + 1.1, 300, 'grn'); O.badge('+1', B.plus2, B.plus2 + 1.1, 300, 'grn'); O.badge('+1', B.nOne, B.nOne + 1.1, 300, 'grn');
 O.bubble("I'm sorry about<br>everything.", max.head, B.sorry - 0.2, CUT[25] + 0.6, 1.3);
@@ -150,7 +151,7 @@ function story(t, k) {
   const redMorning = k >= 28;
   // Max: where he is in each shot
   let mp = 'idle', mf = 'smile', pos = [0, 0, -4.6], ry = 0;
-  if (k === 0 || k === 28 || k === 32) { pos = [0, 0, -4.6]; mf = k === 0 ? (t < B.see ? 'sleep' : 'shocked') : k === 28 ? (t < Wt(14, 'woke') ? 'sleep' : 'shocked') : 'scared'; mp = mf === 'sleep' ? 'idle' : 'shocked'; }
+  if (k === 0 || k === 28 || k === 32) { pos = [0, 0, -4.6]; mf = k === 0 ? (t < B.see ? 'smile' : 'happy') : k === 28 ? (t < Wt(14, 'woke') ? 'sleep' : 'shocked') : 'scared'; mp = mf === 'sleep' ? 'idle' : k === 0 ? 'wave' : 'shocked'; }
   else if (k <= 4 || k === 29) { pos = [0.5, 0, -1.5]; mf = redMorning ? 'scared' : 'shocked'; mp = 'shocked'; }
   else if (k <= 7) { pos = [203.5, 0, 9.5]; ry = k === 7 ? 0.4 : -2.14; mf = k === 7 ? 'smug' : 'shocked'; mp = k === 7 ? 'think' : 'idle'; }
   else if (k === 8) { const u = clamp((t - CUT[8]) / (CUT[9] - CUT[8])); pos = [lerp(CX - 9, CX - 4, u), 0, 4]; ry = P / 2; mp = 'walk'; mf = 'happy'; }

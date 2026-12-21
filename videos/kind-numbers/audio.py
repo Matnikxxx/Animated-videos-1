@@ -142,7 +142,7 @@ hb = np.zeros(int(4.5 * SR))  # heartbeat under the ending
 for at in np.arange(0, 4, 0.75):
     for o in (0, 0.18): k = int((at + o) * SR); m = int(0.15 * SR); tt = np.arange(m) / SR; hb[k:k + m] += np.sin(2 * np.pi * 50 * tt) * np.exp(-tt / 0.05)
 place(hb, B["nothing"] + 0.3, 0.6)
-for at in (Wt(7, "You"), Wt(16, "Follow")): place(pop(), at, 0.3)
+for at in (Wt(7, "Nobody"), Wt(16, "Follow")): place(pop(), at, 0.3)
 sfx = nrm(sfx)
 
 st = lambda x: np.stack([x, x], 1)

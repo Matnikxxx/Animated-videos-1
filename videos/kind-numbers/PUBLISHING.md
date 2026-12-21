@@ -1,32 +1,32 @@
-# The Numbers Above Everyone's Head — blocky story Short (channel 3)
+# In This Town, Everyone Has a Number Above Their Head — blocky story Short (channel 3)
 
 ## Titles
-1. He Could See a Number Above Everyone's Head…
-2. The Lonely Old Man Had the Biggest Number in Town
-3. What If You Could See How Kind Everyone Is?
+1. In This Town, Everyone Has a Number Above Their Head 😳
+2. In This Town, the Lonely Old Man Had the Biggest Number
+3. In This Town, Your Number Shows How Kind You Are
 
-**Recommended:** He Could See a Number Above Everyone's Head…
+**Recommended:** In This Town, Everyone Has a Number Above Their Head 😳
 
 ## Description
-One morning, Max woke up and saw a number floating above everyone's head. He thought it meant money… until he met an old man in the park with 100,000. Wait for the ending 👀 Part 2?
+In this town, everyone has a number floating above their head. Everyone thought it meant money… until Max met an old man in the park with 100,000. Wait for the ending 👀 Part 2?
 
-#whatif #story #animation #shorts #storytime #kindness #plottwist #3danimation #fyp #viral
+#inthistown #whatif #story #animation #shorts #storytime #kindness #plottwist #3danimation #fyp #viral
 
 ## Hashtags
-#whatif #story #animation #shorts #storytime #kindness #plottwist #3danimation #fyp #viral
+#inthistown #whatif #story #animation #shorts #storytime #kindness #plottwist #3danimation #fyp #viral
 
 ## Search keywords
-what if you could see numbers above heads, kindness story animation, what if story, plot twist short, animated story short, blocky animation story, number above head
+in this town, in this town story, number above head story, kindness story animation, what if story, plot twist short, animated story short, blocky animation story, number above head
 
 ## Final script (narration, voice: Liam)
-One morning, Max woke up and saw a number floating above everyone's head.
-His mom had four thousand. The mailman had nine thousand. And his grumpy neighbor had zero.
+In this town, everyone has a number floating above their head.
+Max's mom had four thousand. The mailman had nine thousand. And his grumpy neighbor had zero.
 At school, the most popular girl only had twelve.
-Max thought the numbers meant money. So he went looking for the richest man in town.
+Everyone thought the numbers meant money. So Max went looking for the richest man in town.
 But the millionaire, with his gold chain and fancy car, only had three.
 Then Max saw an old man sitting alone in the park, feeding the pigeons.
 His number was the biggest Max had ever seen. One hundred thousand.
-Max asked him what the numbers meant. The old man smiled. You can see them too?
+Max asked him what the numbers really meant. The old man smiled. Nobody ever asks.
 They count every kind thing a person has ever done.
 Max looked up at his own number. It was seven.
 So that day, Max helped a kid who dropped his books. Plus one.
