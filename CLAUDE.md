@@ -31,7 +31,7 @@ Finished files go in `output/`.
   - 70–140 s long and told in the first or third person.
   - Hook in the first 2 s. A twist about every 15–20 s. End on a payoff or cliffhanger.
   - Examples of the genre: rich town vs poor town; footprints that glow to show who is lying; a town where everyone's name sets their price.
-- **Voice:** ElevenLabs "Matilda" (`XrExE9yKIg1WjnnlVkGX`, free premade), speed 1.1. The user picked her as the closest match to the example videos.
+- **Voice:** ElevenLabs "Liam" (`TX3LPaxmHKxFdv7VOQHJ`, free premade), speed 1.1. The user chose Liam for all future story videos; the first one, liar-town, stays with Matilda.
 - **Captions:** `tools/captions_word.py`, one word at a time, yellow with a thick black outline, pop-in, centre-low (y≈1240).
 - **Pacing:**
   - Cut every 2–4 s. Bright, saturated day scenes or moody blue/red night scenes.
