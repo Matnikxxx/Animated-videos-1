@@ -5,6 +5,7 @@ from transformers import pipeline
 R=os.path.abspath(sys.argv[1])+'/'; os.chdir(sys.argv[2]); J=json.load(open(R+'script.json'))['lines']
 torch.set_num_threads(int(os.environ.get('TH','2')))
 cache=json.load(open('asr.json')) if os.path.exists('asr.json') else {}
+NS=json.load(open('name_scores.json')) if os.path.exists('name_scores.json') else {}  # from check_names.py
 p=None; norm=lambda s: re.sub(r'[^a-z0-9]','',s.lower())
 NUM={'16':'sixteen','2':'two','9':'nine','11':'eleven','4':'four','5':'five','1':'one','3':'three','10':'ten','25':'twentyfive','19':'nineteen','22':'twentytwo','29':'twentynine','24':'twentyfour','17':'seventeen','117':'117','8':'eighth'}
 todo=[f for f in sorted(glob.glob('v/*.wav')) if f not in cache]
@@ -20,7 +21,7 @@ for l in J:
     say=[norm(x) for x in l.get('say',l['text']).replace('-',' ').split()]; best=None
     for f in sorted(x for x in cache if x.startswith(f"v/{l['id']:03d}_")):  # only takes already transcribed
         c=cache[f]; h=[NUM.get(norm(x[0]),norm(x[0])) for x in c['w'] for x in [x]]; sim=difflib.SequenceMatcher(None,' '.join(say),' '.join(h)).ratio()
-        wps=len(say)/c['dur']; sc=sim*30-abs(c['rng']-RNG)*.4-abs(c['med']-MED)*.08-(4 if wps<1.7 or wps>4.2 else 0)
+        wps=len(say)/c['dur']; sc=sim*30-abs(c['rng']-RNG)*.4-abs(c['med']-MED)*.08-(4 if wps<1.7 or wps>4.2 else 0)+12*min(NS.get(f,{}).get('n',{'':1}).values())
         if best is None or sc>best[0]: best=(sc,f,sim,c,h,wps)
     sc,f,sim,c,h,wps=best; a,_=sf.read(f); i=np.where(np.abs(a)>.008)[0]; o=max(0,i[0]-int(.04*sr)); a=a[o:i[-1]+int(.12*sr)]; o/=sr
     act=a[np.abs(a)>.01]; a=a*(.085/np.sqrt((act**2).mean())); n=int(.012*sr); a[:n]*=np.linspace(0,1,n); a[-n*4:]*=np.linspace(1,0,n*4)

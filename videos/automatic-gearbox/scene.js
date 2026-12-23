@@ -39,9 +39,9 @@ const cv = (t, o) => { show('cv', o.ry ?? -.62); const s = D.cv.st; Object.assig
 shot(f1, 42, [-2.4, 3.1, 5.6, 0, 2.2, 0], [-1.0, 2.9, 5.6, 0, 2.2, 0], t => { const g = lerp(1, 0, ramp(t, fO + .3, E(2) - .3)); cv(t, { gap: g, imp: turn(t, [[0, 5]]), tur: 0, flow: turn(t, [[0, 1.5]]), amt: ramp(t, Wt(2, 'full') - .2, E(2)) }); D.cv.bI.emissiveIntensity = .5 * (1 - ramp(t, fO, fO + .6)); });
 const h2 = Wt(3, 'hits') - .2;
 shot(mid(3), 38, [.4, 3.7, 4.6, .1, 2.45, 0], [-.6, 3.5, 4.4, 0, 2.45, 0], t => { cv(t, { gap: .22, imp: turn(t, [[0, 5]]), tur: turn(t, [[h2, 0], [h2 + 1.6, 4]]), flow: turn(t, [[0, 3.2]]), ry: -.4 }); D.cv.bT.emissiveIntensity = .55 * ramp(t, h2, h2 + .4); });
-const tR = Wt(4, 'stop') - .35, tK = Wt(4, 'The') - .12;
+const tR = Wt(4, 'stop') - .35, tK = Wt(4, 'The', 1) - .12;
 shot(mid(4), 42, [-2.6, 2.9, 5.7, 0, 2.2, 0], [-1.6, 3.1, 5.4, 0, 2.2, 0], t => cv(t, { imp: turn(t, [[0, 5]]), tur: turn(t, [[0, 4]]), flow: turn(t, [[0, 2]]), gap: .1 }));
-shot(tR, 44, [16.4, 1.4, -18.2, 10.3, 2.2, -10.0], [15.6, 1.3, -17.8, 10.1, 2.2, -10.0], (t, u) => { hero(8.2 - .6 * Math.exp(-u * 4), -11.2); Wd.red = 1; });
+shot(tR, 44, [16.4, 1.4, -18.2, 9.8, 2.2, -10.0], [15.6, 1.3, -17.8, 9.5, 2.2, -10.0], (t, u) => { hero(8.2 - .6 * Math.exp(-u * 4), -11.2); Wd.red = 1; });
 shot(tK, 38, [.6, 3.7, 4.6, .1, 2.45, 0], [-.2, 3.4, 4.3, 0, 2.45, 0], t => cv(t, { gap: .22, imp: turn(t, [[0, 5]]), tur: 0, flow: turn(t, [[0, 2.6]]), ry: -.4 }));
 const tS = Wt(5, 'small') - .3, tM = Wt(5, 'For') - .1;
 shot(mid(5), 44, [15.6, 1.1, -17.0, 9.4, 1.7, -10.6], [17.4, 1.1, -16.8, 11, 1.6, -10.6], (t, u) => { hero(8.2 + 1.7 * u * u, -11.2); Wd.red = 0; });
@@ -71,7 +71,7 @@ shot(mid(15), 46, [2.4, 3.6, 6.4, .2, 2.05, 0], [-1.6, 3.9, 6.4, .2, 2.05, 0], t
 const qV = Wt(16, 'opens') - .1, qO = Wt(16, 'send');
 shot(mid(16), 44, [-1.4, 1.6, 6.2, .2, 1.5, 0], [-.3, 1.1, 4.6, .3, 1.3, .6], t => { show('wh', -.55); wh(t, 3.2); }, {});
 shot(Wt(16, 'A') - .12, 42, [1.5, 3.4, 5.2, 0, 2.5, 0], [-.4, 2.9, 4.6, 0, 2.3, 0], t => { show('vb', .3, -.3); const o = t > qO + .7 ? 3 : 1, k = ramp(t, qV, qV + .3); D.vb.set([0, 0, 0, 0, 0].map((_, i) => i === o ? k : 0), t); });
-const q17 = Wt(17, 'lets') - .05, q18 = Wt(17, 'grabs') - .1, tN = Wt(17, 'The') - .1;
+const q17 = Wt(17, 'lets') - .05, q18 = Wt(17, 'grabs') - .1, tN = Wt(17, 'The', 1) - .1;
 shot(mid(17), 40, [1.6, 3.3, 5.7, 0, 2.15, 0], [-1.0, 3.1, 5.3, 0, 2.15, 0], t => { show('sw', .75); const a = 1 - ramp(t, q17, q17 + .5), b = ramp(t, q17 + .35, q18 + .3), w = turn(t, [[0, 6]]); D.sw.a.set(a, w, w * .7); D.sw.b.set(b, w, w); });
 shot(tN, 46, [-6.6, 1.0, -16.8, 0, 1.2, -11.2], [-5.6, 1.9, -18.2, 1.0, 1.2, -11.2], (t, u) => hero(-20 + 13 * u + 1.2 * u * u, -11.2, 1), { rel: u => -20 + 13 * u + 1.2 * u * u });
 const tZ = Wt(18, 'Something') - .12;
@@ -100,7 +100,7 @@ const fade = document.getElementById('fade'), v = V3(), cAll = Object.values(D);
 window.renderAt = t => {
   let i = SH.length - 1; while (i > 0 && SH[i].t > t) i--; const s = SH[i], e = SH[i + 1]?.t ?? END, u = t - s.t, k = clamp(u / (e - s.t)), q = lerp(k, smooth(k), .6);
   cAll.forEach(d => { d.root.visible = false; }); Wd.hero.g.visible = false; Wd.hero.rv.emissiveIntensity = 0; Wd.S.traffic = s.a[2] >= -8; Wd.red = 0; for (const n of ['cI', 'cT', 'bI', 'bT', 'cS', 'cL']) D.cv[n].emissiveIntensity = 0; for (const [n, c] of [['sun', '#f5b324'], ['pl', '#35b8c4'], ['car', '#c9d0d8'], ['ring', '#e4572e']]) D.pl.hot(n, 0, c); for (const g of [D.pl.sun, D.pl.carrier, D.pl.ring]) g.scale.setScalar(1);
-  Wd.up(t); s.f(t, u, k); const out = s.a[2] < -8; stand.visible = !out; Wd.lamps.forEach((m, j) => { m.emissiveIntensity = j === (Wd.red ? 0 : 2) ? 5 : 0; });
+  Wd.up(t); s.f(t, u, k); const out = s.a[2] < -8; stand.visible = !out; Wd.lamps.forEach((m, j) => { m.emissiveIntensity = j === (Wd.red ? 0 : 2) ? 2.6 : 0; });
   const c = s.a.map((a, j) => lerp(a, s.b[j], q)), dx = s.rel ? s.rel(u) : 0; cam.fov = s.fov * (1 + (u < .3 && i ? .05 * (1 - smooth(u / .3)) : 0)); cam.position.set(c[0] + dx + Math.sin(t * .9) * .015, c[1] + Math.sin(t * 1.3) * .012, c[2]); cam.lookAt(c[3] + dx, c[4], c[5]); cam.updateProjectionMatrix(); scene.updateMatrixWorld(); Wd.sunL.intensity = out ? 3.1 : .8; r.toneMappingExposure = out ? .92 : 1.02; bloom.strength = out ? .32 : .16; comp.render();
   for (const l of LB) { const o = t > l.t0 && t < l.t1; l.e.style.display = o ? '' : 'none'; if (!o) continue; l.pos(v).project(cam); const x = clamp((v.x + 1) / 2 * W, 60, W - 60), y = (1 - v.y) / 2 * H, w = l.e.offsetWidth, h = l.e.offsetHeight, lx = clamp(x, w / 2 + 40, W - w / 2 - 40), a = pop(clamp((t - l.t0) / .28)) * smooth((l.t1 - t) / .12); l.e.style.left = lx - w / 2 + 'px'; l.e.style.top = Math.max(BG.some(b => t > b.t0 && t < b.t1) ? 520 : 190, y - l.h - h) + 'px'; for (const p of [l.e.children[1], l.e.children[2]]) p.style.left = w / 2 + x - lx + 'px'; l.e.style.transform = `scale(${a})`; }
   for (const b of BG) { const o = t > b.t0 && t < b.t1; b.e.style.display = o ? '' : 'none'; if (o) b.e.style.transform = `translateX(-50%) scale(${pop(clamp((t - b.t0) / .3)) * smooth((b.t1 - t) / .1)})`; }
