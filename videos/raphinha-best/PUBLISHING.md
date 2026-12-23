@@ -14,16 +14,16 @@ Two and a half years ago, Barcelona fans were putting another man's name on his 
 
 CHAPTERS
 0:00 Not on the list
-0:53 Restinga
-1:43 Watch the price
-2:27 The player Barcelona tried to replace
-3:39 34 goals
-4:53 What happens without him
-6:01 The empty position
-7:44 The numbers
-8:32 The thing nobody counts
-9:30 The case against him
-10:10 So how good is he?
+0:55 Restinga
+1:45 Watch the price
+2:29 The player Barcelona tried to replace
+3:46 34 goals
+5:02 What happens without him
+6:10 The empty position
+8:03 The numbers
+8:56 The thing nobody counts
+9:54 The case against him
+10:35 So how good is he?
 
 All numbers are correct up to 21 December 2026.
 
