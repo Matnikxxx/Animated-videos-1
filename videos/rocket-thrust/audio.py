@@ -75,4 +75,5 @@ for i, (l, w, n) in enumerate(((8, "faster", 0), (8, "faster", 1), (9, "three", 
 u = np.arange(int(.5 * SR)) / SR; add(np.sin(2 * np.pi * (2600 * u - 1700 * u * u)) * np.exp(-u / .12), Wt(9, "bullet") - .1, .09); add(boom(2.4, 38), Wt(10, "up") - 1.0, .8); add(boom(1.4, 60), T["sp"], .3); bed(np.sin(2 * np.pi * 55 * t) + .4 * np.sin(2 * np.pi * 82.5 * t), T["sp"], T["r1"], .08); add(boom(2, 44), T["last"], .7)
 add(tone(76, 1.6, .6), Wt(11, "space"), .12); add(tone(83, 1.6, .6), Wt(11, "space") + .12, .1)
 for l, w in ((3, "fuel"), (3, "liquid"), (3, "air"), (4, "pumps"), (4, "thirteen"), (5, "combustion"), (5, "three"), (6, "melt"), (6, "carries"), (7, "enormous"), (8, "narrow"), (8, "nozzle"), (10, "beats"), (10, "lifts"), (11, "lighter"), (1, "one"), (1, "other"), (2, "bigger")): add(pop(), Wt(l, w), .22)
+for i, g in ((1, .8), (3, .55), (4, .45), (5, .65), (6, .8), (7, .55), (8, .6), (9, .65), (10, .75)): Lr *= (1 - (1 - g) * gate(L(i) - .1, E(i) + .1, .2))[:, None]  # keep the narration on top
 sf.write(f"{out}/sfx.wav", nrm(Lr) * .8, SR); print("audio", round(DUR, 2))

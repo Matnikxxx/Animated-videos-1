@@ -1,10 +1,10 @@
 {
- "alonso": {
-  "author": "rubénortegavega",
-  "license": "CC BY-SA 2.0",
-  "licurl": "https://creativecommons.org/licenses/by-sa/2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Xabi_Alonso_(Real_Valladolid-Real_Madrid).jpg",
-  "file": "Xabi_Alonso_(Real_Valladolid-Real_Madrid).jpg"
+ "alonso_suit": {
+  "author": "MARCA",
+  "license": "CC BY 3.0",
+  "licurl": "https://creativecommons.org/licenses/by/3.0/",
+  "url": "https://commons.wikimedia.org/wiki/File:Xabi_Alonso_01.png",
+  "file": "Xabi_Alonso_01.png"
  },
  "bruno": {
   "author": "Jahrenvisuals",
@@ -23,9 +23,9 @@
  "diaz": {
   "author": "Werner100359",
   "license": "CC BY-SA 4.0",
-  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_FC_Bayern_M%C3%BCnchen_(2026-01-06_Testspiel)_40_(Luiz_D%C3%ADaz).jpg",
-  "file": "FC_RB_Salzburg_gegen_FC_Bayern_München_(2026-01-06_Testspiel)_40_(Luiz_Díaz).jpg"
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "url": "https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_FC_Bayern_M%C3%BCnchen_%282026-01-06_Testspiel%29_41.jpg",
+  "file": "FC_RB_Salzburg_gegen_FC_Bayern_München_(2026-01-06_Testspiel)_41.jpg"
  },
  "emi3": {
   "author": "Matt Brown",
@@ -108,8 +108,8 @@
   "author": "Bryan Berlin",
   "license": "CC BY-SA 4.0",
   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Raphinha_Brazil_V_Morocco_13_June_2026-133.jpg",
-  "file": "Raphinha_Brazil_V_Morocco_13_June_2026-133.jpg"
+  "url": "https://commons.wikimedia.org/wiki/File:Raphinha_Brazil_V_Morocco_13_June_2026-151.jpg",
+  "file": "Raphinha_Brazil_V_Morocco_13_June_2026-151.jpg"
  },
  "rice": {
   "author": "Bryan Berlin",
@@ -139,12 +139,12 @@
   "url": "https://commons.wikimedia.org/wiki/File:Morgan_Rogers_England_v_Ghana_23_June_2026-034.jpg",
   "file": "Morgan_Rogers_England_v_Ghana_23_June_2026-034.jpg"
  },
- "s_amex": {
-  "author": "Markus Unger from Vienna, Austria",
+ "s_amex2": {
+  "author": "Dominic Alves from Brighton, England",
   "license": "CC BY 2.0",
   "licurl": "https://creativecommons.org/licenses/by/2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:TheAmex2_(7101480485).jpg",
-  "file": "TheAmex2_(7101480485).jpg"
+  "url": "https://commons.wikimedia.org/wiki/File:Falmer_Stadium_Panorama.jpg",
+  "file": "Falmer_Stadium_Panorama.jpg"
  },
  "s_anfield": {
   "author": "FYI2023",
@@ -166,6 +166,13 @@
   "licurl": "https://creativecommons.org/licenses/by/4.0",
   "url": "https://commons.wikimedia.org/wiki/File:Stamford_Bridge_2026.jpg",
   "file": "Stamford_Bridge_2026.jpg"
+ },
+ "s_bridge2": {
+  "author": "Bex Walton",
+  "license": "CC BY 2.0",
+  "licurl": "https://creativecommons.org/licenses/by/2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Stamford_Bridge_2024-02-04.jpg",
+  "file": "Stamford_Bridge_2024-02-04.jpg"
  },
  "s_campnou": {
   "author": "JaflaumS05",
@@ -194,6 +201,13 @@
   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
   "url": "https://commons.wikimedia.org/wiki/File:Stretford_End_2019.jpg",
   "file": "Stretford_End_2019.jpg"
+ },
+ "s_oldtrafford2": {
+  "author": "Luke Jones",
+  "license": "CC BY-SA 2.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Old_Trafford_Stadium_from_Lowry_Plaza_-_geograph.org.uk_-_7498265.jpg",
+  "file": "Old_Trafford_Stadium_from_Lowry_Plaza_-_geograph.org.uk_-_7498265.jpg"
  },
  "slot": {
   "author": "Timmy96",

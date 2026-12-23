@@ -14,24 +14,24 @@ So how does the richest league on the planet end up here? The answer is hidden i
 
 CHAPTERS
 0:00 Bottom of the league
-0:55 The week nobody won
-2:42 Manchester United
-3:32 Chelsea, Liverpool and City
-4:52 The number that explains it
-6:29 The football changed too
-7:09 Where the best players went
-8:22 The hole in this story
-9:16 The verdict
+0:54 The week nobody won
+2:47 Manchester United
+3:37 Chelsea, Liverpool and City
+4:53 The number that explains it
+6:27 The football changed too
+7:07 Where the best players went
+8:16 The hole in this story
+9:07 The verdict
 
 Tables and results are correct up to 21 December 2026.
 
 The 3D goals are our own animated illustrations, not match footage. Narrated with an AI voice based on the open VCTK speech corpus (CC BY 4.0). This is independent commentary. It is not connected to the Premier League, UEFA or any club.
 
 PHOTOS (Wikimedia Commons; cropped, cut out and graded)
-rubénortegavega (CC BY-SA 2.0): https://commons.wikimedia.org/wiki/File:Xabi_Alonso_(Real_Valladolid-Real_Madrid).jpg
+MARCA (CC BY 3.0): https://commons.wikimedia.org/wiki/File:Xabi_Alonso_01.png
 Jahrenvisuals (CC BY 4.0): https://commons.wikimedia.org/wiki/File:Bruno_Fernandes_v_PSG_preseason_2026.jpg
 Timmy96 (CC0): https://commons.wikimedia.org/wiki/File:Michael_Carrick_12042025_(5)_(cropped).jpg
-Werner100359 (CC BY-SA 4.0): https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_FC_Bayern_M%C3%BCnchen_(2026-01-06_Testspiel)_40_(Luiz_D%C3%ADaz).jpg
+Werner100359 (CC BY-SA 4.0): https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_FC_Bayern_M%C3%BCnchen_%282026-01-06_Testspiel%29_41.jpg
 Matt Brown (CC BY 2.0): https://commons.wikimedia.org/wiki/File:Emirates_Stadium_pitch_2024-04-26.jpg
 Bryan Berlin (CC BY-SA 4.0): https://commons.wikimedia.org/wiki/File:Anthony_Gordon_England_v_Ghana_23_June_2026-124.jpg
 Bryan Berlin (CC BY-SA 4.0): https://commons.wikimedia.org/wiki/File:Erling_Haaland_Morocco_v_Norway_7_June_2026-51.jpg
@@ -42,21 +42,31 @@ Bryan Berlin (CC BY-SA 4.0): https://commons.wikimedia.org/wiki/File:Kylian_Mbap
 Bryan Berlin (CC BY-SA 4.0): https://commons.wikimedia.org/wiki/File:Michael_Olise_France_v_Senegal_16_June_2026-307.jpg
 Bryan Berlin (CC BY-SA 4.0): https://commons.wikimedia.org/wiki/File:Mauricio_Pochettino_USMNT_v_Belgium_Mar_28_2026-3.jpg
 Bryan Berlin (CC BY-SA 4.0): https://commons.wikimedia.org/wiki/File:Raphinha_Brazil_V_Morocco_13_June_2026-133.jpg
+Bryan Berlin (CC BY-SA 4.0): https://commons.wikimedia.org/wiki/File:Raphinha_Brazil_V_Morocco_13_June_2026-151.jpg
 Bryan Berlin (CC BY-SA 4.0): https://commons.wikimedia.org/wiki/File:Rodri_France_v_Spain_7.24.26-096.jpg
 Bryan Berlin (CC BY-SA 4.0): https://commons.wikimedia.org/wiki/File:Morgan_Rogers_England_v_Panama_27_June_26-144.jpg
 Bryan Berlin (CC BY-SA 4.0): https://commons.wikimedia.org/wiki/File:Morgan_Rogers_England_v_Ghana_23_June_2026-034.jpg
+Dominic Alves from Brighton, England (CC BY 2.0): https://commons.wikimedia.org/wiki/File:Falmer_Stadium_Panorama.jpg
 FYI2023 (CC0): https://commons.wikimedia.org/wiki/File:The_Kop_in_May_2024_Anfield.jpg
+Boaventuravinicius (CC BY 4.0): https://commons.wikimedia.org/wiki/File:Stamford_Bridge_2026.jpg
+Bex Walton (CC BY 2.0): https://commons.wikimedia.org/wiki/File:Stamford_Bridge_2024-02-04.jpg
+JaflaumS05 (CC BY-SA 4.0): https://commons.wikimedia.org/wiki/File:Camp_Nou_at_Night_-_april_2022.jpg
 Ed g2s (CC BY-SA 3.0): https://commons.wikimedia.org/wiki/File:Emirates_Stadium_Night_-_East_side_-_Composite.jpg
 Ed g2s (CC BY-SA 3.0): https://commons.wikimedia.org/wiki/File:Emirates_Stadium_east_side_at_dusk.jpg
 Luis.ortizgt07 (CC BY-SA 4.0): https://commons.wikimedia.org/wiki/File:Stretford_End_2019.jpg
+Luke Jones (CC BY-SA 2.0): https://commons.wikimedia.org/wiki/File:Old_Trafford_Stadium_from_Lowry_Plaza_-_geograph.org.uk_-_7498265.jpg
 Timmy96 (CC0): https://commons.wikimedia.org/wiki/File:Arne_Slot_04012026_(1).jpg
+Bex Walton (CC BY 2.0): https://commons.wikimedia.org/wiki/File:Wolves_vs_Manchester_United_8-29-2021.jpg
+Bex Walton (CC BY 2.0): https://commons.wikimedia.org/wiki/File:WolvesvManCitySeptember2022_1.jpg
 
 LICENCES
 CC BY 2.0: https://creativecommons.org/licenses/by/2.0
+CC BY 3.0: https://creativecommons.org/licenses/by/3.0/
 CC BY 4.0: https://creativecommons.org/licenses/by/4.0
 CC BY-SA 2.0: https://creativecommons.org/licenses/by-sa/2.0
 CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0
 CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0
+CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
 CC0: http://creativecommons.org/publicdomain/zero/1.0/deed.en
 
 #premierleague #manchesterunited #football
@@ -154,6 +164,6 @@ Thanks for watching. I'll see you in the next one!
 - Club crests are not used. Plain coloured shirts stand in for them.
 - Players appear in the shirts they wore in the free-licence photos (often national team shirts).
 - "Fighting / Playing" bars are opinion, and are labelled that way on screen.
-- Voice: Chatterbox Turbo (MIT licence) with a VCTK reference (CC BY 4.0). It carries an inaudible AI watermark. When uploading, answer YouTube's question about altered or synthetic content honestly: the voice is AI and the goals are illustrations.
+- Voice: Chatterbox Turbo (MIT licence) with a VCTK reference, speaker p232 (CC BY 4.0). It carries an inaudible AI watermark. When uploading, answer YouTube's question about altered or synthetic content honestly: the voice is AI and the goals are illustrations.
 - Music and sound effects: synthesised in `audio.py`. Fonts: Barlow and Barlow Condensed (SIL OFL).
 - Subtitles: upload `output/premier-league-crisis.srt`.
