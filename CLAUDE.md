@@ -12,6 +12,9 @@ Finished files go in `output/`.
 4. Render with `node tools/render.mjs videos/X/index.html <frames> 30 <from> <to>`, using 4 parallel workers. The render is resumable.
 5. Assemble with `bash tools/assemble.sh frames voice music sfx captions.ass <fontsdir> out.mp4`. The "No space left" message it prints is harmless.
 6. Verify the result: ffprobe, a full decode, loudness of about −13 LUFS with true peak under 0, and a contact sheet.
+7. Check sharpness: `python3 tools/sharp.py output/X.mp4 sheet.jpg`. Look at every flagged scene and re-render it if it is blurry.
+   The user found the sea-trade and gravity videos blurry. The cause was a depth-of-field pass that softened faces as well as backgrounds. Those two scored a median of 7.7 and 5.9; the sharp rocket video scores 33. **This is a must for every channel 3 video:** aim for a median of 20 or more, keep faces and subjects fully sharp in every shot, and blur only far backgrounds, lightly, or not at all.
+8. Check names before recording. The spoken spellings that work are in `tools/names.json`. For a new name, test spellings with `tools/pronounce.py`, which records them and ranks them by the sounds a phoneme recogniser hears. The user noticed wrong names in the Premier League video, so do this for every video with names.
 
 ## Visual quality bar (all channels, every new video)
 The user finds the old videos dull. Every new video must look like a short movie, not a few props on a flat ground.
@@ -19,7 +22,7 @@ Reference frames from the user's examples are in `docs/style-refs/` (ex1: channe
 - **Rich, open-world settings.** Every shot has a lot going on: streets, water (rivers, pools, sea), modern and varied houses, shops with signs, palms and trees, cars, string lights, street furniture, distant skyline or mountains. No empty grass plane or bare floor.
 - **Background life.** Other people walk, talk, ride or work in the background of most shots.
 - **Unique characters.** Each character has their own outfit (hats, hoodies, jackets, turbans, vests, logos, accessories) and hairstyle. No palette-swapped clones.
-- **Lighting.** Vibrant, saturated colour. Golden hour, sunsets, or night scenes with lit windows, lamps, glow and bloom. Use depth of field and atmospheric fog for depth.
+- **Lighting.** Vibrant, saturated colour. Golden hour, sunsets, or night scenes with lit windows, lamps, glow and bloom. Use atmospheric fog for depth. Keep subjects and faces sharp (see pipeline step 7).
 - **Fresh build per video.** Do not copy an earlier video's sets and models and only change the words. Shared helpers are fine, but every video gets new locations, new models and new camera work.
 - **Channel 1:** semi-realistic. Put the mechanism inside a real environment (street, houses, water, sky) like ex1. Cutaways are welcome.
 - **Channel 2:** realistic-looking places and people, different for every video.

@@ -1,9 +1,10 @@
 # Source of script.json. Each entry: section, text shown in subtitles, pause after, optional phonetic text for the voice model.
-import json, re
+import json, os, re
+SAY = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'tools', 'names.json')))
 L = []
 def s(sec, text, gap=.4, say=None):
-    say = re.sub(r"Raphinha", "Rafinya", say or text)
-    for a, b in (("Mbappé", "Em-bappay"), ("Restinga", "Hesh-ching-ga"), ("Ballon d'Or", "Ballon door"), ("Avaí", "Ah-vah-ee"), ("Guimarães", "Gimmaraish"), ("Dembélé", "Dembelay"), ("Clásico", "Classico")): say = say.replace(a, b)
+    say = say or text  # spoken spellings are shared by every video; longest name first
+    for a in sorted(SAY, key=len, reverse=True): say = re.sub(rf"(?<!\w){re.escape(a)}(?!\w)", SAY[a][0], say)
     L.append(dict(id=len(L), sec=sec, text=text, gap=gap, **({"say": say} if say != text else {})))
 # --- hook
 s('hook', "In September, the Ballon d'Or picked the thirty best footballers in the world. Thirty names. And Raphinha wasn't one of them.", .6)

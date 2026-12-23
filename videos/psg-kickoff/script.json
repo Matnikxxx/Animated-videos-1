@@ -1,0 +1,93 @@
+{
+ "lines": [
+  {
+   "id": 0,
+   "text": "Watch what the best team in Europe does with the first kick of a Champions League final.",
+   "gap": 0.1
+  },
+  {
+   "id": 1,
+   "text": "They kick it straight out. On purpose.",
+   "gap": 0.35
+  },
+  {
+   "id": 2,
+   "text": "Going into last season's final, ESPN had counted forty-three kick-offs like this. Not one led to a shot within a minute.",
+   "gap": 0.25,
+   "say": "Going into last season's final, E.S.P.N. had counted forty-three kick-offs like this. Not one led to a shot within a minute."
+  },
+  {
+   "id": 3,
+   "text": "So why does Luis Enrique keep doing it?",
+   "gap": 0.35,
+   "say": "So why does Loo-eece En-ree-kay keep doing it?"
+  },
+  {
+   "id": 4,
+   "text": "Normally, you kick off, pass it back, and wait for the other team to come and press you.",
+   "gap": 0.15
+  },
+  {
+   "id": 5,
+   "text": "PSG flip that. The ball goes back to Vitinha, and he hits it long, out by the corner flag.",
+   "gap": 0.2,
+   "say": "PSG flip that. The ball goes back to Vee-teen-ya, and he hits it long, out by the corner flag."
+  },
+  {
+   "id": 6,
+   "text": "But it has to cross the side line. If it goes over the end line, it's a goal kick, and the trick is dead. That happened to them against Inter Miami.",
+   "gap": 0.25
+  },
+  {
+   "id": 7,
+   "text": "Because a throw-in, that deep, is a horrible place to start.",
+   "gap": 0.2
+  },
+  {
+   "id": 8,
+   "text": "The man taking it is standing off the pitch. He can't pass it to himself. And he can only throw it as far as his arms allow.",
+   "gap": 0.15
+  },
+  {
+   "id": 9,
+   "text": "The line behind him works like an extra defender.",
+   "gap": 0.2
+  },
+  {
+   "id": 10,
+   "text": "So PSG push everybody up, and mark every short option.",
+   "gap": 0.15
+  },
+  {
+   "id": 11,
+   "text": "You've got the ball. And you've got nowhere to go.",
+   "gap": 0.35
+  },
+  {
+   "id": 12,
+   "text": "At the World Cup, everyone wanted a go. France. Morocco. The United States.",
+   "gap": 0.2
+  },
+  {
+   "id": 13,
+   "text": "Then researchers in Belgium counted twenty-three of these kicks. Only four won the ball back quickly, up near the goal.",
+   "gap": 0.3
+  },
+  {
+   "id": 14,
+   "text": "And PSG didn't even invent it. Luis Enrique admitted they copied Lyon.",
+   "gap": 0.3,
+   "say": "And PSG didn't even invent it. Loo-eece En-ree-kay admitted they copied Lee-on."
+  },
+  {
+   "id": 15,
+   "text": "So it isn't really a trick to score. It's a trade. You give away the ball, and you take the pitch.",
+   "gap": 0.3
+  },
+  {
+   "id": 16,
+   "text": "Would you let your team do that, with the first kick of a final?",
+   "gap": 0.5
+  }
+ ]
+}
