@@ -1,11 +1,11 @@
 # The Premier League Is In Crisis — long-form video (16:9)
 
 ## Titles
-1. Why the Premier League Suddenly Sucks
+1. The Richest League in the World Is Falling Apart
 2. The Premier League's Biggest Clubs Are Falling Apart
 3. Man United Are LAST. What Happened to the Premier League?
 
-**Recommended:** Why the Premier League Suddenly Sucks
+**Recommended:** The Richest League in the World Is Falling Apart
 
 ## Description
 Manchester United are bottom of the Premier League at Christmas for the first time since 1936. Chelsea broke the British transfer record and sit below Hull. And in one week of European football, nine English clubs played and not one of them won.
