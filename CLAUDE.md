@@ -26,7 +26,7 @@ Reference frames from the user's examples are in `docs/style-refs/` (ex1: channe
 - **Channel 3:** blocky characters with more detail and realism (shading, textured clothes, accessories) and lively towns like ex2–ex5.
 
 ## Channel 1: narrated "how it works" explainers
-- Voice (user's choice, from the nuclear reactor video on): the channel 4 voice, Chatterbox Turbo with VCTK speaker p273. Credit VCTK (CC BY 4.0) in the description.
+- Voice (user's choice, from the rocket video on): the "documentary" voice, the same one as channel 4: Chatterbox Turbo with VCTK speaker p232, even natural tone (see channel 4). Credit VCTK (CC BY 4.0) in the description.
 - Style: semi-realistic 3D CGI.
 - Captions: `tools/captions.py`, 1–3 words, white with yellow keywords.
 - Also: labels, badges and a gauge.
