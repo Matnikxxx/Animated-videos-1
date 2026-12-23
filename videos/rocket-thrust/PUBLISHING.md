@@ -12,7 +12,7 @@ A Moon rocket pushes harder than thirty jumbo jets. And it isn't pushing against
 
 This 3D cutaway opens up a whole rocket and its engine. See why a rocket works like a balloon, how two giant tanks feed the pumps, how cold fuel stops the engine from melting, and how a narrow throat and a big bell turn hot gas into an enormous push.
 
-Narrated with an AI voice based on the open VCTK speech corpus (CC BY 4.0).
+Narrated with an AI voice (Kokoro, open source).
 
 #rocket #howitworks #engineering #3danimation #shorts #science #physics #space #rocketscience #education
 
@@ -49,5 +49,5 @@ So, burn the fuel, squeeze the gas, and blast it out. That's how a rocket makes 
 - 3D: Three.js in headless Chromium. The coast, rocket, engine and Earth are built in code (`world.js`, `rocket.js`, `scene.js`). "Aurora" is an invented rocket with simplified proportions. It is not a design of a real one.
 - Liquid colours are for clarity. Gas molecules are drawn enormously larger than real ones. Real exhaust far exceeds the speed shown.
 - Rockets with solid boosters work the same way, but carry solid fuel instead of tanks.
-- Voice: Chatterbox Turbo (MIT licence) with a reference from the VCTK corpus (CC BY 4.0). Keep the credit in the description. The audio carries an inaudible AI watermark.
+- Voice: Kokoro "am_puck" (Apache 2.0, runs offline, free for commercial use). No credit needed.
 - Music and sound effects are synthesised in `audio.py`. Font: Montserrat ExtraBold (SIL OFL).

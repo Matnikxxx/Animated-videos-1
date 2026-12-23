@@ -26,7 +26,7 @@ Reference frames from the user's examples are in `docs/style-refs/` (ex1: channe
 - **Channel 3:** blocky characters with more detail and realism (shading, textured clothes, accessories) and lively towns like ex2–ex5.
 
 ## Channel 1: narrated "how it works" explainers
-- Voice (user's choice, from the rocket video on): the "documentary" voice, the same one as channel 4: Chatterbox Turbo with VCTK speaker p232, even natural tone (see channel 4). Credit VCTK (CC BY 4.0) in the description.
+- Voice (user's choice, permanent, from the rocket video on): Kokoro "am_puck", the same voice as channel 3 (`"engine": "kokoro", "kokoro_voice": "am_puck", "kokoro_speed": 1.0` in script.json). Only channel 4 uses the documentary voice.
 - Style: semi-realistic 3D CGI.
 - Captions: `tools/captions.py`, 1–3 words, white with yellow keywords.
 - Also: labels, badges and a gauge.
@@ -45,8 +45,7 @@ Reference frames from the user's examples are in `docs/style-refs/` (ex1: channe
   - Hook in the first 2 s. A twist about every 15–20 s.
   - Every video is one complete story that ends on a payoff. No series, no "part 2", no "follow for part two" and no cliffhanger endings. Do not continue an earlier story.
   - Examples of the genre: rich town vs poor town; footprints that glow to show who is lying; a town where everyone's name sets their price.
-- **Voice (until the ElevenLabs free allowance resets on 20 Jan 2027):** Kokoro "am_puck" (set `"engine": "kokoro", "kokoro_voice": "am_puck", "kokoro_speed": 1.0` in script.json). The user chose it.
-- **Voice (normally):** ElevenLabs "Liam" (`TX3LPaxmHKxFdv7VOQHJ`, free premade), speed 1.1. The user chose Liam for all future story videos; the first one, liar-town, stays with Matilda.
+- **Voice (user's choice, permanent):** Kokoro "am_puck" (set `"engine": "kokoro", "kokoro_voice": "am_puck", "kokoro_speed": 1.0` in script.json). Apache 2.0, offline, no limits. Do not go back to ElevenLabs.
 - **Captions:** `tools/captions_word.py`, one word at a time, yellow with a thick black outline, pop-in, centre-low (y≈1240).
 - **Pacing:**
   - Cut every 2–4 s. Bright, saturated day scenes or moody blue/red night scenes.

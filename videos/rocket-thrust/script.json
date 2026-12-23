@@ -1,73 +1,5 @@
 {
  "title": "How Does a Rocket Produce So Much Thrust?",
- "voice": "Chatterbox Turbo, VCTK p232 reference (tools/chatter.py)",
- "lines": [
-  {
-   "id": 0,
-   "gap": 0.3,
-   "text": "A Moon rocket pushes harder than thirty jumbo jets. And it isn't pushing against the ground, or even the air."
-  },
-  {
-   "id": 1,
-   "gap": 0.3,
-   "text": "It works like this balloon. Air rushes out one way, so the balloon shoots off the other way."
-  },
-  {
-   "id": 2,
-   "gap": 0.3,
-   "text": "A rocket does the same thing with hot gas. The more gas it throws out, and the faster it goes, the bigger the push."
-  },
-  {
-   "id": 3,
-   "gap": 0.3,
-   "text": "Most of the rocket is just two giant tanks. One holds fuel. The other holds liquid oxygen, because there's no air in space to burn it with."
-  },
-  {
-   "id": 4,
-   "gap": 0.3,
-   "text": "Powerful pumps force both of them down into the engines. The Saturn Five burned about thirteen tons, every single second."
-  },
-  {
-   "id": 5,
-   "gap": 0.3,
-   "text": "Inside the combustion chamber, they mix and burn at more than three thousand degrees."
-  },
-  {
-   "id": 6,
-   "gap": 0.3,
-   "text": "That would melt the engine. So first, cold fuel flows through tiny channels in the walls, and carries the heat away."
-  },
-  {
-   "id": 7,
-   "gap": 0.3,
-   "text": "Now the hot gas is under enormous pressure, and there's only one way out."
-  },
-  {
-   "id": 8,
-   "gap": 0.3,
-   "text": "It squeezes through a narrow throat, and reaches the speed of sound. Then the nozzle opens out into a bell. The gas spreads, and goes faster and faster."
-  },
-  {
-   "id": 9,
-   "gap": 0.3,
-   "text": "By the time it leaves, it's moving at around three kilometres every second. That's about three times faster than a rifle bullet."
-  },
-  {
-   "id": 10,
-   "gap": 0.3,
-   "text": "All that gas is thrown down, so the rocket is pushed up. The push beats its weight, and it lifts off."
-  },
-  {
-   "id": 11,
-   "gap": 0.3,
-   "text": "And every second, it burns more fuel and gets lighter. So it climbs faster and faster, all the way to space."
-  },
-  {
-   "id": 12,
-   "gap": 0.3,
-   "text": "So, burn the fuel, squeeze the gas, and blast it out. That's how a rocket makes so much thrust."
-  }
- ],
  "highlight": [
   "thirty",
   "jumbo",
@@ -106,5 +38,24 @@
   "squeeze",
   "blast",
   "thrust"
+ ],
+ "engine": "kokoro",
+ "kokoro_voice": "am_puck",
+ "kokoro_speed": 1.0,
+ "gap": 0.28,
+ "lines": [
+  "A Moon rocket pushes harder than thirty jumbo jets. And it isn't pushing against the ground, or even the air.",
+  "It works like this balloon. Air rushes out one way, so the balloon shoots off the other way.",
+  "A rocket does the same thing with hot gas. The more gas it throws out, and the faster it goes, the bigger the push.",
+  "Most of the rocket is just two giant tanks. One holds fuel. The other holds liquid oxygen, because there's no air in space to burn it with.",
+  "Powerful pumps force both of them down into the engines. The Saturn Five burned about thirteen tons, every single second.",
+  "Inside the combustion chamber, they mix and burn at more than three thousand degrees.",
+  "That would melt the engine. So first, cold fuel flows through tiny channels in the walls, and carries the heat away.",
+  "Now the hot gas is under enormous pressure, and there's only one way out.",
+  "It squeezes through a narrow throat, and reaches the speed of sound. Then the nozzle opens out into a bell. The gas spreads, and goes faster and faster.",
+  "By the time it leaves, it's moving at around three kilometres every second. That's about three times faster than a rifle bullet.",
+  "All that gas is thrown down, so the rocket is pushed up. The push beats its weight, and it lifts off.",
+  "And every second, it burns more fuel and gets lighter. So it climbs faster and faster, all the way to space.",
+  "So, burn the fuel, squeeze the gas, and blast it out. That's how a rocket makes so much thrust."
  ]
 }
