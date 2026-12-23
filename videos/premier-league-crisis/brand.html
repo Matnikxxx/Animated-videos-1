@@ -1,0 +1,29 @@
+<!DOCTYPE html><!-- Channel 4 profile picture (?m=icon, 800x800) and banner (?m=banner, 2560x1440; text sits in YouTube's 1546x423 safe area) -->
+<html><head><meta charset="utf-8"><style>
+@font-face{font-family:BC;font-weight:800;src:url(/assets/plc/barlow-condensed-latin-800-normal.woff2)}
+@font-face{font-family:BC;font-weight:600;src:url(/assets/plc/barlow-condensed-latin-600-normal.woff2)}
+body{margin:0;overflow:hidden;position:relative;font:800 100px/0.9 BC;color:#fff}canvas,svg{position:absolute;left:0;top:0}
+.icon{width:800px;height:800px;background:radial-gradient(circle at 56% 42%,#f51c39,#b00a22 52%,#4a0410)}
+.banner{width:2560px;height:1440px;background:#2a0209}
+.ov{position:absolute;inset:0;background:linear-gradient(90deg,#8a0719f2 12%,#b00a22cc 42%,#b00a2233 66%,#4a041066),radial-gradient(circle at 70% 50%,#0000 30%,#1a010699)}
+.st{position:absolute;top:-200px;height:1900px;background:#fff;opacity:.1;transform:rotate(16deg)}
+#t{position:absolute;left:527px;top:560px;font-size:168px;text-shadow:0 8px 26px #000a;white-space:nowrap}#t b{color:#ffd21f}
+#s{position:absolute;left:531px;top:868px;font:600 44px/1 BC;letter-spacing:7px;white-space:nowrap;text-shadow:0 4px 12px #000a}
+</style><script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script></head><body>
+<script type="module">
+import * as THREE from 'three'; import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js'; import { Stadium } from './stadium.js';
+const m = new URLSearchParams(location.search).get('m') || 'icon', B = document.body; B.className = m; await Promise.all([800, 600].map(w => document.fonts.load(w + ' 40px BC')));
+const rend = (w, h, a) => { const r = new THREE.WebGLRenderer({ antialias: true, alpha: a, preserveDrawingBuffer: true }); r.setPixelRatio(2); r.setSize(w, h); r.toneMapping = THREE.ACESFilmicToneMapping; B.appendChild(r.domElement); return r; };
+// a true 12-pentagon, 20-hexagon ball: the face is whichever truncated-icosahedron plane the direction hits first
+const P = (1 + Math.sqrt(5)) / 2, V = [], put = (x, y, z, d) => { const l = Math.hypot(x, y, z); V.push([x / l / d, y / l / d, z / l / d, d > 2.3]); };
+for (const a of [1, -1]) for (const b of [P, -P]) { put(0, a, b, 2.327); put(a, b, 0, 2.327); put(b, 0, a, 2.327); } for (const a of [1, -1]) for (const b of [1, -1]) { for (const c of [1, -1]) put(a, b, c, 2.267); put(0, b * P, a / P, 2.267); put(a / P, 0, b * P, 2.267); put(b * P, a / P, 0, 2.267); }
+const W = 2048, H = 1024, tex = f => { const c = document.createElement('canvas'); c.width = W; c.height = H; const g = c.getContext('2d'), im = g.createImageData(W, H); for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) { const u = x / W * 2 * Math.PI, v = (y + .5) / H * Math.PI, X = -Math.cos(u) * Math.sin(v), Y = Math.cos(v), Z = Math.sin(u) * Math.sin(v); let a = -9, b = -9, p = 0; for (const q of V) { const d = q[0] * X + q[1] * Y + q[2] * Z; if (d > a) { b = a; a = d; p = q[3]; } else if (d > b) b = d; } const e = Math.min(1, (a - b) / .014), i = (y * W + x) * 4, k = f(e, p); im.data.set([k[0], k[1], k[2], 255], i); } g.putImageData(im, 0, 0); const t = new THREE.CanvasTexture(c); t.anisotropy = 8; return t; };
+const map = tex((e, p) => { const k = p ? [20, 20, 26] : [250, 250, 250]; return k.map(v => v * (.35 + .65 * Math.min(1, e * 2))); }), bump = tex(e => { const v = 255 * Math.sqrt(Math.min(1, e * .7)); return [v, v, v]; }); map.colorSpace = THREE.SRGBColorSpace;
+function ball(w, h, x, y, R) { const r = rend(w, h, true), s = new THREE.Scene(), c = new THREE.OrthographicCamera(0, w, h, 0, -2000, 2000); s.environment = new THREE.PMREMGenerator(r).fromScene(new RoomEnvironment(), .04).texture; s.environmentIntensity = .55; const o = new THREE.Mesh(new THREE.SphereGeometry(R, 128, 96), new THREE.MeshStandardMaterial({ map, bumpMap: bump, bumpScale: 14, roughness: .32 })); o.position.set(x, h - y, 0); o.rotation.set(.5, .35, -.2); s.add(o); const k = new THREE.DirectionalLight('#fff6e6', 2.7); k.position.set(.55, .8, 1); const rim = new THREE.DirectionalLight('#ff3b52', 3.2); rim.position.set(-1, -.5, .15); s.add(k, rim); r.render(s, c); r.domElement.style.filter = 'drop-shadow(0 18px 30px #0009)'; }
+const streak = (x, y, R, L, a) => { const n = 5, d = [[-.72, .5, '#ffd21f'], [-.3, .78, '#fff'], [.12, 1, '#ffd21f'], [.52, .72, '#fff']]; B.insertAdjacentHTML('beforeend', `<svg width="${B.clientWidth}" height="${B.clientHeight}"><g transform="translate(${x} ${y}) rotate(${a})">${d.map(([o, l, c]) => `<path d="M0 ${(o - .11) * R} L${-L * l} ${(o + .0) * R} L0 ${(o + .17) * R}Z" fill="${c}"/>`).join('')}</g></svg>`); };
+if (m === 'icon') { for (const [x, w] of [[90, 90], [215, 26], [600, 120]]) B.insertAdjacentHTML('beforeend', `<div class="st" style="left:${x}px;width:${w}px"></div>`); streak(452, 358, 232, 560, -40); ball(800, 800, 452, 358, 238); }
+else { const s = new Stadium({ crowd: ['#c8102e', '#c8102e', '#f1f1f1', '#20212b'], seat: '#6d0b1b', boards: [' ', ' '], boardCol: '#ff2f4e' }), r = rend(2560, 1440); s.ball.visible = false; s.look(4, 6.2, 9, 44, 6.4, -6, 44); s.cam.aspect = 16 / 9; s.cam.updateProjectionMatrix(); r.render(s.scene || s.s || s, s.cam);
+  B.insertAdjacentHTML('beforeend', '<div class="ov"></div>'); for (const [x, w] of [[300, 120], [470, 30], [1500, 90], [2250, 140], [2440, 34]]) B.insertAdjacentHTML('beforeend', `<div class="st" style="left:${x}px;width:${w}px"></div>`); streak(1862, 716, 170, 560, -24); ball(2560, 1440, 1862, 716, 176);
+  B.insertAdjacentHTML('beforeend', '<div id="t">FOOTBALL NEWS<br><b>&amp; ANALYSIS</b></div><div id="s">THE STORY BEHIND THE SCORE</div>'); }
+window.ready = true;
+</script></body></html>
