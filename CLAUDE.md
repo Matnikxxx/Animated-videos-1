@@ -26,7 +26,7 @@ Reference frames from the user's examples are in `docs/style-refs/` (ex1: channe
 - **Channel 3:** blocky characters with more detail and realism (shading, textured clothes, accessories) and lively towns like ex2–ex5.
 
 ## Channel 1: narrated "how it works" explainers
-- Voice: ElevenLabs Liam (`TX3LPaxmHKxFdv7VOQHJ`), speed 1.12. If the allowance is used up, tell the user and ask. Never swap in another voice.
+- Voice (user's choice, from the nuclear reactor video on): the channel 4 voice, Chatterbox Turbo with VCTK speaker p273. Credit VCTK (CC BY 4.0) in the description.
 - Style: semi-realistic 3D CGI.
 - Captions: `tools/captions.py`, 1–3 words, white with yellow keywords.
 - Also: labels, badges and a gauge.
@@ -57,7 +57,7 @@ Reference frames from the user's examples are in `docs/style-refs/` (ex1: channe
 ## Channel 4: football news and analysis (long-form, 16:9, 1920×1080)
 - **Format:** about 10 minutes, built to hold viewers to the end: a hook, an early promise paid off later, a new twist or chart every 20–40 s, a fair counter-argument and a closing question.
 - **Facts:** research every claim in several current sources and list them in `PUBLISHING.md`. Transcripts from the user are for ideas only: do not copy them, and check their claims.
-- **Voice (this channel only, never channels 1–3):** Chatterbox Turbo with VCTK speaker p273 (`tools/chatter.py`, then `tools/align_takes.py`). Lively reading, no pitch change. Never add sighs, chuckles, huffing or puffing. Pauses are fine.
+- **Voice (also channel 1, never channel 3):** Chatterbox Turbo with VCTK speaker p273 (`tools/chatter.py`, then `tools/align_takes.py`). Lively reading, no pitch change. Never add sighs, chuckles, huffing or puffing. Pauses are fine.
 - **Pictures:**
   - Use free-licence photos (Wikimedia Commons) with credits on screen and in the description. CC BY-SA photos need the licence link and a note that they were changed.
   - No match footage, broadcast sound or club crests. Use plain shirt icons and our own 3D goals, labelled as illustrations.
