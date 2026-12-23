@@ -57,10 +57,11 @@ Reference frames from the user's examples are in `docs/style-refs/` (ex1: channe
 ## Channel 4: football news and analysis (long-form, 16:9, 1920×1080)
 - **Format:** about 10 minutes, built to hold viewers to the end: a hook, an early promise paid off later, a new twist or chart every 20–40 s, a fair counter-argument and a closing question.
 - **Facts:** research every claim in several current sources and list them in `PUBLISHING.md`. Transcripts from the user are for ideas only: do not copy them, and check their claims.
-- **Voice (also channel 1, never channel 3):** Chatterbox Turbo with VCTK speaker p273 (`tools/chatter.py`, then `tools/align_takes.py`). Lively reading, no pitch change. Never add sighs, chuckles, huffing or puffing. Pauses are fine.
+- **Voice (user's choice, all future channel 4 videos):** Chatterbox Turbo with VCTK speaker p232, the "documentary" voice (`tools/chatter.py`, then `tools/align_takes.py`). Keep one even, natural, human tone the whole way through. Do not raise the tone or add enthusiasm on surprising facts, and do not make it robotic. Never add sighs, chuckles, huffing or puffing. Pauses are fine.
 - **Pictures:**
-  - Use free-licence photos (Wikimedia Commons) with credits on screen and in the description. CC BY-SA photos need the licence link and a note that they were changed.
-  - No match footage, broadcast sound or club crests. Use plain shirt icons and our own 3D goals, labelled as illustrations.
+  - Use free-licence photos (Wikimedia Commons). Put the credits and licence links in the description only: no credits or photo watermarks on screen. Use sharp photos (about 1,000 px or more for a cut-out). CC BY-SA photos need the licence link and a note that they were changed.
+  - Show managers in manager clothes and players as players, with real photos. Never edit clothes onto anyone.
+  - No match footage, including fan phone clips, and no broadcast sound or club crests as graphics. Do not fill the gap with stock clips of random matches: the user does not want them. Use plain shirt icons and our own 3D goals, labelled as illustrations.
   - Do not edit real people beyond cropping, cutting out and grading.
 - **Captions:** none burned in. Supply an `.srt` in `output/`.
 - **Rendering:** `node tools/render.mjs <page> <frames> 30 <from> <to> 1920 1080`.

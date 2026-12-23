@@ -1,4 +1,4 @@
-"""Pick the best chatter.py take per line (right words, widest tone range) -> voice.wav + timing.json with word times.
+"""Pick the best chatter.py take per line (right words, steady tone) -> voice.wav + timing.json with word times.
 usage: align_takes.py <video dir with script.json> <work dir holding v/*.wav> [--asr]   (--asr only transcribes; resumable)"""
 import json,sys,re,glob,os,difflib,numpy as np,soundfile as sf,librosa,torch
 from transformers import pipeline
@@ -14,12 +14,13 @@ for f in todo:
     f0,_,_=librosa.pyin(a[:16000*14],fmin=75,fmax=400,sr=16000); q=np.nanpercentile(f0,[10,50,90])
     cache[f]=dict(w=[[c['text'].strip(),c['timestamp'][0],c['timestamp'][1]] for c in r['chunks']],rng=float(12*np.log2(q[2]/q[0])),med=float(q[1]),dur=len(a)/16000); json.dump(cache,open('asr.json','w'))
 if '--asr' in sys.argv: sys.exit()
+MED,RNG=(float(np.median([c[k] for c in cache.values()])) for k in ('med','rng'))  # the speaker's normal tone; takes far from it sound excited or flat
 wav=[];t=.35;lines=[];words=[];sr=24000;wav.append(np.zeros(int(.35*sr))); report=[]
 for l in J:
     say=[norm(x) for x in l.get('say',l['text']).replace('-',' ').split()]; best=None
     for f in sorted(x for x in cache if x.startswith(f"v/{l['id']:03d}_")):  # only takes already transcribed
         c=cache[f]; h=[NUM.get(norm(x[0]),norm(x[0])) for x in c['w'] for x in [x]]; sim=difflib.SequenceMatcher(None,' '.join(say),' '.join(h)).ratio()
-        wps=len(say)/c['dur']; sc=sim*30+min(c['rng'],10)*.35-abs(c['med']-168)*.03-(4 if wps<1.7 or wps>4.2 else 0)
+        wps=len(say)/c['dur']; sc=sim*30-abs(c['rng']-RNG)*.4-abs(c['med']-MED)*.08-(4 if wps<1.7 or wps>4.2 else 0)
         if best is None or sc>best[0]: best=(sc,f,sim,c,h,wps)
     sc,f,sim,c,h,wps=best; a,_=sf.read(f); i=np.where(np.abs(a)>.008)[0]; o=max(0,i[0]-int(.04*sr)); a=a[o:i[-1]+int(.12*sr)]; o/=sr
     act=a[np.abs(a)>.01]; a=a*(.085/np.sqrt((act**2).mean())); n=int(.012*sr); a[:n]*=np.linspace(0,1,n); a[-n*4:]*=np.linspace(1,0,n*4)
