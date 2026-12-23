@@ -1,0 +1,479 @@
+{
+ "lines": [
+  {
+   "id": 0,
+   "sec": "hook",
+   "text": "In September, the Ballon d'Or picked the thirty best footballers in the world. Thirty names. And Raphinha wasn't one of them.",
+   "gap": 0.6,
+   "say": "In September, the Ballon door picked the thirty best footballers in the world. Thirty names. And Rafinya wasn't one of them."
+  },
+  {
+   "id": 1,
+   "sec": "hook",
+   "text": "This season, he has played twenty-two games for Barcelona. And he has scored twenty-nine goals.",
+   "gap": 0.6
+  },
+  {
+   "id": 2,
+   "sec": "hook",
+   "text": "In the league, it's twenty-four goals in seventeen matches. Take away every penalty, and he has still scored more than Kylian Mbappé has with his.",
+   "gap": 0.5,
+   "say": "In the league, it's twenty-four goals in seventeen matches. Take away every penalty, and he has still scored more than Kylian Em-bappay has with his."
+  },
+  {
+   "id": 3,
+   "sec": "hook",
+   "text": "He's not even a striker. Or at least, he wasn't, until August.",
+   "gap": 0.5
+  },
+  {
+   "id": 4,
+   "sec": "hook",
+   "text": "And two and a half years ago, Barcelona fans were buying shirts with his number on the back, and somebody else's name above it. He had already decided to leave.",
+   "gap": 0.5
+  },
+  {
+   "id": 5,
+   "sec": "hook",
+   "text": "So how does a player go from that, to this? It comes down to one phone call, one empty position, and one thing he does that never shows up in the goals column. We'll get to all three. But first, you need to know where he came from.",
+   "gap": 0.9
+  },
+  {
+   "id": 6,
+   "sec": "roots",
+   "text": "Raphinha grew up in Restinga, a poor neighbourhood on the edge of Porto Alegre, in the south of Brazil.",
+   "gap": 0.4,
+   "say": "Rafinya grew up in Hesh-ching-ga, a poor neighbourhood on the edge of Porto Alegre, in the south of Brazil."
+  },
+  {
+   "id": 7,
+   "sec": "roots",
+   "text": "His parents worked hard, but there were days with no money for a snack after training. So he would stand in the street, and ask strangers to buy him something to eat. Some helped. Others called him a tramp.",
+   "gap": 0.6
+  },
+  {
+   "id": 8,
+   "sec": "roots",
+   "text": "He has said that many of his friends were lost to crime and drug trafficking. Football was his way out. The problem was, football didn't seem to want him.",
+   "gap": 0.5
+  },
+  {
+   "id": 9,
+   "sec": "roots",
+   "text": "At nineteen, he left a Brazilian club called Avaí without ever playing a single match for the first team.",
+   "gap": 0.5,
+   "say": "At nineteen, he left a Brazilian club called Ah-vah-ee without ever playing a single match for the first team."
+  },
+  {
+   "id": 10,
+   "sec": "roots",
+   "text": "But somebody had noticed him at a youth tournament. That somebody was Deco, the former Barcelona midfielder. He became his agent, and found him a club in Portugal.",
+   "gap": 0.5
+  },
+  {
+   "id": 11,
+   "sec": "roots",
+   "text": "Remember Deco. He comes back into this story later.",
+   "gap": 0.8
+  },
+  {
+   "id": 12,
+   "sec": "climb",
+   "text": "Now watch the price. Vitória Guimarães paid around six hundred thousand euros. Two years later, Sporting paid six and a half million.",
+   "gap": 0.4,
+   "say": "Now watch the price. Vitoria Gimmaraish paid around six hundred thousand euros. Two years later, Sporting paid six and a half million."
+  },
+  {
+   "id": 13,
+   "sec": "climb",
+   "text": "Rennes made him their record signing, at twenty-one million. Then Leeds got him for a little less than that. And that turned out to be a bargain.",
+   "gap": 0.5,
+   "say": "Ren made him their record signing, at twenty-one million. Then Leeds got him for a little less than that. And that turned out to be a bargain."
+  },
+  {
+   "id": 14,
+   "sec": "climb",
+   "text": "On the last day of the 2022 season, Leeds needed a result at Brentford to stay in the Premier League. Raphinha won a penalty. Raphinha scored the penalty. Leeds stayed up.",
+   "gap": 0.45,
+   "say": "On the last day of the twenty twenty-two season, Leeds needed a result at Brentford to stay in the Premier League. Rafinya won a penalty. Rafinya scored the penalty. Leeds stayed up."
+  },
+  {
+   "id": 15,
+   "sec": "climb",
+   "text": "Then he crossed the pitch on his knees. Two months later, Barcelona paid fifty-eight million euros for him.",
+   "gap": 0.6
+  },
+  {
+   "id": 16,
+   "sec": "climb",
+   "text": "That is almost a hundred times the first fee. And then, at the biggest club of his life, it all went quiet.",
+   "gap": 0.9
+  },
+  {
+   "id": 17,
+   "sec": "unwanted",
+   "text": "His first season at Barcelona. Ten goals. His second season. Ten goals. Not terrible. But not fifty-eight million either.",
+   "gap": 0.5
+  },
+  {
+   "id": 18,
+   "sec": "unwanted",
+   "text": "Under his first coach, Xavi, he played eighty-seven games, and lasted the full ninety minutes in eight of them. He said later that he knew in advance he would come off around the sixtieth minute.",
+   "gap": 0.55
+  },
+  {
+   "id": 19,
+   "sec": "unwanted",
+   "text": "Then, in the summer of 2024, Barcelona went looking for a new left winger. They wanted Nico Williams, who had just won the Euros with Spain.",
+   "gap": 0.45,
+   "say": "Then, in the summer of twenty twenty-four, Barcelona went looking for a new left winger. They wanted Nico Williams, who had just won the Euros with Spain."
+  },
+  {
+   "id": 20,
+   "sec": "unwanted",
+   "text": "Fans didn't wait for the deal. They were already getting shirts with Williams on the back, and the number eleven. Raphinha's number. While he was still wearing it.",
+   "gap": 0.6,
+   "say": "Fans didn't wait for the deal. They were already getting shirts with Williams on the back, and the number eleven. Rafinya's number. While he was still wearing it."
+  },
+  {
+   "id": 21,
+   "sec": "unwanted",
+   "text": "There was a huge offer from Saudi Arabia. And later, he admitted what was going through his head. I knew deep down that I was going to leave, he said. I had already made up my mind.",
+   "gap": 0.7
+  },
+  {
+   "id": 22,
+   "sec": "unwanted",
+   "text": "Then his phone rang.",
+   "gap": 0.7
+  },
+  {
+   "id": 23,
+   "sec": "unwanted",
+   "text": "It was Hansi Flick, Barcelona's brand new coach. He hadn't come to say goodbye. He asked for one thing. Don't decide anything until we have spoken.",
+   "gap": 0.5
+  },
+  {
+   "id": 24,
+   "sec": "unwanted",
+   "text": "He told Raphinha that he trusted him, and that he would be an important player. Raphinha stayed. And Nico Williams never came.",
+   "gap": 0.9,
+   "say": "He told Rafinya that he trusted him, and that he would be an important player. Rafinya stayed. And Nico Williams never came."
+  },
+  {
+   "id": 25,
+   "sec": "explosion",
+   "text": "So what does a bit of trust do for a footballer? This.",
+   "gap": 0.5
+  },
+  {
+   "id": 26,
+   "sec": "explosion",
+   "text": "Ten goals. Ten goals. Thirty-four goals.",
+   "gap": 0.5
+  },
+  {
+   "id": 27,
+   "sec": "explosion",
+   "text": "In October, Bayern Munich came to Barcelona. It was Raphinha's hundredth game for the club, and he was wearing the captain's armband. He scored inside the first minute.",
+   "gap": 0.4,
+   "say": "In October, Bayern Munich came to Barcelona. It was Rafinya's hundredth game for the club, and he was wearing the captain's armband. He scored inside the first minute."
+  },
+  {
+   "id": 28,
+   "sec": "explosion",
+   "text": "By the fifty-sixth, he had a hat-trick. Barcelona won four one. That was the night Europe looked up.",
+   "gap": 0.5
+  },
+  {
+   "id": 29,
+   "sec": "explosion",
+   "text": "By the end of that Champions League, he had thirteen goals and nine assists. Nobody in the competition had more goals, and nobody had more assists.",
+   "gap": 0.45
+  },
+  {
+   "id": 30,
+   "sec": "explosion",
+   "text": "Only one other Barcelona player had ever been involved in that many goals in a Champions League season. Lionel Messi.",
+   "gap": 0.4
+  },
+  {
+   "id": 31,
+   "sec": "explosion",
+   "text": "And it nearly ended in a final. In the semi-final, away to Inter Milan, he scored in the eighty-seventh minute. Barcelona were three minutes away.",
+   "gap": 0.45
+  },
+  {
+   "id": 32,
+   "sec": "explosion",
+   "text": "Inter equalised in stoppage time, and won it in extra time. Seven six, over two games.",
+   "gap": 0.6
+  },
+  {
+   "id": 33,
+   "sec": "explosion",
+   "text": "Still, Barcelona won the league, the cup, and the Super Cup. Thirty-four goals, and more than twenty assists. So where did that put him in the Ballon d'Or?",
+   "gap": 0.5,
+   "say": "Still, Barcelona won the league, the cup, and the Super Cup. Thirty-four goals, and more than twenty assists. So where did that put him in the Ballon door?"
+  },
+  {
+   "id": 34,
+   "sec": "explosion",
+   "text": "Fifth. His friend Neymar said that was too much of a joke. But the real joke was still a year away.",
+   "gap": 0.9
+  },
+  {
+   "id": 35,
+   "sec": "missing",
+   "text": "Because the next season, his body gave up on him. A hamstring in the autumn. Then the hamstring again in March, playing a friendly for Brazil.",
+   "gap": 0.45
+  },
+  {
+   "id": 36,
+   "sec": "missing",
+   "text": "He missed almost twenty games. And this is where we learn what he's really worth. Not when he plays. When he doesn't.",
+   "gap": 0.5
+  },
+  {
+   "id": 37,
+   "sec": "missing",
+   "text": "Up to that March injury, in the league and the Champions League, Barcelona won eighty-five percent of the games he played in. Without him, that dropped to fifty-eight.",
+   "gap": 0.6
+  },
+  {
+   "id": 38,
+   "sec": "missing",
+   "text": "The Champions League quarter-final came while he was injured. He watched both games against Atletico Madrid, and Barcelona went out, three two.",
+   "gap": 0.5
+  },
+  {
+   "id": 39,
+   "sec": "missing",
+   "text": "They still won the league. He still scored twenty-one goals in thirty-three games. Then came the World Cup.",
+   "gap": 0.4
+  },
+  {
+   "id": 40,
+   "sec": "missing",
+   "text": "In Brazil's second match, the hamstring went again. Raphinha left his second World Cup without a goal.",
+   "gap": 0.6,
+   "say": "In Brazil's second match, the hamstring went again. Rafinya left his second World Cup without a goal."
+  },
+  {
+   "id": 41,
+   "sec": "missing",
+   "text": "So when the Ballon d'Or list came out, he had gone from fifth in the world, to not in the top thirty.",
+   "gap": 0.6,
+   "say": "So when the Ballon door list came out, he had gone from fifth in the world, to not in the top thirty."
+  },
+  {
+   "id": 42,
+   "sec": "missing",
+   "text": "And that could easily have been the end of the story. He was twenty-nine, with a bad hamstring, and the best season of his life looked like it was behind him. It wasn't.",
+   "gap": 0.9
+  },
+  {
+   "id": 43,
+   "sec": "captain",
+   "text": "Remember that empty position? In the summer of 2026, Robert Lewandowski left Barcelona. So did Ferran Torres. The club wanted Julián Álvarez, and couldn't get him.",
+   "gap": 0.45,
+   "say": "Remember that empty position? In the summer of twenty twenty-six, Robert Lewandowski left Barcelona. So did Ferran Torres. The club wanted Hoolian Alvarez, and couldn't get him."
+  },
+  {
+   "id": 44,
+   "sec": "captain",
+   "text": "So the champions of Spain started the season without a proper number nine. And Flick looked at his left winger.",
+   "gap": 0.5
+  },
+  {
+   "id": 45,
+   "sec": "captain",
+   "text": "He gave him two things. The middle of the attack. And the captain's armband. Raphinha is the first Brazilian ever to be Barcelona's captain.",
+   "gap": 0.6,
+   "say": "He gave him two things. The middle of the attack. And the captain's armband. Rafinya is the first Brazilian ever to be Barcelona's captain."
+  },
+  {
+   "id": 46,
+   "sec": "captain",
+   "text": "The sixteenth of September, eight days after that list came out. Racing Santander. Seven two. Raphinha gets a hat-trick.",
+   "gap": 0.4,
+   "say": "The sixteenth of September, eight days after that list came out. Racing Santander. Seven two. Rafinya gets a hat-trick."
+  },
+  {
+   "id": 47,
+   "sec": "captain",
+   "text": "Three days later. Sevilla away. Barcelona go one nil down. Raphinha gets another hat-trick, and they win three one.",
+   "gap": 0.45,
+   "say": "Three days later. Sevilla away. Barcelona go one nil down. Rafinya gets another hat-trick, and they win three one."
+  },
+  {
+   "id": 48,
+   "sec": "captain",
+   "text": "After that game, somebody asked about the Ballon d'Or list. And the person who called it a joke wasn't his own coach. It was Sevilla's coach. The man he had just beaten.",
+   "gap": 0.6,
+   "say": "After that game, somebody asked about the Ballon door list. And the person who called it a joke wasn't his own coach. It was Sevilla's coach. The man he had just beaten."
+  },
+  {
+   "id": 49,
+   "sec": "captain",
+   "text": "And Raphinha? He said, I'm not talking about the Ballon d'Or. I'm talking about Barcelona.",
+   "gap": 0.7,
+   "say": "And Rafinya? He said, I'm not talking about the Ballon door. I'm talking about Barcelona."
+  },
+  {
+   "id": 50,
+   "sec": "captain",
+   "text": "In October, Real Madrid won the Clásico, two one. It's the only league game Barcelona have lost all season. Even then, Barcelona's goal was his.",
+   "gap": 0.5,
+   "say": "In October, Real Madrid won the Classico, two one. It's the only league game Barcelona have lost all season. Even then, Barcelona's goal was his."
+  },
+  {
+   "id": 51,
+   "sec": "captain",
+   "text": "November, Deportivo away. Another hat-trick. December, Celta Vigo. He comes off the bench and scores twice. That's a hundred goals for Barcelona, in a hundred and ninety-six games.",
+   "gap": 0.45
+  },
+  {
+   "id": 52,
+   "sec": "captain",
+   "text": "Three days after that, Manchester City. Haaland makes it one one, with seventeen minutes to go. Five minutes later, Dani Olmo finds Raphinha. Two one.",
+   "gap": 0.5,
+   "say": "Three days after that, Manchester City. Haaland makes it one one, with seventeen minutes to go. Five minutes later, Dani Olmo finds Rafinya. Two one."
+  },
+  {
+   "id": 53,
+   "sec": "captain",
+   "text": "And last Saturday, against Real Sociedad, he scored after thirty-four seconds. Then he bent in a free kick from an angle where most people would cross it. It wasn't even five minutes in.",
+   "gap": 0.8
+  },
+  {
+   "id": 54,
+   "sec": "numbers",
+   "text": "So let's put all of that together. This is the race to be top scorer in Spain. Mbappé, seventeen goals. In most seasons, that puts you first at Christmas. Raphinha has twenty-four.",
+   "gap": 0.5,
+   "say": "So let's put all of that together. This is the race to be top scorer in Spain. Em-bappay, seventeen goals. In most seasons, that puts you first at Christmas. Rafinya has twenty-four."
+  },
+  {
+   "id": 55,
+   "sec": "numbers",
+   "text": "And the whole of 2026? Mbappé scored thirty-eight goals for his club. Harry Kane, who won the Ballon d'Or, forty-one. Raphinha, forty-three.",
+   "gap": 0.5,
+   "say": "And the whole of twenty twenty-six? Em-bappay scored thirty-eight goals for his club. Harry Kane, who won the Ballon door, forty-one. Rafinya, forty-three."
+  },
+  {
+   "id": 56,
+   "sec": "numbers",
+   "text": "No Brazilian has ever scored more for Barcelona in one year. Not Ronaldinho. Not Rivaldo. Not Neymar, whose record he has just broken.",
+   "gap": 0.5
+  },
+  {
+   "id": 57,
+   "sec": "numbers",
+   "text": "Then there's the big one. In 2012, Messi finished a league season with fifty goals. Nobody in Spain has ever matched it. Raphinha needs twenty-six more, with twenty games left.",
+   "gap": 0.6,
+   "say": "Then there's the big one. In twenty twelve, Messi finished a league season with fifty goals. Nobody in Spain has ever matched it. Rafinya needs twenty-six more, with twenty games left."
+  },
+  {
+   "id": 58,
+   "sec": "numbers",
+   "text": "He probably won't get there. But the fact that we even have to do the maths tells you something.",
+   "gap": 0.8
+  },
+  {
+   "id": 59,
+   "sec": "why",
+   "text": "Which brings us to the third thing. The one that never shows up in the goals column.",
+   "gap": 0.5
+  },
+  {
+   "id": 60,
+   "sec": "why",
+   "text": "Watch what happens when Barcelona lose the ball. Most star forwards stop, and wait for somebody else to win it back. Raphinha turns, and sprints at the man who has it.",
+   "gap": 0.45,
+   "say": "Watch what happens when Barcelona lose the ball. Most star forwards stop, and wait for somebody else to win it back. Rafinya turns, and sprints at the man who has it."
+  },
+  {
+   "id": 61,
+   "sec": "why",
+   "text": "And that is the signal. Flick says Raphinha starts the pressing, and the others follow him. When the captain runs, nobody else gets to walk.",
+   "gap": 0.5,
+   "say": "And that is the signal. Flick says Rafinya starts the pressing, and the others follow him. When the captain runs, nobody else gets to walk."
+  },
+  {
+   "id": 62,
+   "sec": "why",
+   "text": "Defenders rush. They play the pass they didn't want to play. And Barcelona win the ball back close to goal, against a team that isn't ready.",
+   "gap": 0.45
+  },
+  {
+   "id": 63,
+   "sec": "why",
+   "text": "The second part is how he moves. A normal striker stands between the centre backs, where they can see him. Raphinha still thinks like a winger. He drifts away, then runs in behind, from the side they're not looking at.",
+   "gap": 0.5,
+   "say": "The second part is how he moves. A normal striker stands between the centre backs, where they can see him. Rafinya still thinks like a winger. He drifts away, then runs in behind, from the side they're not looking at."
+  },
+  {
+   "id": 64,
+   "sec": "why",
+   "text": "So the pressing, the running, and the goals are not three different things. They're the same thing. And it's why Flick said there is no better captain he could have.",
+   "gap": 0.9
+  },
+  {
+   "id": 65,
+   "sec": "doubt",
+   "text": "Now, let's be fair, because there is a case against him. Five of those twenty-four goals were penalties.",
+   "gap": 0.45
+  },
+  {
+   "id": 66,
+   "sec": "doubt",
+   "text": "The chances he has had would normally give you around seventeen goals. He's seven above that. Sometimes that means a great finisher. Sometimes it means a hot streak, and streaks cool down.",
+   "gap": 0.5
+  },
+  {
+   "id": 67,
+   "sec": "doubt",
+   "text": "He turned thirty this month. That hamstring has gone again and again. And Barcelona have an incredible team around him, with Pedri, Lamine Yamal and now Rodri.",
+   "gap": 0.5
+  },
+  {
+   "id": 68,
+   "sec": "doubt",
+   "text": "All true. But Mbappé has a great team around him too. So does Kane. And this isn't one good month. It's the third season in a row that Barcelona have been built around him.",
+   "gap": 0.9,
+   "say": "All true. But Em-bappay has a great team around him too. So does Kane. And this isn't one good month. It's the third season in a row that Barcelona have been built around him."
+  },
+  {
+   "id": 69,
+   "sec": "verdict",
+   "text": "Remember Deco, the man who spotted a skinny teenager nobody wanted? Today, he's Barcelona's sporting director. And this autumn, he gave that teenager a new contract.",
+   "gap": 0.55
+  },
+  {
+   "id": 70,
+   "sec": "verdict",
+   "text": "Barcelona are eight points clear at the top. They've won twelve in a row. And the captain is a player they once tried to replace.",
+   "gap": 0.55
+  },
+  {
+   "id": 71,
+   "sec": "verdict",
+   "text": "So is Raphinha one of the best players in the world? For me, that's not even the question any more. On what we've seen since August, nobody has been better.",
+   "gap": 0.6,
+   "say": "So is Rafinya one of the best players in the world? For me, that's not even the question any more. On what we've seen since August, nobody has been better."
+  },
+  {
+   "id": 72,
+   "sec": "verdict",
+   "text": "The real question is whether people will finally say it, or whether he'll have to score fifty first.",
+   "gap": 0.7
+  },
+  {
+   "id": 73,
+   "sec": "verdict",
+   "text": "So here's one for you. If the Ballon d'Or was handed out tonight, who gets it? Raphinha, Mbappé, Yamal, or somebody else? Tell me in the comments. This is 9 Football. See you in the next one.",
+   "gap": 1.6,
+   "say": "So here's one for you. If the Ballon door was handed out tonight, who gets it? Rafinya, Em-bappay, Yamal, or somebody else? Tell me in the comments. This is Nine Football. See you in the next one."
+  }
+ ]
+}
