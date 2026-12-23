@@ -54,7 +54,7 @@ Reference frames from the user's examples are in `docs/style-refs/` (ex1: channe
 - **Output:** `output/<slug>.mp4`, plus a thumbnail and `PUBLISHING.md` (titles, description, hashtags).
 
 ## Channel 4: football news and analysis (long-form, 16:9, 1920×1080)
-- **Name and look:** the channel is called "9 Football". Clean and flat: a lime (#b6ff2e) 9 with a football set in its bowl, white Barlow Condensed lettering, dark green background, 30-degree angles. No splashes, brush fonts or silhouettes (the user found those messy and generic). Source: `videos/premier-league-crisis/brand.html`.
+- **Name and look:** the channel is called "9 Football". Clean and flat: a lime (#b6ff2e) 9 with a football set in its bowl, white Barlow Condensed lettering, dark green background, 30-degree angles. No splashes, brush fonts or silhouettes (the user found those messy and generic). Source: `videos/premier-league-crisis/brand.html`. Thumbnails use the same look: `thumb.html` in that folder.
 - **Format:** about 10 minutes, built to hold viewers to the end: a hook, an early promise paid off later, a new twist or chart every 20–40 s, a fair counter-argument and a closing question.
 - **Facts:** research every claim in several current sources and list them in `PUBLISHING.md`. Transcripts from the user are for ideas only: do not copy them, and check their claims.
 - **Voice (user's choice, all future channel 4 videos):** Chatterbox Turbo with VCTK speaker p232, the "documentary" voice (`tools/chatter.py`, then `tools/align_takes.py`). Keep one even, natural, human tone the whole way through. Do not raise the tone or add enthusiasm on surprising facts, and do not make it robotic. Never add sighs, chuckles, huffing or puffing. Pauses are fine.
