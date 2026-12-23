@@ -24,6 +24,7 @@ export const KITS = { // plain colours only: no badges, sponsors or maker logos
   united: { shirt: '#c8102e', sleeve: '#c8102e', shorts: '#f4f4f4', socks: '#15151a', num: '#fff' }, city: { shirt: '#7cc1ec', sleeve: '#7cc1ec', shorts: '#f4f4f4', socks: '#7cc1ec', num: '#fff' },
   barca: { shirt: '#9c1840', sleeve: '#1d3f94', shorts: '#1b2f78', socks: '#1b2f78', num: '#f5c518', stripes: '#1d3f94' }, liverpool: { shirt: '#c00d23', sleeve: '#c00d23', shorts: '#c00d23', socks: '#c00d23', num: '#fff' },
   porto: { shirt: '#f3f5fa', sleeve: '#f3f5fa', shorts: '#1b4fb0', socks: '#f3f5fa', num: '#0d2b66', stripes: '#1b4fb0' }, chelsea: { shirt: '#1646b8', sleeve: '#1646b8', shorts: '#1646b8', socks: '#f4f4f4', num: '#fff' },
+  villa: { shirt: '#74203f', sleeve: '#9cc9ee', shorts: '#f4f4f4', socks: '#9cc9ee', num: '#fff' },
   gold: { shirt: '#f2b21b', sleeve: '#17171c', shorts: '#17171c', socks: '#f2b21b', num: '#17171c' }, keeper: { shirt: '#35c46a', sleeve: '#35c46a', shorts: '#1c7a41', socks: '#35c46a', num: '#fff' }, keeper2: { shirt: '#ff8a1e', sleeve: '#ff8a1e', shorts: '#b85a08', socks: '#ff8a1e', num: '#fff' },
 };
 const SKIN = ['#f0c3a0', '#8d5a3a', '#c98f66', '#5b3a27', '#e2ad86', '#a9714a'], HAIR = ['#1a1411', '#2a1c12', '#6b4526', '#c59a55', '#0e0c0c'];

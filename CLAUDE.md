@@ -1,6 +1,6 @@
-# Animated videos: three YouTube Shorts channels
+# Animated videos: four YouTube channels
 
-All videos are 1080×1920, 30 fps, H.264/AAC. Each one is rendered from code with Three.js in headless Chromium.
+Channels 1–3 are Shorts at 1080×1920. Channel 4 is long-form at 1920×1080. All are 30 fps, H.264/AAC. Each one is rendered from code with Three.js in headless Chromium.
 Each video lives in `videos/<name>/` with `scene.js`, `index.html`, `script.json`, `timing.json`, `audio.py`, `captions.ass` and `PUBLISHING.md`.
 Finished files go in `output/`.
 
@@ -26,7 +26,7 @@ Reference frames from the user's examples are in `docs/style-refs/` (ex1: channe
 - **Channel 3:** blocky characters with more detail and realism (shading, textured clothes, accessories) and lively towns like ex2–ex5.
 
 ## Channel 1: narrated "how it works" explainers
-- Voice: Liam, speed 1.12.
+- Voice: Liam, speed 1.12. Until the ElevenLabs free allowance resets on 20 Jan 2027, use the channel 4 voice.
 - Style: semi-realistic 3D CGI.
 - Captions: `tools/captions.py`, 1–3 words, white with yellow keywords.
 - Also: labels, badges and a gauge.
@@ -53,3 +53,14 @@ Reference frames from the user's examples are in `docs/style-refs/` (ex1: channe
   - Expressive faces (`setFace`: happy, smile, sad, shocked, angry, scared, smug, sleep) and poses (`pose`: walk, run, wave, point, cheer, shocked, sad, cry, think, sit, dance, scared).
 - **Audio:** an upbeat or suspenseful music loop under the voice, a whoosh on every cut, plus pops, coins, dings and stings for twists.
 - **Output:** `output/<slug>.mp4`, plus a thumbnail and `PUBLISHING.md` (titles, description, hashtags).
+
+## Channel 4: football news and analysis (long-form, 16:9, 1920×1080)
+- **Format:** about 10 minutes, built to hold viewers to the end: a hook, an early promise paid off later, a new twist or chart every 20–40 s, a fair counter-argument and a closing question.
+- **Facts:** research every claim in several current sources and list them in `PUBLISHING.md`. Transcripts from the user are for ideas only: do not copy them, and check their claims.
+- **Voice:** Chatterbox Turbo with VCTK speaker p273 (`tools/chatter.py`, then `tools/align_takes.py`). Lively reading, no pitch change. Never add sighs, chuckles, huffing or puffing. Pauses are fine.
+- **Pictures:**
+  - Use free-licence photos (Wikimedia Commons) with credits on screen and in the description. CC BY-SA photos need the licence link and a note that they were changed.
+  - No match footage, broadcast sound or club crests. Use plain shirt icons and our own 3D goals, labelled as illustrations.
+  - Do not edit real people beyond cropping, cutting out and grading.
+- **Captions:** none burned in. Supply an `.srt` in `output/`.
+- **Rendering:** `node tools/render.mjs <page> <frames> 30 <from> <to> 1920 1080`.
