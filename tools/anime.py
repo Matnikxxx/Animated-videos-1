@@ -1,7 +1,7 @@
 """Sharp free-licence photo -> anime drawing of the same person (FLUX.2 klein 4B, Apache 2.0, on the CPU). Resumable.
 usage: anime.py <model dir> jobs.json <out dir>
 jobs.json: [{"id": "run", "img": ["photo.jpg"], "crop": [x0, y0, x1, y1] (optional, 0-1), "size": [w, h], "seed": 1, "prompt": "..."}]
-Without "img" it draws from the prompt alone. "STYLE" in a prompt becomes the house style. Every kit is drawn plain: no crests, sponsors or maker's logos."""
+"plain": 0 leaves the no-logos line out (landscapes). Without "img" it draws from the prompt alone. "STYLE" in a prompt becomes the house style. Every kit is drawn plain: no crests, sponsors or maker's logos."""
 import sys, os, json, gc, time, torch
 from PIL import Image, ImageOps
 STYLE = ("High-end modern sports anime key visual, crisp clean black ink outlines with varied line weight, detailed cel shading with two shadow tones and bright rim light, "
@@ -22,7 +22,7 @@ if __name__ == '__main__':
     if not J: sys.exit()
     p = Flux2KleinPipeline.from_pretrained(M, transformer=None, vae=None, torch_dtype=torch.bfloat16); E = {}
     with torch.inference_mode():
-        for j in J: E[j['id']] = p.encode_prompt(prompt=j['prompt'].replace('STYLE', STYLE) + ' ' + PLAIN)[0]
+        for j in J: E[j['id']] = p.encode_prompt(prompt=j['prompt'].replace('STYLE', STYLE) + (' ' + PLAIN if j.get('plain', 1) else ''))[0]
         del p; gc.collect(); print('prompts done', flush=True)
         p = Flux2KleinPipeline.from_pretrained(M, text_encoder=None, torch_dtype=torch.bfloat16)  # one big part in memory at a time
         for j in J:

@@ -12,30 +12,32 @@ Raphinha has 24 league goals in 17 games, and he isn't even supposed to be a str
 
 CHAPTERS
 0:00 24 goals
-0:34 The empty shirt
-1:12 Left off the list
-1:40 Right foot, head, left foot
-2:14 How he does it
-3:26 The team that stopped him
-3:45 Three weeks
-4:33 Can he catch Messi?
-5:12 The case against him
-5:39 The question
+0:39 The empty shirt
+1:23 Left off the list
+1:55 Right foot, head, left foot
+2:34 How he does it
+3:57 The team that stopped him
+4:20 Three weeks
+5:16 Can he catch Messi?
+6:02 The case against him
+6:33 The question
 
 All numbers are correct up to 21 December 2026.
 
-The drawings and tactics boards are our own illustrations, not match footage. The boards show the kind of move, not an exact copy of each goal. Narrated with an AI voice (Kokoro, and the open VCTK speech corpus, CC BY 4.0). Independent commentary, not connected to FC Barcelona, UEFA or any club.
+The anime drawings are AI-made illustrations based on the photos listed below, in plain striped shirts. They and the tactics boards are not match footage, and the boards show the kind of move, not an exact copy of each goal. Narrated with an AI voice (Kokoro, open source). Independent commentary, not connected to FC Barcelona, UEFA or any club.
 
-PHOTOS (from Wikimedia Commons; cropped, cut out and graded, and some redrawn as illustrations with plain kit colours)
+PHOTOS (from Wikimedia Commons; cropped, cut out and graded, or redrawn as anime with plain kit colours)
 Raphinha Brazil V Morocco 13 June 2026-125: Bryan Berlin, CC BY-SA 4.0
+Raphinha Brazil V Morocco 13 June 2026-181: Bryan Berlin, CC BY-SA 4.0
 Raphinha Brazil V Morocco 13 June 2026-208: Bryan Berlin, CC BY-SA 4.0
 Raphinha Brazil V Morocco 13 June 2026-133: Bryan Berlin, CC BY-SA 4.0
 Raphinha Brazil V Morocco 13 June 2026-151: Bryan Berlin, CC BY-SA 4.0
 2022 Hansi Flick (cropped): Steffen Prößdorf, CC BY-SA 4.0
-Robert Lewandowski NYCFC v Chicago 25 July 2026-383: Bryan Berlin, CC BY-SA 4.0
+Robert Lewandowski (2025): Unknown author, CC BY 4.0
+Lamine Yamal Argentina v Spain 19 July 2026-214 (new cropped): Bryan Berlin, CC BY-SA 4.0
 Kylian Mbappe France v Senegal 16 June 2026-391: Bryan Berlin, CC BY-SA 4.0
 Erling Haaland Morocco v Norway 7 June 2026-51: Bryan Berlin, CC BY-SA 4.0
-Licence: https://creativecommons.org/licenses/by-sa/4.0
+Licences: https://creativecommons.org/licenses/by-sa/4.0 and https://creativecommons.org/licenses/by/4.0
 
 #raphinha #barcelona #football
 
@@ -127,15 +129,19 @@ Checked on 21–24 December 2026. Several news sites could not be opened directl
 
 ## Photo credits
 - Raphinha Brazil V Morocco 13 June 2026-125: Bryan Berlin, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Raphinha_Brazil_V_Morocco_13_June_2026-125.jpg
+- Raphinha Brazil V Morocco 13 June 2026-181: Bryan Berlin, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Raphinha_Brazil_V_Morocco_13_June_2026-181.jpg
 - Raphinha Brazil V Morocco 13 June 2026-208: Bryan Berlin, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Raphinha_Brazil_V_Morocco_13_June_2026-208.jpg
 - Raphinha Brazil V Morocco 13 June 2026-133: Bryan Berlin, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Raphinha_Brazil_V_Morocco_13_June_2026-133.jpg
 - Raphinha Brazil V Morocco 13 June 2026-151: Bryan Berlin, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Raphinha_Brazil_V_Morocco_13_June_2026-151.jpg
 - 2022 Hansi Flick (cropped): Steffen Prößdorf, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2022_Hansi_Flick_%28cropped%29.jpg
-- Robert Lewandowski NYCFC v Chicago 25 July 2026-383: Bryan Berlin, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Robert_Lewandowski_NYCFC_v_Chicago_25_July_2026-383.jpg
+- Robert Lewandowski (2025): Unknown author, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Robert_Lewandowski_%282025%29.jpg
+- Lamine Yamal Argentina v Spain 19 July 2026-214 (new cropped): Bryan Berlin, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lamine_Yamal_Argentina_v_Spain_19_July_2026-214_%28new_cropped%29.jpg
 - Kylian Mbappe France v Senegal 16 June 2026-391: Bryan Berlin, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Kylian_Mbappe_France_v_Senegal_16_June_2026-391.jpg
 - Erling Haaland Morocco v Norway 7 June 2026-51: Bryan Berlin, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Erling_Haaland_Morocco_v_Norway_7_June_2026-51.jpg
 
 ## Upload checklist
 - Video: `raphinha-season.mp4` (sent in the chat, or in `output/` if it is small enough for the repository).
 - Thumbnail: `output/raphinha-season_thumbnail.jpg`. Subtitles: `output/raphinha-season.srt`.
+- In YouTube Studio, answer **Yes** to "Altered or synthetic content" to be safe. The drawings are clearly drawings, but they show real people.
+- Anime drawings: made with `tools/anime.py` (FLUX.2 klein 4B, an open model, Apache 2.0) from the free-licence photos above. No crests, sponsors or maker's logos.
 - Music and sound effects are synthesised in `audio.py`. There is no broadcast sound.

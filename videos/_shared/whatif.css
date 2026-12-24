@@ -1,0 +1,16 @@
+@font-face { font-family: G; src: url(/assets/fonts/EBGaramond.ttf); font-weight: 400 800; }
+@font-face { font-family: G; src: url(/assets/fonts/EBGaramond-Italic.ttf); font-style: italic; font-weight: 400 800; }
+html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+canvas { display: block; }
+#ui { position: absolute; inset: 0; pointer-events: none; font-family: G, serif; color: #fff; }
+.sh { text-shadow: 0 2px 16px rgba(0,0,0,.85), 0 0 34px rgba(0,0,0,.6), 0 0 4px rgba(0,0,0,.9); }
+#title { position: absolute; left: 80px; right: 80px; top: 300px; text-align: center; font-size: 92px; line-height: 1.08; font-weight: 600; }
+#counter { position: absolute; left: 70px; top: 250px; }
+#counter .lab { font-size: 34px; letter-spacing: 5px; font-weight: 700; }
+#counter .num { font-size: 116px; line-height: 1; margin-top: 6px; font-weight: 600; font-variant-numeric: lining-nums tabular-nums; }
+#counter .sub { font-size: 33px; letter-spacing: 3px; font-weight: 700; opacity: .9; margin-top: 12px; }
+#cap { position: absolute; left: 70px; right: 70px; top: 1290px; text-align: center; font-size: 66px; line-height: 1.14; font-style: italic; font-weight: 600; }
+#flash, #dark { position: absolute; inset: 0; background: #fff; opacity: 0; } #dark { background: #000; }
+#vig { position: absolute; inset: 0; background: linear-gradient(rgba(0,0,0,.42), rgba(0,0,0,0) 32%, rgba(0,0,0,0) 58%, rgba(0,0,0,.5) 78%, rgba(0,0,0,.3)); }
+#end { position: absolute; inset: 0; background: #0b0d14; opacity: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+#end .t { font-size: 84px; font-weight: 600; padding: 0 90px; line-height: 1.1; } #end .f { margin-top: 50px; font-size: 32px; letter-spacing: 4px; line-height: 1.6; padding: 0 110px; opacity: .8; font-weight: 700; }
