@@ -82,8 +82,8 @@ shot(t12b, 34, [-1.3, 1.0, 2.9, -.85, .72, 0], [-1.1, .95, 2.3, -.88, .78, 0], t
 shot(mid(13), 38, [-.3, .1, 5.7, 0, .05, 0], [.1, .05, 5.2, 0, 0, 0], t => { bg('he_sleep', .36); const f = t < qB - .15 ? lerp(.05, 1.9, clamp((t - s13) / (qA + .2 - s13))) : lerp(2.4, 4.6, clamp((t - qB + .15) / .9)); cu(t, { ph: [6, .3], g: .65, f, over: { a: ramp(t, qA, qA + .4) * (1 - ramp(t, qW - .1, qW + .5)), v: ramp(t, qB + .1, qB + .5), in: 1 - ramp(t, qB + .05, qB + .2), out: ramp(t, qB + .2, qB + .4) } }); });
 // 14 rest and run
 const t14b = Wt(14, 'When', 1) - .12;
-shot(mid(14), 36, F0, F0, (t, u) => { bg('he_rest', .8, { sat: 1, z: .5 + u * .3 }); wh(t, { s: .62, y: -.75, ry: -.2 }); });
-shot(t14b, 36, F0, F0, (t, u) => { bg('he_run', .85, { sat: 1.05, z: .5 + u * .5, x: .12 * sin(u * 8), y: .06 * Math.abs(sin(u * 8)) }); wh(t, { s: .62, y: -.75, ry: .2 }); });
+shot(mid(14), 36, F0, F0, (t, u) => { bg('he_rest', .8, { sat: 1, z: .3 + u * .3, y: -.6 }); wh(t, { s: .46, y: -1.05, ry: -.2 }); });
+shot(t14b, 36, F0, F0, (t, u) => { bg('he_run', .85, { sat: 1.05, z: .3 + u * .4, x: .12 * sin(u * 8), y: -.3 + .06 * Math.abs(sin(u * 8)) }); wh(t, { s: .46, y: -1.05, ry: .2 }); });
 // 15 the end
 const t15b = Wt(15, 'And') - .12;
 shot(mid(15), 38, [-.9, .3, 7.0, 0, .2, 0], [.6, .2, 6.2, 0, .2, 0], t => { bg('he_run', .32); wh(t, { ry: .5 * (t - mid(15)) - .8 }); });
