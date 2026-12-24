@@ -29,7 +29,7 @@ Reference frames from the user's examples are in `docs/style-refs/` (ex1: channe
 - **Channel 3:** blocky characters with more detail and realism (shading, textured clothes, accessories) and lively towns like ex2–ex5.
 
 ## Channel 1: narrated "how it works" explainers
-- Voice (user's choice, permanent, from the rocket video on): Kokoro "am_puck", the same voice as channel 3 (`"engine": "kokoro", "kokoro_voice": "am_puck", "kokoro_speed": 1.0` in script.json). Only channel 4 uses the documentary voice.
+- Voice (user's choice, permanent, from the rocket video on): Kokoro "am_puck", the same voice as channel 3 (`"engine": "kokoro", "kokoro_voice": "am_puck", "kokoro_speed": 1.0` in script.json). Every channel now uses this voice.
 - Style: semi-realistic 3D CGI.
 - Captions: `tools/captions.py`, 1–3 words, white with yellow keywords.
 - Also: labels, badges and a gauge.
@@ -63,9 +63,11 @@ Reference frames from the user's examples are in `docs/style-refs/` (ex1: channe
 - **Shorts:**
   - Everything on screen is 3D illustration. No photos of real people.
   - Voice: Kokoro "am_puck", recorded with `tools/speak.py` so that names keep their exact sounds.
-- **Long-form pictures (user's choice, from the Raphinha season video on):** a mix of ink drawings, animated graphics and only the sharpest real photos, like `videos/raphinha-season` (`ink.js` has the desk, calendar, phone, tablet, cards, shirts and tilted tactics board). Something new every 2–4 s. Make drawings of players from sharp free-licence photos with `tools/ink.py`. Never use a blurry photo: draw it or show a shirt.
+- **Long-form pictures (user's choice, from the Raphinha season video on):** a mix of anime drawings, animated graphics and only the sharpest real photos, like `videos/raphinha-season` (`ink.js` has the desk, calendar, phone, cards, shirts, tilted tactics board, full-frame scenes and the manga page). Never use a blurry photo.
+- **Drawings of people (all football videos):** high-quality anime that looks like the real person, made with `tools/anime.py` from a sharp free-licence photo. Check likeness and skin tone against the photo. Do not use `tools/ink.py`: the user found those drawings horrible. Never copy or trace pictures from Pinterest or other artists. No crests, sponsors or maker's logos, including redrawn or anime versions of a crest.
 - **Long-form story:** stick to the subject. No childhood or background chapters.
-- **Voice (user's choice, all channel 4 long-form videos):** VCTK speaker p232, the "documentary" voice. The old text-to-speech said names differently in each take, so record with `tools/speak.py` (Kokoro bm_daniel, en-gb, exact name sounds from `tools/names.json`), convert to p232 with `tools/documentary.py`, then run `tools/check_names.py` and `tools/align_takes.py`. Keep one even, natural, human tone the whole way through. Do not raise the tone or add enthusiasm on surprising facts, and do not make it robotic. Never add sighs, chuckles, huffing or puffing. Pauses are fine.
+- **Voice (user's choice, permanent, all football videos):** Kokoro "am_puck" for long-form and Shorts. Record with `tools/speak.py` (exact name sounds from `tools/names.json`), then run `tools/check_names.py` and `tools/align_takes.py`. Do not use the documentary voice again. Keep one even, natural tone. Never add sighs, chuckles, huffing or puffing. Pauses are fine.
+- **Pace (long-form):** calm. The user found 177 words a minute too fast. Aim for about 150 (`kokoro_speed` .88, about half a second between sentences), hold most pictures 4–7 s, and use slow camera moves and soft transitions.
 - **Pictures:**
   - Use free-licence photos (Wikimedia Commons). Put the credits and licence links in the description only: no credits or photo watermarks on screen. Use sharp photos (about 1,000 px or more for a cut-out). CC BY-SA photos need the licence link and a note that they were changed.
   - Show managers in manager clothes and players as players, with real photos. Never edit clothes onto anyone.

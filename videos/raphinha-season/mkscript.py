@@ -77,7 +77,7 @@ for x in T.strip().split('\n'):
     if not x: continue
     t, _, g = x.partition('|'); s = t
     for a, b in SAY: s = re.sub(rf'(?<!\w){re.escape(a)}(?!\w)', b, s)
-    l = dict(id=len(L), text=t, gap=float(g or .15))
+    l = dict(id=len(L), text=t, gap=round(float(g or .15) * 1.3 + .42, 2))
     if s != t: l['say'] = s
     L.append(l)
-json.dump(dict(kokoro_voice='bm_daniel', kokoro_lang='en-gb', kokoro_speed=.95, lines=L), open(os.path.join(os.path.dirname(__file__), 'script.json'), 'w'), ensure_ascii=False, indent=1); print(len(L), 'lines', sum(len(l['text'].split()) for l in L), 'words')
+json.dump(dict(kokoro_voice='am_puck', kokoro_lang='en-us', kokoro_speed=.88, lines=L), open(os.path.join(os.path.dirname(__file__), 'script.json'), 'w'), ensure_ascii=False, indent=1); print(len(L), 'lines', sum(len(l['text'].split()) for l in L), 'words')

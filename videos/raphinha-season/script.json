@@ -1,330 +1,330 @@
 {
- "kokoro_voice": "bm_daniel",
- "kokoro_lang": "en-gb",
- "kokoro_speed": 0.95,
+ "kokoro_voice": "am_puck",
+ "kokoro_lang": "en-us",
+ "kokoro_speed": 0.88,
  "lines": [
   {
    "id": 0,
    "text": "Twenty-four goals. In seventeen league games. And he's not even supposed to be a striker.",
-   "gap": 0.15
+   "gap": 0.61
   },
   {
    "id": 1,
    "text": "This is Raphinha's season. And right now, nobody in Spain can live with him.",
-   "gap": 0.3,
+   "gap": 0.81,
    "say": "This is Rafinya's season. And right now, nobody in Spain can live with him."
   },
   {
    "id": 2,
    "text": "He's seven goals clear of Kylian Mbappé. He's ahead of where Lionel Messi was, in the year Messi scored fifty.",
-   "gap": 0.15,
+   "gap": 0.61,
    "say": "He's seven goals clear of Kylian Em-bappay. He's ahead of where Lionel Messi was, in the year Messi scored fifty."
   },
   {
    "id": 3,
    "text": "And in September, the Ballon d'Or looked at the whole world, picked thirty players, and left him out.",
-   "gap": 0.35
+   "gap": 0.88
   },
   {
    "id": 4,
    "text": "So how did a winger turn into the most dangerous number nine in Spain? There are three things he does that defenders can't solve. And then there's the big question. Can he really catch Messi?",
-   "gap": 0.7
+   "gap": 1.33
   },
   {
    "id": 5,
    "text": "It starts with a problem. In the summer, Barcelona ran out of strikers.",
-   "gap": 0.15
+   "gap": 0.61
   },
   {
    "id": 6,
    "text": "Robert Lewandowski left. Ferran Torres left. They wanted Julián Álvarez, and they couldn't get him.",
-   "gap": 0.15,
+   "gap": 0.61,
    "say": "Robert Levandofski left. Ferran Torres left. They wanted Hoolian Alvarez, and they couldn't get him."
   },
   {
    "id": 7,
    "text": "So the champions of Spain were about to start a season with nobody in the middle.",
-   "gap": 0.3
+   "gap": 0.81
   },
   {
    "id": 8,
    "text": "Hansi Flick looked around his dressing room, and picked his left winger.",
-   "gap": 0.15,
+   "gap": 0.61,
    "say": "Hanzy Flick looked around his dressing room, and picked his left winger."
   },
   {
    "id": 9,
    "text": "And he gave him something else, too. The captain's armband. No Brazilian had ever been Barcelona's captain before.",
-   "gap": 0.3
+   "gap": 0.81
   },
   {
    "id": 10,
    "text": "First game. Elche, away. Raphinha wins a penalty, and scores it. Then he sets one up. Then he scores again. Five nil.",
-   "gap": 0.15,
+   "gap": 0.61,
    "say": "First game. Elchay, away. Rafinya wins a penalty, and scores it. Then he sets one up. Then he scores again. Five nil."
   },
   {
    "id": 11,
    "text": "It looked like a nice little experiment. And then, the list came out.",
-   "gap": 0.6
+   "gap": 1.2
   },
   {
    "id": 12,
    "text": "The eighth of September. Thirty names for the Ballon d'Or. A year earlier, he had finished fifth. This time, he wasn't on it at all.",
-   "gap": 0.15
+   "gap": 0.61
   },
   {
    "id": 13,
    "text": "Flick said he was far too good not to be there. The captain didn't say much. He just started scoring.",
-   "gap": 0.3
+   "gap": 0.81
   },
   {
    "id": 14,
    "text": "The very next night, Feyenoord, in the Champions League. Two goals.",
-   "gap": 0.15,
+   "gap": 0.61,
    "say": "The very next night, Fye-noord, in the Champions League. Two goals."
   },
   {
    "id": 15,
    "text": "One week later, Racing Santander. Seven two. A hat-trick.",
-   "gap": 0.15,
+   "gap": 0.61,
    "say": "One week later, Racing Santandair. Seven two. A hat-trick."
   },
   {
    "id": 16,
    "text": "Three days after that, Sevilla. Another hat-trick. And this one was special, because every goal came from a different place.",
-   "gap": 0.3,
+   "gap": 0.81,
    "say": "Three days after that, Seh-vee-ya. Another hat-trick. And this one was special, because every goal came from a different place."
   },
   {
    "id": 17,
    "text": "Number one. Barcelona are losing. The pass comes through, and he finishes with his right foot.",
-   "gap": 0.15
+   "gap": 0.61
   },
   {
    "id": 18,
    "text": "Number two. Yamal chips the ball across, and this time, it's his head.",
-   "gap": 0.15
+   "gap": 0.61
   },
   {
    "id": 19,
    "text": "Number three. Yamal slips him in behind, and he lifts it over the goalkeeper, with his left.",
-   "gap": 0.15
+   "gap": 0.61
   },
   {
    "id": 20,
    "text": "Right foot. Head. Left foot. They call that the perfect hat-trick.",
-   "gap": 0.35
+   "gap": 0.88
   },
   {
    "id": 21,
    "text": "After the game, somebody brought up the Ballon d'Or list. And it was Sevilla's coach, the man who had just lost, who called it a joke.",
-   "gap": 0.15,
+   "gap": 0.61,
    "say": "After the game, somebody brought up the Ballon d'Or list. And it was Seh-vee-ya's coach, the man who had just lost, who called it a joke."
   },
   {
    "id": 22,
    "text": "Seven league games in, he had twelve goals. When Messi had his great start in 2017, he had eleven.",
-   "gap": 0.7,
+   "gap": 1.33,
    "say": "Seven league games in, he had twelve goals. When Messi had his great start in twenty seventeen, he had eleven."
   },
   {
    "id": 23,
    "text": "So how is he doing it? Well, he doesn't play like a normal striker. And that's the whole point.",
-   "gap": 0.15
+   "gap": 0.61
   },
   {
    "id": 24,
    "text": "Thing one. He disappears.",
-   "gap": 0.3
+   "gap": 0.81
   },
   {
    "id": 25,
    "text": "A normal number nine stands between the two centre backs. They can see him. They can touch him. They love that.",
-   "gap": 0.15
+   "gap": 0.61
   },
   {
    "id": 26,
    "text": "Raphinha walks away from them. He drops deep, or he drifts out to the side. And now those defenders have a question. Do we follow him, or do we stay?",
-   "gap": 0.15,
+   "gap": 0.61,
    "say": "Rafinya walks away from them. He drops deep, or he drifts out to the side. And now those defenders have a question. Do we follow him, or do we stay?"
   },
   {
    "id": 27,
    "text": "If one of them follows, there's a hole behind him, and Yamal runs straight into it. If nobody follows, he gets the ball with time to turn.",
-   "gap": 0.35
+   "gap": 0.88
   },
   {
    "id": 28,
    "text": "Thing two. He comes from the blind side.",
-   "gap": 0.15
+   "gap": 0.61
   },
   {
    "id": 29,
    "text": "Defenders watch the ball. So he starts his run behind their shoulder, the way a winger would. By the time they turn around, he's gone.",
-   "gap": 0.35
+   "gap": 0.88
   },
   {
    "id": 30,
    "text": "And thing three is the one you never see in the highlights. It's what he does without the ball.",
-   "gap": 0.15
+   "gap": 0.61
   },
   {
    "id": 31,
    "text": "When Barcelona lose it, a lot of star forwards stop, and put their hands on their hips. Raphinha sprints at the man who has it.",
-   "gap": 0.15,
+   "gap": 0.61,
    "say": "When Barcelona lose it, a lot of star forwards stop, and put their hands on their hips. Rafinya sprints at the man who has it."
   },
   {
    "id": 32,
    "text": "Flick says the pressing starts with him, and the others follow. One man runs, and suddenly the whole team is running.",
-   "gap": 0.15
+   "gap": 0.61
   },
   {
    "id": 33,
    "text": "The defender rushes. The pass is bad. And Barcelona have the ball back, close to goal, against a team that isn't ready.",
-   "gap": 0.3
+   "gap": 0.81
   },
   {
    "id": 34,
    "text": "Drift. Run. Press. Everybody knows it's coming. Stopping it is the hard part.",
-   "gap": 0.6
+   "gap": 1.2
   },
   {
    "id": 35,
    "text": "One team did stop it. The twenty-fifth of October. The Clásico.",
-   "gap": 0.15,
+   "gap": 0.61,
    "say": "One team did stop it. The twenty-fifth of October. The Classico."
   },
   {
    "id": 36,
    "text": "Barcelona had won nine league games in a row. Mbappé scores. Raphinha makes it one one. And then, in the eighty-seventh minute, Mbappé again. Real Madrid win.",
-   "gap": 0.15,
+   "gap": 0.61,
    "say": "Barcelona had won nine league games in a row. Em-bappay scores. Rafinya makes it one one. And then, in the eighty-seventh minute, Em-bappay again. Real Madrid win."
   },
   {
    "id": 37,
    "text": "So people started asking the obvious question. Was it just a hot start?",
-   "gap": 0.4
+   "gap": 0.94
   },
   {
    "id": 38,
    "text": "He answered that in three weeks.",
-   "gap": 0.5
+   "gap": 1.07
   },
   {
    "id": 39,
    "text": "The twenty-ninth of November. Deportivo. One goal just after half-time. One near the end. One in stoppage time. His third hat-trick of the season.",
-   "gap": 0.15
+   "gap": 0.61
   },
   {
    "id": 40,
    "text": "The fifth of December. Celta Vigo. He starts on the bench. He comes on, scores twice, and reaches a hundred goals for Barcelona.",
-   "gap": 0.3,
+   "gap": 0.81,
    "say": "The fifth of December. Selta Veego. He starts on the bench. He comes on, scores twice, and reaches a hundred goals for Barcelona."
   },
   {
    "id": 41,
    "text": "Three days later, Manchester City. Haaland makes it one one. Five minutes after that, Dani Olmo finds him, and he hits it low, into the corner. Two one.",
-   "gap": 0.15,
+   "gap": 0.61,
    "say": "Three days later, Manchester City. Haaland makes it one one. Five minutes after that, Danny Olmo finds him, and he hits it low, into the corner. Two one."
   },
   {
    "id": 42,
    "text": "And then, the nineteenth of December. Real Sociedad. Watch the clock.",
-   "gap": 0.3,
+   "gap": 0.81,
    "say": "And then, the nineteenth of December. Ray-al Sociedad. Watch the clock."
   },
   {
    "id": 43,
    "text": "Thirty-four seconds. Goal.",
-   "gap": 0.15
+   "gap": 0.61
   },
   {
    "id": 44,
    "text": "Four minutes, forty-six seconds. A free kick, from an angle where everybody expects a cross. He shoots. Goal.",
-   "gap": 0.3
+   "gap": 0.81
   },
   {
    "id": 45,
    "text": "Two goals inside five minutes. No Barcelona player had done that in the league since nineteen eighty-eight.",
-   "gap": 0.7
+   "gap": 1.33
   },
   {
    "id": 46,
    "text": "So let's look at the numbers. This is the race to be top scorer in Spain, at Christmas. Mbappé, seventeen. Raphinha, twenty-four.",
-   "gap": 0.15,
+   "gap": 0.61,
    "say": "So let's look at the numbers. This is the race to be top scorer in Spain, at Christmas. Em-bappay, seventeen. Rafinya, twenty-four."
   },
   {
    "id": 47,
    "text": "In all competitions, it's twenty-nine goals, in twenty-two games.",
-   "gap": 0.35
+   "gap": 0.88
   },
   {
    "id": 48,
    "text": "Now, the big one. In 2012, Messi finished a league season with fifty goals. Nobody in Spain has ever matched it.",
-   "gap": 0.15,
+   "gap": 0.61,
    "say": "Now, the big one. In twenty twelve, Messi finished a league season with fifty goals. Nobody in Spain has ever matched it."
   },
   {
    "id": 49,
    "text": "After his first seventeen games that season, Messi had seventeen. After his first seventeen, Raphinha has twenty-four.",
-   "gap": 0.15,
+   "gap": 0.61,
    "say": "After his first seventeen games that season, Messi had seventeen. After his first seventeen, Rafinya has twenty-four."
   },
   {
    "id": 50,
    "text": "But here's the part people forget. Messi then scored thirty-three more.",
-   "gap": 0.15
+   "gap": 0.61
   },
   {
    "id": 51,
    "text": "To catch him, Raphinha needs twenty-six, and there are twenty games left. That's more than one a game, every game, until the summer.",
-   "gap": 0.6,
+   "gap": 1.2,
    "say": "To catch him, Rafinya needs twenty-six, and there are twenty games left. That's more than one a game, every game, until the summer."
   },
   {
    "id": 52,
    "text": "And there is a case against him. Five of those twenty-four were penalties.",
-   "gap": 0.15
+   "gap": 0.61
   },
   {
    "id": 53,
    "text": "The chances he's had would normally give you around seventeen goals. He's seven above that. Great finishers can do that. Lucky ones can too, for a while.",
-   "gap": 0.15
+   "gap": 0.61
   },
   {
    "id": 54,
    "text": "He turned thirty this month. And his hamstring has let him down before.",
-   "gap": 0.3
+   "gap": 0.81
   },
   {
    "id": 55,
    "text": "So, no, he probably won't get to fifty. But take away every single penalty, and he still has nineteen. That's more than Mbappé has with his.",
-   "gap": 0.6,
+   "gap": 1.2,
    "say": "So, no, he probably won't get to fifty. But take away every single penalty, and he still has nineteen. That's more than Em-bappay has with his."
   },
   {
    "id": 56,
    "text": "In August, he was the answer to a problem. A winger, filling an empty space.",
-   "gap": 0.15
+   "gap": 0.61
   },
   {
    "id": 57,
    "text": "By Christmas, Barcelona are eight points clear, and every defender in Spain is looking over his shoulder.",
-   "gap": 0.35
+   "gap": 0.88
   },
   {
    "id": 58,
    "text": "So the next time somebody writes down the thirty best players in the world, here's my question. Is Raphinha on that list? Or is he at the top of it?",
-   "gap": 0.15,
+   "gap": 0.61,
    "say": "So the next time somebody writes down the thirty best players in the world, here's my question. Is Rafinya on that list? Or is he at the top of it?"
   },
   {
    "id": 59,
    "text": "Tell me in the comments. And I'll see you in the next one.",
-   "gap": 0.15
+   "gap": 0.61
   }
  ]
 }
