@@ -58,7 +58,7 @@ Reference frames from the user's examples are in `docs/style-refs/` (ex1: channe
 - **Output:** `output/<slug>.mp4`, plus a thumbnail and `PUBLISHING.md` (titles, description, hashtags).
 
 ## Channel 4: football news and analysis (long-form, 16:9, 1920×1080)
-- **Name and look:** the channel is called "9 Football". Clean and flat: a lime (#b6ff2e) 9 with a football set in its bowl, white Barlow Condensed lettering, dark green background, 30-degree angles. No splashes, brush fonts or silhouettes (the user found those messy and generic). Source: `videos/premier-league-crisis/brand.html`. Use this branding only for the channel page. Never put the 9 Football name, logo or look on Shorts, thumbnails or inside videos.
+- **Name and look (user's own design, replaces "9 Football"):** "LTF" in black with an orange (#ff5200) T, thin grey and orange pitch lines on off-white (#f6f5ef). Source: `videos/_shared/ltf-brand.html`; files: `output/ltf_banner.png`, `output/ltf_profile.png`. Use this branding only for the channel page. Never put a channel name, logo or look on Shorts, thumbnails or inside videos.
 - **Format:** about 10 minutes, built to hold viewers to the end: a hook, an early promise paid off later, a new twist or chart every 20–40 s, a fair counter-argument and a closing question.
 - **Facts:** research every claim in several current sources and list them in `PUBLISHING.md`. Transcripts from the user are for ideas only: do not copy them, and check their claims.
 - **Shorts:**

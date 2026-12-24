@@ -1,0 +1,34 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>LTF banner and profile picture</title><style>body{margin:0;background:#f6f5ef}svg{display:block}</style></head><body><script>
+// Football channel branding, redrawn from the user's own banner. #banner = 2560x1440 (logo inside the 1546x423 area every device shows), #pfp = 800x800, #check = device crops
+const O = '#ff5200', D = '#dd5a1c', K = '#121212', G = '#b4b4ae', BG = '#f6f5ef';
+const r = (x, y, w, h, c, s) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="none" stroke="${c}" stroke-width="${s}"/>`, l = (a, b, c, d, k = G, s = 2) => `<line x1="${a}" y1="${b}" x2="${c}" y2="${d}" stroke="${k}" stroke-width="${s}"/>`, ci = (x, y, R, c, s) => `<circle cx="${x}" cy="${y}" r="${R}" fill="none" stroke="${c}" stroke-width="${s}"/>`, dot = (x, y, R) => `<circle cx="${x}" cy="${y}" r="${R}" fill="${D}"/>`;
+// letters measured from the user's file: 344 x 281 units
+const logo = (cx, cy, h) => { const k = h / 281; return `<g transform="translate(${cx - 172 * k} ${cy - h / 2}) scale(${k})"><path fill="${K}" d="M0 0H54V229H121V281H0ZM211 68H264V113H331V165H264V281H211ZM264 0H344V52H264Z"/><path fill="${O}" d="M79 0H249V52H191V281H137V52H79Z"/></g>`; };
+// penalty area opening towards dir (1 = right, -1 = left), goal line at x
+const box = (x, cy, d, k, s, spot = 1) => { const p = (a, b) => `${x + d * a * k} ${cy + b * k}`, R = 92 * k; return `<path fill="none" stroke="${D}" stroke-width="${s}" d="M${p(0, -175)}L${p(152, -175)}L${p(152, 175)}L${p(0, 175)}M${p(0, -78)}L${p(52, -78)}L${p(52, 78)}L${p(0, 78)}M${p(152, -64)}A${R} ${R} 0 0 ${d > 0 ? 1 : 0} ${p(152, 64)}"/>` + (spot ? dot(x + d * 102 * k, cy, 4 * k + 1) : ''); };
+const ball = (cx, cy, R, s) => { const f = (1 + 5 ** .5) / 2, V = []; const ev = (a, b, c) => { for (const i of a ? [1, -1] : [1]) for (const j of b ? [1, -1] : [1]) for (const k of c ? [1, -1] : [1]) for (const p of [[a * i, b * j, c * k], [c * k, a * i, b * j], [b * j, c * k, a * i]]) V.push(p); }; ev(0, 1, 3 * f); ev(1, 2 + f, 2 * f); ev(f, 2, 2 * f + 1); const n = Math.hypot(1, 3 * f), rot = ([x, y, z]) => { const a = .36, b = .2; [y, z] = [y * Math.cos(a) - z * Math.sin(a), y * Math.sin(a) + z * Math.cos(a)]; [x, z] = [x * Math.cos(b) + z * Math.sin(b), -x * Math.sin(b) + z * Math.cos(b)]; return [x / n, y / n, z / n]; }; let o = `<circle cx="${cx}" cy="${cy}" r="${R}" fill="${BG}" stroke="${K}" stroke-width="${s * 1.3}"/>`; for (let i = 0; i < V.length; i++) for (let j = 0; j < i; j++) if (Math.abs(Math.hypot(...V[i].map((v, q) => v - V[j][q])) - 2) < .01) { const a = rot(V[i]), b = rot(V[j]); if (a[2] > -.02 && b[2] > -.02) o += l(cx + a[0] * R, cy + a[1] * R, cx + b[0] * R, cy + b[1] * R, K, s); } return o; };
+const cut = (x, y, h, w) => `<rect x="${x - w / 2}" y="${y - h / 2}" width="${w}" height="${h}" fill="${BG}"/>`;
+function banner() {
+  const cx = 1280, cy = 720, T = 526, B = 914; let s = `<rect width="2560" height="1440" fill="${BG}"/>`;
+  // big pitch that only TVs show in full
+  s += r(60, 60, 2440, 1320, G, 2.5) + l(cx, 0, cx, 1440) + l(0, cy, 2560, cy) + l(cx - 720, 0, cx + 720, 1440) + l(cx + 720, 0, cx - 720, 1440) + ci(cx, cy, 660, G, 3) + ci(cx, cy, 452, G, 2);
+  for (const x of [330, 560, 2000, 2230]) s += l(x, 60, x, 1380); for (const y of [290, 1150]) s += l(60, y, 2500, y);
+  for (const [d, y] of [[1, 60], [-1, 1380]]) { s += `<g transform="rotate(${d > 0 ? 90 : -90} ${cx} ${y})">${box(cx, y, 1, 1.24, 4, d > 0)}</g>`; }
+  s += ball(cx, 1380 - 126, 46, 3);
+  for (const [x, y, a] of [[60, 60, 0], [2500, 60, 90], [2500, 1380, 180], [60, 1380, 270]]) s += `<path transform="translate(${x} ${y}) rotate(${a})" d="M34 0A34 34 0 0 1 0 34" fill="none" stroke="${G}" stroke-width="2.5"/>`;
+  for (const [i, j] of [[-1, -1], [1, -1], [1, 1], [-1, 1]]) s += `<path transform="translate(${cx + i * 395} ${cy + j * 395}) scale(${i} ${j})" d="M-24 26A48 48 0 0 0 26 -24" fill="none" stroke="${K}" stroke-width="3.5"/>`;
+  // the strip every device shows: a complete small pitch round the logo
+  s += `<rect x="0" y="${T}" width="2560" height="${B - T}" fill="${BG}"/>` + l(0, cy, 2560, cy) + l(0, T, 2560, T, G, 2.5) + l(0, B, 2560, B, G, 2.5) + l(cx, T, cx, B) + l(cx - 194, T, cx + 194, B) + l(cx + 194, T, cx - 194, B);
+  for (const d of [-1, 1]) { const e = cx + d * 752; s += l(e, T, e, B, G, 2.5) + box(e, cy, -d, 1.0, 4, d < 0) + l(cx + d * 420, T, cx + d * 420, B) + l(cx + d * 420, T + 90, cx + d * 200, T + 90) + l(cx + d * 420, B - 90, cx + d * 200, B - 90) + r(d > 0 ? e : e - 16, cy - 40, 16, 80, G, 2.5); // goals
+    for (const y of [T, B]) s += `<path d="M${e - d * 22} ${y}A22 22 0 0 ${(d > 0) === (y === T) ? 0 : 1} ${e} ${y + (y === T ? 22 : -22)}" fill="none" stroke="${G}" stroke-width="2.5"/>`;
+    s += box(cx + d * 1190, cy, -d, .92, 4) + l(cx + d * 1190, T, cx + d * 1190, B, G, 2.5) + l(cx + d * 900, T, cx + d * 900, B); }
+  s += `<circle cx="${cx}" cy="${cy}" r="194" fill="${BG}" stroke="${G}" stroke-width="3"/>` + l(cx - 194, cy, cx + 194, cy) + l(cx, T, cx, B) + l(cx - 137, cy - 137, cx + 137, cy + 137) + l(cx + 137, cy - 137, cx - 137, cy + 137) + ci(cx, cy, 78, K, 3.5) + ball(cx + 752 - 102, cy, 25, 2) + logo(cx, cy, 246);
+  return `<svg width="2560" height="1440" viewBox="0 0 2560 1440">${s}</svg>`;
+}
+function pfp() { const c = 400; let s = `<rect width="800" height="800" fill="${BG}"/>` + l(c, 0, c, 800) + l(0, c, 800, c) + l(0, 0, 800, 800) + l(800, 0, 0, 800) + ci(c, c, 372, G, 4) + ci(c, c, 128, K, 6);
+  for (const a of [0, 90, 180, 270]) s += `<g transform="rotate(${a} ${c} ${c})"><path d="M${c - 118} 38V104H${c + 118}V38M${c - 46} 104A62 62 0 0 0 ${c + 46} 104" fill="none" stroke="${D}" stroke-width="5"/></g>`;
+  return `<svg width="800" height="800" viewBox="0 0 800 800">${s}${logo(c, c, 400)}</svg>`; }
+const show = { '#pfp': pfp, '#banner': banner };
+if (location.hash === '#check') { const crop = (w, h, W, n) => `<div style="margin:14px;font:22px sans-serif">${n}<div style="width:${W}px;height:${W * h / w}px;overflow:hidden;outline:2px solid #333"><div style="transform:scale(${W / w});transform-origin:0 0;width:${w}px;height:${h}px;overflow:hidden"><div style="margin:${-(1440 - h) / 2}px 0 0 ${-(2560 - w) / 2}px">${banner()}</div></div></div></div>`; document.body.innerHTML = crop(2560, 1440, 1000, 'TV') + crop(2560, 423, 1000, 'Computer') + crop(1855, 423, 725, 'Tablet') + crop(1546, 423, 400, 'Phone') + `<div style="position:absolute;left:800px;top:880px;display:flex;gap:20px;align-items:end">${[200, 98, 40].map(z => `<div style="width:${z}px;height:${z}px;border-radius:50%;overflow:hidden;outline:1px solid #999"><div style="transform:scale(${z / 800});transform-origin:0 0">${pfp()}</div></div>`).join('')}</div>`; }
+else document.body.innerHTML = (show[location.hash] || banner)();
+</script></body></html>
