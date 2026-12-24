@@ -30,13 +30,13 @@ Reference frames from the user's examples are in `docs/style-refs/` (ex1: channe
 
 ## Channel 1: narrated "how it works" explainers
 - Voice (user's choice, permanent, from the rocket video on): Kokoro "am_puck", the same voice as channel 3 (`"engine": "kokoro", "kokoro_voice": "am_puck", "kokoro_speed": 1.0` in script.json). Every channel now uses this voice.
-- Style: semi-realistic 3D CGI.
+- Style: semi-realistic 3D CGI. Every shot is 3D: no still pictures or AI pictures, also not as backgrounds (the user disliked them in the heart video).
 - Captions: `tools/captions.py`, 1–3 words, white with yellow keywords.
 - Also: labels, badges and a gauge.
 
 ## Channel 2: "What if" videos with no narration
 - On-screen captions and numbers only, with sound effects and music.
-- Built with `videos/_shared/`: `whatif.js` (shot list), `planet.js` (3D Earth and Moon), `plate.js` (a picture made with `tools/anime.py klein` plus a depth map from `tools/plate_prep.py`, moved as a 3D scene; prompts in `plate_jobs.json`) and `whatif_audio.py`. Check every generated picture for logos, nonsense text and missing limbs. Tell the user to tick YouTube's altered-content box.
+- **Everything is full 3D and moving, in every shot.** Never use still pictures, AI pictures or depth-map plates (the user called them stale). One living, vibrant 3D city with people, traffic, shops and water, and the camera moves through it while the disaster happens. Every new video gets its own city. `videos/_shared/planet.js` has a 3D Earth and Moon; `whatif_audio.py` makes the sound.
 
 ## Channel 3: blocky "what if" story shorts (trigger: "create the next roblox video")
 - **Format:**
@@ -64,6 +64,7 @@ Reference frames from the user's examples are in `docs/style-refs/` (ex1: channe
 - **Shorts:**
   - Everything on screen is 3D illustration. No photos of real people.
   - Voice: Kokoro "am_puck", recorded with `tools/speak.py` so that names keep their exact sounds.
+- **Shorts that compare players:** only this season's stats, checked in current sources. Write our own script and choose mostly our own stats, not the set from an example video.
 - **Long-form pictures (user's choice, from the Raphinha season video on):** a mix of anime drawings, animated graphics and only the sharpest real photos, like `videos/raphinha-season` (`ink.js` has the desk, calendar, phone, cards, shirts, tilted tactics board, full-frame scenes and the manga page). Never use a blurry photo.
 - **Drawings of people (all football videos):** high-quality anime that looks like the real person, made with `tools/anime.py` from a sharp free-licence photo. Check likeness and skin tone against the photo. Do not use `tools/ink.py`: the user found those drawings horrible. Never copy or trace pictures from Pinterest or other artists. No crests, sponsors or maker's logos, including redrawn or anime versions of a crest.
 - **Long-form story:** stick to the subject. No childhood or background chapters.
