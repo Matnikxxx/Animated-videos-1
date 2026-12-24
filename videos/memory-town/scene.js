@@ -43,6 +43,7 @@ shot(mid(6), 'day', 40, [X5 - 3.6, 2.4, 2.8, X5, 1.9, -1.4], [X5 - 2.9, 2.3, 2.2
 shot(Wt(6, 'And') - .1, 'day', 28, [X5 + .3, 1.95, 3.8, X5 - .9, 1.75, .4], [X5 + .1, 1.9, 3.1, X5 - .9, 1.75, .4], (t) => { const f = act(c.theo, X5 - .9, .4, .25, 'idle', 'cry', t); f.AR.rotation.set(-2.5, 0, -.45 + .1 * sin(t * 6)); people(t, X5 - 2); });
 // 7 mum is well
 shot(mid(7), 'home', 46, [HX + 1.2, 3.2, 8.2, HX + 3.8, 2.2, -1], [HX + 2.2, 2.9, 6.8, HX + 3.8, 2.2, -1], (t) => { const m = act(c.mum, HX + 3.6 + .5 * sin(t * 2), -.9, .5 * sin(t * 4), 'dance', 'joy', t); const f = act(c.theo, HX + 1.4, -.2, .9, 'cheer', 'happy', t); });
+shot(Wt(7, 'She') - .1, 'home', 32, [HX + 2.4, 2.6, 3.0, HX + 3.5, 2.4, -.8], [HX + 2.7, 2.55, 2.3, HX + 3.5, 2.4, -.8], (t) => { const m = act(c.mum, HX + 3.6, -.9, -.3, 'cheer', 'talk', t); act(c.theo, HX + 4.6, -2.2, -.2, 'cheer', 'happy', t); });
 shot(Wt(7, 'Dads') - .1, 'dusk', 52, [-14, 5.2, -2, 8, 5.5, 44], [-10, 4.8, 0, 8, 5.4, 44], (t, u) => { T.ship.visible = true; T.ship.position.set(18 - u * 2.4, -2.2 + .15 * sin(t), 46); T.ship.rotation.y = PI + .32; walk(t, [[3, -5, 6.6, 0, 'wave', 'happy', 0], [0, -2.4, 6.8, 0, 'cheer', 'happy', 0], [7, .8, 6.6, 0, 'wave', 'happy', 0], [6, -8, 6.9, 0, 'cheer', 'happy', 0]]); }, { u: 40, lamp: 1 });
 // 8 who's dad?
 shot(mid(8), 'home', 30, [HX + 2.6, 2.4, 4.6, HX + 1.9, 2.0, .4], [HX + 2.5, 2.2, 3.7, HX + 1.8, 1.95, .4], (t) => { const f = act(c.theo, HX + 1.5, .6, .35, 'think', 'smile', t); const m = act(c.mum, HX + 2.9, -1.9, -.2, 'shocked', 'shocked', t); });
