@@ -36,6 +36,7 @@ Reference frames from the user's examples are in `docs/style-refs/` (ex1: channe
 
 ## Channel 2: "What if" videos with no narration
 - On-screen captions and numbers only, with sound effects and music.
+- Built with `videos/_shared/`: `whatif.js` (shot list), `planet.js` (3D Earth and Moon), `plate.js` (a picture made with `tools/anime.py klein` plus a depth map from `tools/plate_prep.py`, moved as a 3D scene; prompts in `plate_jobs.json`) and `whatif_audio.py`. Check every generated picture for logos, nonsense text and missing limbs. Tell the user to tick YouTube's altered-content box.
 
 ## Channel 3: blocky "what if" story shorts (trigger: "create the next roblox video")
 - **Format:**
