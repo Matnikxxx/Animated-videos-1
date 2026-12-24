@@ -50,5 +50,5 @@ That's more than two billion beats in a lifetime. And you never had to think abo
 
 ## Production notes
 - The heart, valves, vessels, cells and lungs are 3D models built in code (`sculpt.py`, `heart.js`, `scene.js`). They are simplified for clarity. The spark and the slow-motion parts are not at real speed.
-- The background scenes behind three shots are pictures made with an open AI image model (FLUX.2 klein 4B, Apache 2.0). The people in them are not real.
+- The background scenes behind the heart are pictures made with an open AI image model (FLUX.2 klein 4B, Apache 2.0). The people in them are not real.
 - Music and sound effects are synthesised in `audio.py`. No licensed assets.
