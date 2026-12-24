@@ -61,10 +61,13 @@ Reference frames from the user's examples are in `docs/style-refs/` (ex1: channe
 - **Name and look (user's own design, replaces "9 Football"):** "LTF" in black with an orange (#ff5200) T, thin grey and orange pitch lines on off-white (#f6f5ef). Source: `videos/_shared/ltf-brand.html`; files: `output/ltf_banner.png`, `output/ltf_profile.png`. Use this branding only for the channel page. Never put a channel name, logo or look on Shorts, thumbnails or inside videos.
 - **Format:** about 10 minutes, built to hold viewers to the end: a hook, an early promise paid off later, a new twist or chart every 20–40 s, a fair counter-argument and a closing question.
 - **Facts:** research every claim in several current sources and list them in `PUBLISHING.md`. Transcripts from the user are for ideas only: do not copy them, and check their claims.
-- **Shorts:**
-  - Everything on screen is 3D illustration. No photos of real people.
+- **Shorts (user's choice, permanent, replaces the 3D style):** the same drawn style as the long-form videos, only shorter and faster.
+  - Anime drawings of the players, ink graphics, manga pages, desk props, cards and tactics boards, all moving. The engine is `videos/_shared/inkshort.js` on top of `videos/raphinha-season/ink.js`; music and effects come from `duel_audio.py`. Do not use the 3D stage `duel.js` for football any more.
+  - **Hook:** the most surprising true claim is said in the first sentence, over anime eye strips, a slam and a new picture about every second.
+  - **Pace:** a cut every 1–3 s on the word being said, with wipes, impact shake and speed lines. End on a question.
+  - Vertical anime art (768×1344) made for each Short. Give each Short its own colours, props and running idea.
   - Voice: Kokoro "am_puck", recorded with `tools/speak.py` so that names keep their exact sounds.
-- **Shorts that compare players:** only this season's stats, checked in current sources. Write our own script and choose mostly our own stats, not the set from an example video. The stage is `videos/_shared/duel.js` (3D players, tubes, towers, stopwatches) with `duel_audio.py`; give each Short its own stadium, light and mix of props.
+- **Shorts that compare players:** only this season's stats, checked in current sources. Write our own script and choose mostly our own stats, not the set from an example video.
 - **Long-form pictures (user's choice, from the Raphinha season video on):** a mix of anime drawings, animated graphics and only the sharpest real photos, like `videos/raphinha-season` (`ink.js` has the desk, calendar, phone, cards, shirts, tilted tactics board, full-frame scenes and the manga page). Never use a blurry photo.
 - **Drawings of people (all football videos):** high-quality anime that looks like the real person, made with `tools/anime.py` from a sharp free-licence photo. Check likeness and skin tone against the photo. Do not use `tools/ink.py`: the user found those drawings horrible. Never copy or trace pictures from Pinterest or other artists. No crests, sponsors or maker's logos, including redrawn or anime versions of a crest.
 - **Long-form story:** stick to the subject. No childhood or background chapters.

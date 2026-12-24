@@ -1,7 +1,7 @@
 // Drawn world for the football videos: flat colour, black ink outlines, hard shadows. Everything is canvas 2D.
-export const W = 1920, H = 1080, g = document.getElementById('c').getContext('2d');
+const C0 = document.getElementById('c'); export const W = C0.width, H = C0.height, g = C0.getContext('2d'); // 1920x1080 for the long form, 1080x1920 for Shorts
 export const INK = '#17131c', SUN = '#ffc93c', CORAL = '#ff5a5f', SKY = '#22aef0', COBALT = '#2348d8', MINT = '#25c08a', CREAM = '#fff6e3', PLUM = '#6b35c9', RED = '#e4283f', BLUE = '#1c3f9e', CLARET = '#a8143c', SLATE = '#2c2b36';
-export const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), lerp = (a, b, k) => a + (b - a) * k, CALM = .72, out = x => 1 - (1 - clamp(x * CALM)) ** 3, io = x => { x = clamp(x); return x * x * (3 - 2 * x); };
+export const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), lerp = (a, b, k) => a + (b - a) * k, CALM = H > W ? 1.05 : .72, /* slower pops in the long form */ out = x => 1 - (1 - clamp(x * CALM)) ** 3, io = x => { x = clamp(x); return x * x * (3 - 2 * x); };
 export const pop = x => { x = clamp(x * CALM); return x <= 0 ? 0 : 1 + 2.2 * (x - 1) ** 3 + 1.2 * (x - 1) ** 2; }; // overshoots, then settles
 export const rng = s => () => { s = s + 0x6D2B79F5 | 0; let t = Math.imul(s ^ s >>> 15, 1 | s); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
 export const at = (x, y, s, r, f) => { if (s <= 0) return; g.save(); g.translate(x, y); if (r) g.rotate(r); if (s !== 1) g.scale(s, s); f(); g.restore(); };
