@@ -45,7 +45,7 @@ Would you let your team do that, with the first kick of a final?
 - How the press on the throw-in works: Tribuna (https://tribuna.com/en/blogs/why-psg-players-kick-the-ball-out-at-the-start-of-halves/), GiveMeSport (https://www.givemesport.com/psg-bizarre-champions-league-final-kick-off-explained/), FourFourTwo (https://www.fourfourtwo.com/competition/why-do-teams-kick-the-ball-out-of-play-at-kick-off).
 - The kick against Inter Miami that crossed the end line, Club World Cup 2025: Yahoo Sports (https://ca.sports.yahoo.com/news/psgs-kickoff-routine-explaining-why-185910146.html).
 - France, Morocco and the United States at the 2026 World Cup: Yahoo Sports (https://sports.yahoo.com/articles/why-france-kicks-ball-directly-171053703.html, https://uk.sports.yahoo.com/news/why-teams-kick-ball-play-212938793.html), Morocco World News (https://www.moroccoworldnews.com/2026/06/323138/why-morocco-deliberately-kick-the-ball-out-from-kick-off/).
-- 23 such kicks counted, 4 with a quick regain and entry into the final third: KU Leuven sports analytics blog (DTAI_URL). The count covers the matches played when the blog was written, not the whole tournament.
+- 23 such kicks counted, 4 with a quick regain and entry into the final third: KU Leuven sports analytics blog (https://dtai.cs.kuleuven.be/sports/; the address of the exact post was not saved). The count covers the matches played when the blog was written, not the whole tournament.
 
 ## Production notes
 - Everything on screen is 3D: no photos of real people are used. Three.js in headless Chromium. The three stadiums and all players are generic models with plain shirts and no crests. The moves illustrate the tactic and are not copies of one match.
