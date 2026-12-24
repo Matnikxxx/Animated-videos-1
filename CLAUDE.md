@@ -1,6 +1,6 @@
 # Animated videos: four YouTube channels
 
-Channels 1–3 are Shorts at 1080×1920. Channel 4 is long-form at 1920×1080. All are 30 fps, H.264/AAC. Each one is rendered from code with Three.js in headless Chromium.
+Channels 1–3 are Shorts at 1080×1920. Channel 4 is long-form at 1920×1080, plus Shorts at 1080×1920. All are 30 fps, H.264/AAC. Each one is rendered from code with Three.js in headless Chromium.
 Each video lives in `videos/<name>/` with `scene.js`, `index.html`, `script.json`, `timing.json`, `audio.py`, `captions.ass` and `PUBLISHING.md`.
 Finished files go in `output/`.
 
@@ -57,14 +57,19 @@ Reference frames from the user's examples are in `docs/style-refs/` (ex1: channe
 - **Output:** `output/<slug>.mp4`, plus a thumbnail and `PUBLISHING.md` (titles, description, hashtags).
 
 ## Channel 4: football news and analysis (long-form, 16:9, 1920×1080)
-- **Name and look:** the channel is called "9 Football". Clean and flat: a lime (#b6ff2e) 9 with a football set in its bowl, white Barlow Condensed lettering, dark green background, 30-degree angles. No splashes, brush fonts or silhouettes (the user found those messy and generic). Source: `videos/premier-league-crisis/brand.html`. Thumbnails use the same look: `thumb.html` in that folder.
+- **Name and look:** the channel is called "9 Football". Clean and flat: a lime (#b6ff2e) 9 with a football set in its bowl, white Barlow Condensed lettering, dark green background, 30-degree angles. No splashes, brush fonts or silhouettes (the user found those messy and generic). Source: `videos/premier-league-crisis/brand.html`. Use this branding only for the channel page. Never put the 9 Football name, logo or look on Shorts, thumbnails or inside videos.
 - **Format:** about 10 minutes, built to hold viewers to the end: a hook, an early promise paid off later, a new twist or chart every 20–40 s, a fair counter-argument and a closing question.
 - **Facts:** research every claim in several current sources and list them in `PUBLISHING.md`. Transcripts from the user are for ideas only: do not copy them, and check their claims.
-- **Voice (user's choice, all future channel 4 videos):** Chatterbox Turbo with VCTK speaker p232, the "documentary" voice (`tools/chatter.py`, then `tools/align_takes.py`). Keep one even, natural, human tone the whole way through. Do not raise the tone or add enthusiasm on surprising facts, and do not make it robotic. Never add sighs, chuckles, huffing or puffing. Pauses are fine.
+- **Shorts:**
+  - Everything on screen is 3D illustration. No photos of real people.
+  - Voice: Kokoro "am_puck", recorded with `tools/speak.py` so that names keep their exact sounds.
+- **Long-form pictures (user's choice, from the Raphinha season video on):** a mix of ink drawings, animated graphics and only the sharpest real photos, like `videos/raphinha-season` (`ink.js` has the desk, calendar, phone, tablet, cards, shirts and tilted tactics board). Something new every 2–4 s. Make drawings of players from sharp free-licence photos with `tools/ink.py`. Never use a blurry photo: draw it or show a shirt.
+- **Long-form story:** stick to the subject. No childhood or background chapters.
+- **Voice (user's choice, all channel 4 long-form videos):** VCTK speaker p232, the "documentary" voice. The old text-to-speech said names differently in each take, so record with `tools/speak.py` (Kokoro bm_daniel, en-gb, exact name sounds from `tools/names.json`), convert to p232 with `tools/documentary.py`, then run `tools/check_names.py` and `tools/align_takes.py`. Keep one even, natural, human tone the whole way through. Do not raise the tone or add enthusiasm on surprising facts, and do not make it robotic. Never add sighs, chuckles, huffing or puffing. Pauses are fine.
 - **Pictures:**
   - Use free-licence photos (Wikimedia Commons). Put the credits and licence links in the description only: no credits or photo watermarks on screen. Use sharp photos (about 1,000 px or more for a cut-out). CC BY-SA photos need the licence link and a note that they were changed.
   - Show managers in manager clothes and players as players, with real photos. Never edit clothes onto anyone.
   - No match footage, including fan phone clips, and no broadcast sound or club crests as graphics. Do not fill the gap with stock clips of random matches: the user does not want them. Use plain shirt icons and our own 3D goals, labelled as illustrations.
-  - Do not edit real people beyond cropping, cutting out and grading.
-- **Captions:** none burned in. Supply an `.srt` in `output/`.
+  - Do not edit real people beyond cropping, cutting out, grading and turning a photo into a drawing. Drawings may use plain kit colours without crests or sponsors. Credit the source photo and say it was redrawn.
+- **Captions:** none burned in, on long-form or Shorts. Supply an `.srt` in `output/`.
 - **Rendering:** `node tools/render.mjs <page> <frames> 30 <from> <to> 1920 1080`.

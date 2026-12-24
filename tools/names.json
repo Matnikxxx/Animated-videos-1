@@ -1,8 +1,208 @@
 {
- "Raphinha": ["Rafinya", "rafiːnjɐ"], "Mbappé": ["Em-bappay", "embapeɪ"], "Ballon d'Or": ["Ballon d'Or", "balɔndɔːɹ"], "Restinga": ["Res-ting-ga", "ɹestɪŋɡə"],
- "Avaí": ["Ah-vah-ee", "avɐiː"], "Guimarães": ["Ghee-ma-rysh", "ɡiːmɐɹɪʃ"], "Vitória": ["Vitoria", "vɪtɔːɹiɐ"], "Rennes": ["Ren", "ɹen"], "Clásico": ["Classico", "klasɪkoʊ"], "Julián Álvarez": ["Hoolian Alvarez", "huːliɑːnalvɐɹez"],
- "Xavi": ["Shah-vee", "ʃɑːvi"], "Xabi": ["Shah-bee", "ʃɑːbi"], "Deco": ["Deco", "dekoʊ"], "Hansi Flick": ["Hanzy Flick", "hanziflɪk"], "Lewandowski": ["Levandofski", "levɐndɔfski"], "Sevilla": ["Seh-vee-ya", "seɪviɐ"], "Celta Vigo": ["Selta Veego", "seltɐviːɡoʊ"], "Celta": ["Selta", "seltɐ"],
- "Lamine Yamal": ["Lamine Yamal", "lɐmiːnjɐmɑːl"], "Pedri": ["Pedri", "pedɹi"], "Rodri": ["Rodri", "ɹɑːdɹi"], "Haaland": ["Haaland", "hɑːlɐnd"], "Nico Williams": ["Nico Williams", "niːkoʊwɪliɐmz"], "Ferran Torres": ["Ferran Torres", "feɹəntɔːɹəz"],
- "Porto Alegre": ["Porto Alegre", "pɔːɹɾuːæləɡɹeɪ"], "Atlético": ["Atletico", "atletɪkoʊ"], "PSG": ["PSG", "piːesdʒiː"], "ESPN": ["E.S.P.N.", "iːespiːen"], "Luis Enrique": ["Loo-eece En-ree-kay", "luːiːsenɹiːkeɪ"], "Vitinha": ["Vee-teen-ya", "viːtiːnjɐ"], "Dembélé": ["Dembelay", "dembeleɪ"], "Lyon": ["Lee-on", "liːɔn"],
- "Neymar": ["Neymar", "neɪmɑːɹ"], "Acerbi": ["Acherbi", "atʃɜːbi"], "Frattesi": ["Frattaysi", "fɹateɪzi"]
+ "Raphinha": [
+  "Rafinya",
+  "rafiːnjɐ",
+  "ɹɐfˈiːnjə"
+ ],
+ "Mbappé": [
+  "Em-bappay",
+  "embapeɪ",
+  "ɛmbˈæpeɪ"
+ ],
+ "Ballon d'Or": [
+  "Ballon d'Or",
+  "balɔndɔːɹ",
+  "balˈɒn dˈɔː"
+ ],
+ "Restinga": [
+  "Res-ting-ga",
+  "ɹestɪŋɡə"
+ ],
+ "Avaí": [
+  "Ah-vah-ee",
+  "avɐiː"
+ ],
+ "Guimarães": [
+  "Ghee-ma-rysh",
+  "ɡiːmɐɹɪʃ"
+ ],
+ "Vitória": [
+  "Vitoria",
+  "vɪtɔːɹiɐ"
+ ],
+ "Rennes": [
+  "Ren",
+  "ɹen"
+ ],
+ "Clásico": [
+  "Classico",
+  "klasɪkoʊ",
+  "klˈasɪkˌəʊ"
+ ],
+ "Julián Álvarez": [
+  "Hoolian Alvarez",
+  "huːliɑːnalvɐɹez",
+  "huːliˈan ˈalvəɹɛz"
+ ],
+ "Xavi": [
+  "Shah-vee",
+  "ʃɑːvi",
+  "ʃˈɑːvi"
+ ],
+ "Xabi": [
+  "Shah-bee",
+  "ʃɑːbi",
+  "ʃˈɑːbi"
+ ],
+ "Deco": [
+  "Deco",
+  "dekoʊ"
+ ],
+ "Hansi Flick": [
+  "Hanzy Flick",
+  "hanziflɪk",
+  "hˈansi flˈɪk"
+ ],
+ "Lewandowski": [
+  "Levandofski",
+  "levɐndɔfski",
+  "lˌɛvəndˈɒfski"
+ ],
+ "Sevilla": [
+  "Seh-vee-ya",
+  "seɪviɐ",
+  "səvˈiːjə"
+ ],
+ "Celta Vigo": [
+  "Selta Veego",
+  "seltɐviːɡoʊ",
+  "sˈɛltə vˈiːɡəʊ"
+ ],
+ "Celta": [
+  "Selta",
+  "seltɐ"
+ ],
+ "Lamine Yamal": [
+  "Lamine Yamal",
+  "lɐmiːnjɐmɑːl",
+  "lɐmˈiːn jɐmˈɑːl"
+ ],
+ "Pedri": [
+  "Pedri",
+  "pedɹi"
+ ],
+ "Rodri": [
+  "Rodri",
+  "ɹɑːdɹi"
+ ],
+ "Haaland": [
+  "Haaland",
+  "hɑːlɐnd",
+  "hˈɑːlənd"
+ ],
+ "Nico Williams": [
+  "Nico Williams",
+  "niːkoʊwɪliɐmz"
+ ],
+ "Ferran Torres": [
+  "Ferran Torres",
+  "feɹəntɔːɹəz",
+  "fɛɹˈan tˈɒɹɛs"
+ ],
+ "Porto Alegre": [
+  "Porto Alegre",
+  "pɔːɹɾuːæləɡɹeɪ"
+ ],
+ "Atlético": [
+  "Atletico",
+  "atletɪkoʊ"
+ ],
+ "PSG": [
+  "PSG",
+  "piːesdʒiː",
+  "pˌiːˌɛsdʒˈiː"
+ ],
+ "ESPN": [
+  "E.S.P.N.",
+  "iːespiːen",
+  "ˌiːˌɛspˌiːˈɛn"
+ ],
+ "Luis Enrique": [
+  "Loo-eece En-ree-kay",
+  "luːiːsenɹiːkeɪ",
+  "luːˈiːs ˈɛnɹˌiːkeɪ"
+ ],
+ "Vitinha": [
+  "Vee-teen-ya",
+  "viːtiːnjɐ",
+  "viːtˈiːnjə"
+ ],
+ "Dembélé": [
+  "Dembelay",
+  "dembeleɪ",
+  "dˈɛmbəleɪ"
+ ],
+ "Lyon": [
+  "Lee-on",
+  "liːɔn",
+  "liːˈɔːn"
+ ],
+ "Neymar": [
+  "Neymar",
+  "neɪmɑːɹ",
+  "nˈeɪmɑːɹ"
+ ],
+ "Acerbi": [
+  "Acherbi",
+  "atʃɜːbi"
+ ],
+ "Frattesi": [
+  "Frattaysi",
+  "fɹateɪzi"
+ ],
+ "Kylian Mbappé": [
+  "Kylian Em-bappay",
+  "kɪliənembapeɪ",
+  "kˈɪliən ɛmbˈapeɪ"
+ ],
+ "Elche": [
+  "Elchay",
+  "eltʃeɪ",
+  "ˈɛltʃeɪ"
+ ],
+ "Feyenoord": [
+  "Fye-noord",
+  "faɪənɔːd",
+  "fˈaɪənˌɔːd"
+ ],
+ "Racing Santander": [
+  "Racing Santandair",
+  "ɹeɪsɪŋsantandeɹ",
+  "ɹˈeɪsɪŋ sˌantandˈɛə"
+ ],
+ "Yamal": [
+  "Yamal",
+  "jamɑːl",
+  "jamˈɑːl"
+ ],
+ "Deportivo": [
+  "Deportivo",
+  "depɔːtiːvoʊ",
+  "dˌɛpɔːtˈiːvəʊ"
+ ],
+ "Dani Olmo": [
+  "Danny Olmo",
+  "daniɔlmoʊ",
+  "dˈani ˈɒlməʊ"
+ ],
+ "Real Sociedad": [
+  "Ray-al Sociedad",
+  "ɹeɪalsoʊsiədad",
+  "ɹeɪˈal sˌəʊsiədˈad"
+ ],
+ "Real Madrid": [
+  "Real Madrid",
+  "ɹeɪalmadɹɪd",
+  "ɹeɪˈal mədɹˈɪd"
+ ]
 }

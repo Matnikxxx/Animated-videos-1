@@ -1,4 +1,4 @@
-# PSG's strange kick-off — YouTube Short (9 Football)
+# PSG's strange kick-off — YouTube Short
 
 ## Titles
 1. PSG Kick It Out On Purpose. Does It Even Work?
@@ -10,12 +10,7 @@
 ## Description
 PSG start their games by kicking the ball straight out of play. ESPN counted 43 of them last season. Not one led to a shot within a minute. So why does Luis Enrique keep doing it?
 
-The movements shown are our own animated illustrations, not match footage. Narrated with an AI voice based on the open VCTK speech corpus (CC BY 4.0). Independent commentary, not connected to PSG, UEFA or FIFA.
-
-PHOTOS (from Wikimedia Commons; cropped, cut out and graded)
-Luis Enrique, Spain training, 12 October 2020: Yuliia Perekopaiko / dynamomania.com, CC BY-SA 4.0
-Vitinha, Croatia v Portugal, 2 July 2026: Bryan Berlin, CC BY-SA 4.0
-Licence: https://creativecommons.org/licenses/by-sa/4.0
+Everything you see is our own 3D illustration, not match footage. Narrated with an AI voice (Kokoro, Apache 2.0). Independent commentary, not connected to PSG, UEFA or FIFA.
 
 #psg #tactics #football
 
@@ -50,13 +45,9 @@ Would you let your team do that, with the first kick of a final?
 - How the press on the throw-in works: Tribuna (https://tribuna.com/en/blogs/why-psg-players-kick-the-ball-out-at-the-start-of-halves/), GiveMeSport (https://www.givemesport.com/psg-bizarre-champions-league-final-kick-off-explained/), FourFourTwo (https://www.fourfourtwo.com/competition/why-do-teams-kick-the-ball-out-of-play-at-kick-off).
 - The kick against Inter Miami that crossed the end line, Club World Cup 2025: Yahoo Sports (https://ca.sports.yahoo.com/news/psgs-kickoff-routine-explaining-why-185910146.html).
 - France, Morocco and the United States at the 2026 World Cup: Yahoo Sports (https://sports.yahoo.com/articles/why-france-kicks-ball-directly-171053703.html, https://uk.sports.yahoo.com/news/why-teams-kick-ball-play-212938793.html), Morocco World News (https://www.moroccoworldnews.com/2026/06/323138/why-morocco-deliberately-kick-the-ball-out-from-kick-off/).
-- 23 such kicks counted, 4 with a quick regain and entry into the final third: KU Leuven sports analytics blog (https://dtai.cs.kuleuven.be/sports/blog/the-world-cup's-strangest-trend-is-just-good-math/). The count covers the matches played when the blog was written, not the whole tournament.
-
-## Photo credits
-- Открытая тренировка сборной Испании перед матчем со сборной Украины. 12 октября 2020 года — 1150788.jpg: Yuliia Perekopaiko / dynamomania.com, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%BE%D0%B9_%D0%98%D1%81%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8_%D0%BF%D0%B5%D1%80%D0%B5%D0%B4_%D0%BC%D0%B0%D1%82%D1%87%D0%B5%D0%BC_%D1%81%D0%BE_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%BE%D0%B9_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B._12_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2020_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_1150788.jpg
-- Vitinha Croatia v Portugal 2 July 2026-107.jpg: Bryan Berlin, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Vitinha_Croatia_v_Portugal_2_July_2026-107.jpg
+- 23 such kicks counted, 4 with a quick regain and entry into the final third: KU Leuven sports analytics blog (DTAI_URL). The count covers the matches played when the blog was written, not the whole tournament.
 
 ## Production notes
-- 3D: Three.js in headless Chromium. The three stadiums and all players are generic models with plain shirts and no crests. The moves illustrate the tactic and are not copies of one match.
+- Everything on screen is 3D: no photos of real people are used. Three.js in headless Chromium. The three stadiums and all players are generic models with plain shirts and no crests. The moves illustrate the tactic and are not copies of one match.
 - Music, crowd and sound effects are synthesised in `audio.py`. The reference video was used for the topic only.
 - No captions are burned in: upload `output/psg-kickoff.srt`.
