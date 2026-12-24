@@ -1,11 +1,16 @@
 # Raphinha's season: long-form film (channel 4)
 
 ## Titles
-1. How Raphinha Became Spain's Most Dangerous Striker
-2. The Winger With 24 Goals in 17 Games
+1. They Said Raphinha Wasn't Top 30. Big Mistake.
+2. Raphinha Is Outscoring the Year Messi Got 50
 3. They Left Raphinha Off the List. Then He Did This.
 
-**Recommended:** They Left Raphinha Off the List. Then He Did This.
+**Recommended:** They Said Raphinha Wasn't Top 30. Big Mistake.
+
+## Thumbnails
+- Main: `output/raphinha-season_thumbnail.jpg` (fire, "NOT TOP 30?"). Use with title 1 or 3.
+- Test version: `output/raphinha-season_thumbnail_2.jpg` (Messi 17, Raphinha 24). Use with title 2, or as the B side of a YouTube thumbnail test.
+- Both use the free-licence Raphinha photos credited in the description. The fire and text are our own, the stadium is our own AI-made drawing, and no crest or sponsor is visible.
 
 ## Description
 Raphinha has 24 league goals in 17 games, and he isn't even supposed to be a striker. In September, the Ballon d'Or picked the thirty best players in the world and left him out. Here is what he did next, the three things defenders can't solve, and whether he can really catch Lionel Messi's record of 50.

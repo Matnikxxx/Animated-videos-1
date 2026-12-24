@@ -1,8 +1,14 @@
 <!DOCTYPE html><html><head><meta charset="utf-8"><style>
 @font-face{font-family:Jost;font-weight:900;src:url(/assets/ink/jost-latin-900-normal.woff2)}
-body{margin:0;width:1280px;height:720px;overflow:hidden;position:relative;background:#1b1140}
-#s{position:absolute;inset:-20px;background:url(/assets/ink/s_stad.webp) center/cover;filter:brightness(.62) saturate(1.3)}
-#g{position:absolute;inset:0;background:radial-gradient(circle at 74% 45%,#ffb52ecc,#ff6a3d66 32%,transparent 60%),linear-gradient(90deg,#120a30e6 20%,transparent 62%)}
-img{position:absolute;right:-30px;top:14px;height:1000px;filter:drop-shadow(0 0 3px #fff) drop-shadow(0 0 3px #fff) drop-shadow(0 0 26px #ffce5a)}
-</style></head><body><div id="s"></div><div id="g"></div><img src="/assets/ink/rd.webp">
-<svg width="1280" height="720" style="position:absolute;inset:0" font-family="Jost" font-weight="900" stroke="#120a20" stroke-linejoin="round" paint-order="stroke" filter="drop-shadow(6px 8px 0 #120a20)"><text x="36" y="330" font-size="400" fill="#ffd21f" stroke-width="34" letter-spacing="-8">24</text><text x="42" y="486" font-size="150" fill="#fff" stroke-width="28">GOALS</text><text x="42" y="634" font-size="112" fill="#fff" stroke-width="26">IN 17 GAMES</text></svg></body></html>
+body{margin:0;width:1280px;height:720px;overflow:hidden;position:relative;background:#160205;font:900 100px Jost}
+.a,.b{position:absolute;inset:0;display:none}img,.f{position:absolute}
+#s{position:absolute;inset:-60px;background:url(/assets/ink/s_stad.webp) center/cover;filter:grayscale(1) contrast(1.5) brightness(.55)}
+#r{position:absolute;inset:0;background:linear-gradient(#ff1a0a,#8a0204);mix-blend-mode:multiply}#h{position:absolute;inset:0;background:radial-gradient(circle at 27% 45%,#ff5a1ecc,#ff2a0a55 34%,transparent 60%)}
+.f{inset:0;background:url(/assets/thumb/fire.png) center/cover}
+.t{position:absolute;white-space:nowrap;line-height:.86;letter-spacing:-3px;color:#fff;-webkit-text-stroke:22px #0c0204;paint-order:stroke;filter:drop-shadow(7px 9px 0 #0c0204)}
+</style></head><body>
+<div class="a"><div id="s"></div><div id="r"></div><div id="h"></div><div class="f" style="opacity:.9"></div><img src="/assets/thumb/c.webp" style="left:-96px;top:-14px;height:790px;filter:contrast(1.14) saturate(1.2) drop-shadow(0 0 5px #fff) drop-shadow(0 0 30px #ff5a1e)"><div class="f" style="-webkit-mask:linear-gradient(transparent 86%,#000 104%)"></div>
+<div class="t" style="left:612px;top:60px;font-size:190px">NOT</div><div class="t" style="left:612px;top:226px;font-size:152px;letter-spacing:-6px;color:#ffd21f">TOP 30?</div><div style="position:absolute;left:626px;top:414px;background:#fff;color:#d00a10;font-size:78px;padding:6px 26px 12px;transform:rotate(-3deg);box-shadow:8px 10px 0 #0c0204;white-space:nowrap">24 GOALS!</div></div>
+<div class="b" style="background:radial-gradient(circle at 70% 45%,#fff,#e9e3d6 70%)"><div style="position:absolute;right:0;top:0;bottom:0;width:560px;background:linear-gradient(135deg,#1b46c8,#0b1f6b);clip-path:polygon(28% 0,100% 0,100% 100%,0 100%)"></div><img src="/assets/thumb/d.webp" style="right:-110px;top:-14px;height:770px;filter:contrast(1.12) saturate(1.15) drop-shadow(0 0 6px #fff) drop-shadow(-14px 0 30px #0006)">
+<div style="position:absolute;left:46px;top:36px;font-size:62px;color:#111;letter-spacing:-1px">AFTER 17 GAMES</div><div style="position:absolute;left:46px;top:150px;font-size:84px;color:#7d7a74">MESSI</div><div style="position:absolute;left:400px;top:96px;font-size:160px;color:#7d7a74">17</div><div style="position:absolute;left:46px;top:262px;font-size:84px;color:#d00a22">RAPHINHA</div><div style="position:absolute;left:26px;top:318px;font-size:410px;line-height:.98;letter-spacing:-16px;color:#d00a22">24</div></div>
+<script>document.querySelector('.'+(location.hash.slice(1)||'a')).style.display='block'</script></body></html>
