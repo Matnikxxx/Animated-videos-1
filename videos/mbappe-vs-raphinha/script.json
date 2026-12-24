@@ -1,0 +1,57 @@
+{
+ "engine": "kokoro",
+ "kokoro_voice": "am_puck",
+ "kokoro_speed": 1.0,
+ "lines": [
+  {
+   "id": 0,
+   "text": "Everyone talks like Kylian Mbappé is miles ahead of Raphinha. This season's numbers say something else.",
+   "gap": 0.4
+  },
+  {
+   "id": 1,
+   "text": "Start with league goals. Mbappé has seventeen. Raphinha has twenty-four.",
+   "gap": 0.4
+  },
+  {
+   "id": 2,
+   "text": "And Raphinha did it in fewer minutes. He scores every fifty-three. Mbappé needs ninety.",
+   "gap": 0.4
+  },
+  {
+   "id": 3,
+   "text": "Take away the penalties, five each, and the gap stays the same. Nineteen against twelve.",
+   "gap": 0.4
+  },
+  {
+   "id": 4,
+   "text": "Now look at the shots. Mbappé has taken eighty-nine. Raphinha, fifty-seven.",
+   "gap": 0.35
+  },
+  {
+   "id": 5,
+   "text": "So Mbappé needs about five shots for every goal. Raphinha needs two or three.",
+   "gap": 0.45
+  },
+  {
+   "id": 6,
+   "text": "But Mbappé does win some of these. He has dribbled past his man forty-four times. Raphinha has done it twenty-two times.",
+   "gap": 0.35
+  },
+  {
+   "id": 7,
+   "text": "Chances created? Dead level. Thirty-three each.",
+   "gap": 0.35
+  },
+  {
+   "id": 8,
+   "text": "And when they met in the Clásico, Mbappé scored twice, and won it in the eighty-seventh minute.",
+   "gap": 0.5
+  },
+  {
+   "id": 9,
+   "text": "So is he far ahead? Over the whole season, he isn't ahead at all. Who are you taking?",
+   "gap": 0.8
+  }
+ ]
+}

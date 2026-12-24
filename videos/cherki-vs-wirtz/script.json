@@ -1,0 +1,57 @@
+{
+ "engine": "kokoro",
+ "kokoro_voice": "am_puck",
+ "kokoro_speed": 1.0,
+ "lines": [
+  {
+   "id": 0,
+   "text": "Rayan Cherki or Florian Wirtz? The answer flips when you look at one number. Minutes.",
+   "gap": 0.4
+  },
+  {
+   "id": 1,
+   "text": "Wirtz has played one thousand, three hundred and twenty-six in the league. Cherki has played six hundred and ninety. About half.",
+   "gap": 0.4
+  },
+  {
+   "id": 2,
+   "text": "But Cherki has five goals. Wirtz has three.",
+   "gap": 0.35
+  },
+  {
+   "id": 3,
+   "text": "Count goals and assists together. Cherki gets one every ninety-nine minutes. Wirtz, every one hundred and forty-seven.",
+   "gap": 0.4
+  },
+  {
+   "id": 4,
+   "text": "Cherki needs four or five shots to score. Wirtz needs thirteen.",
+   "gap": 0.45
+  },
+  {
+   "id": 5,
+   "text": "So it's Cherki, easily? Not so fast.",
+   "gap": 0.35
+  },
+  {
+   "id": 6,
+   "text": "Wirtz has created fifty-two chances. Nobody in the Premier League has more.",
+   "gap": 0.4
+  },
+  {
+   "id": 7,
+   "text": "And he does the dirty work. Twenty-one tackles. Eleven interceptions. And he has won the ball back seventy-two times.",
+   "gap": 0.4
+  },
+  {
+   "id": 8,
+   "text": "He has started all sixteen of his league games. Cherki is still fighting for his place.",
+   "gap": 0.45
+  },
+  {
+   "id": 9,
+   "text": "So Cherki gives you more per minute. Wirtz gives you every minute. Which one are you starting?",
+   "gap": 0.8
+  }
+ ]
+}

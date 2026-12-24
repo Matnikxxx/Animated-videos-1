@@ -1,0 +1,57 @@
+{
+ "engine": "kokoro",
+ "kokoro_voice": "am_puck",
+ "kokoro_speed": 1.0,
+ "lines": [
+  {
+   "id": 0,
+   "text": "Lamine Yamal hasn't played since the second of December. So Kylian Mbappé should be miles clear of him by now. He isn't.",
+   "gap": 0.4
+  },
+  {
+   "id": 1,
+   "text": "Goals first. Mbappé has seventeen in the league. Yamal has twelve. One nil, Mbappé.",
+   "gap": 0.4
+  },
+  {
+   "id": 2,
+   "text": "Now add the assists. Yamal has eleven. Mbappé has four.",
+   "gap": 0.35
+  },
+  {
+   "id": 3,
+   "text": "So Yamal has had a hand in twenty-three goals. Mbappé, twenty-one.",
+   "gap": 0.4
+  },
+  {
+   "id": 4,
+   "text": "And he did it with nearly three hundred fewer minutes on the pitch.",
+   "gap": 0.35
+  },
+  {
+   "id": 5,
+   "text": "That's a goal or an assist every fifty-four minutes. Mbappé's comes every seventy-two.",
+   "gap": 0.45
+  },
+  {
+   "id": 6,
+   "text": "Passes that set up a shot? Yamal, forty-six. Mbappé, thirty-three.",
+   "gap": 0.35
+  },
+  {
+   "id": 7,
+   "text": "Taking defenders on? Yamal has beaten sixty-three of them. Mbappé, forty-four.",
+   "gap": 0.45
+  },
+  {
+   "id": 8,
+   "text": "But here is Mbappé's answer. Five more goals, and two of his seventeen won the Clásico.",
+   "gap": 0.45
+  },
+  {
+   "id": 9,
+   "text": "So one of them finishes the attack. The other one is the attack. Which one do you want in your team?",
+   "gap": 0.8
+  }
+ ]
+}

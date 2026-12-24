@@ -1,14 +1,14 @@
 # Raphinha's season: long-form film (channel 4)
 
 ## Titles
-1. They Said Raphinha Wasn't Top 30. Big Mistake.
+1. Raphinha Might Be the Best in the World Right Now
 2. Raphinha Is Outscoring the Year Messi Got 50
 3. They Left Raphinha Off the List. Then He Did This.
 
-**Recommended:** They Said Raphinha Wasn't Top 30. Big Mistake.
+**Recommended:** Raphinha Might Be the Best in the World Right Now
 
 ## Thumbnails
-- Main: `output/raphinha-season_thumbnail.jpg` (fire, "NOT TOP 30?"). Use with title 1 or 3.
+- Main: `output/raphinha-season_thumbnail.jpg` (fire, "BEST IN THE WORLD?"). Use with title 1 or 3.
 - Test version: `output/raphinha-season_thumbnail_2.jpg` (Messi 17, Raphinha 24). Use with title 2, or as the B side of a YouTube thumbnail test.
 - Both use the free-licence Raphinha photos credited in the description. The fire and text are our own, the stadium is our own AI-made drawing, and no crest or sponsor is visible.
 
