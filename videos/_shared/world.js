@@ -2,8 +2,8 @@
 import * as THREE from 'three';
 export const V3 = (...a) => new THREE.Vector3(...a);
 export function rng(s) { return () => (s = s * 16807 % 2147483647) / 2147483647; }
-export const U = { uT: { value: 0 }, uB: { value: -1 }, uWd: { value: V3(1, 0, 0) }, uV: { value: 30 }, uAmp: { value: 1 }, uGust: { value: .06 }, uFl: { value: -50 }, uFlow: { value: 0 }, uKeep: { value: 0 }, uHold: { value: -1 }, uNight: { value: 0 }, uSnow: { value: 0 }, uGrime: { value: 0 }, uHeat: { value: 0 }, uGrimeC: { value: new THREE.Color('#8a6a45') }, uLamp: { value: new THREE.Color(0, 0, 0) }, uLampH: { value: 9 }, uPit: { value: 0 }, uFace: { value: 0 } };
-const XF = `attribute vec4 aO,aM,aL,aF; attribute vec2 aG; uniform float uT,uB,uV,uAmp,uGust,uFl,uFlow,uKeep,uHold,uPit; uniform vec3 uWd; varying vec3 vX,vW,vWN;
+export const U = { uT: { value: 0 }, uB: { value: -1 }, uWd: { value: V3(1, 0, 0) }, uV: { value: 30 }, uAmp: { value: 1 }, uGust: { value: .06 }, uFl: { value: -50 }, uFlow: { value: 0 }, uKeep: { value: 0 }, uHold: { value: -1 }, uNight: { value: 0 }, uSnow: { value: 0 }, uGrime: { value: 0 }, uHeat: { value: 0 }, uGrimeC: { value: new THREE.Color('#8a6a45') }, uLamp: { value: new THREE.Color(0, 0, 0) }, uLampH: { value: 9 }, uPit: { value: 0 }, uFace: { value: 0 }, uMelt: { value: 0 } };
+const XF = `attribute vec4 aO,aM,aL,aF; attribute vec2 aG; uniform float uT,uB,uV,uAmp,uGust,uFl,uFlow,uKeep,uHold,uPit,uMelt; uniform vec3 uWd; varying vec3 vX,vW,vWN;
 float hh(float n){ return fract(sin(n*127.1+3.7)*43758.5453); }
 vec3 rax(vec3 v,vec3 k,float a){ float c=cos(a),s=sin(a); return v*c+cross(k,v)*s+k*dot(k,v)*(1.-c); }
 void wx(inout vec3 p,inout vec3 n){ float k=aL.w,sd=aG.x,tb=uB-aF.w; bool loose=k>.5&&k<2.5; bool veh=k>1.5&&k<2.5&&(abs(aG.y-.8)<.004||abs(aG.y-1.5)<.004)&&uFl>-10.; if(!loose||veh||hh(sd*7.+9.)<uKeep) tb=0.; float T=(uHold>=0.?uHold:uT)-max(tb,0.),sp=aM.x,sn=sin(aO.w),cs=cos(aO.w);
@@ -14,7 +14,7 @@ void wx(inout vec3 p,inout vec3 n){ float k=aL.w,sd=aG.x,tb=uB-aF.w; bool loose=
   if(tb>0.){ bool li=k<1.5; float a1=hh(sd),a2=hh(sd+1.7),a3=hh(sd+5.1),g=li?5.5:9.8,H=max(o.y+c.y-aG.y,0.),up=(li?2.5+7.*a1:.6+2.6*a1*a1)*uAmp,tl=(up+sqrt(up*up+2.*g*H))/g,tf=min(tb,tl),y=up*tf-.5*g*tf*tf,ts=tb-tf,vt=uV*(li?.55+.6*a2:.12+.3*a2);
     float ds=vt*(tb-(1.-exp(-1.3*tb))/1.3)*(li?1.:1.)-(li?0.:vt*max(0.,ts-(1.-exp(-1.1*ts))/1.1)); if(li) y+=abs(sin(ts*(2.+2.*a3)))*2.2*min(ts,1.)*a1*uAmp;
     vec3 ax=normalize(vec3(a1-.5,a2-.5,a3-.5)+vec3(0.,0.,-.35)); float an=(1.5+4.*a3)*(li?tb*1.3:tf*.55); p=c+rax(p-c,ax,an); n=rax(n,ax,an); p+=uWd*ds+vec3(uWd.z,0.,-uWd.x)*(a3-.5)*ds*.35; p.y+=y; if(uPit>0.&&abs(p.x+o.x)<uPit) p.y-=6.*smoothstep(0.,.8,ts); }
-  p+=o; }`;
+  p+=o; if(uMelt>0.){ float y=max(p.y,0.); p.y-=y*uMelt*(.30+.22*sin(p.x*.13+p.z*.11)); p.x+=sin(y*.09+p.z*.05+uT*.25)*y*uMelt*.18; p.z+=cos(y*.07+p.x*.04)*y*uMelt*.12; } }`;
 const patch = (m, depth) => { m.onBeforeCompile = s => { Object.assign(s.uniforms, U);
   s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\n' + XF);
   s.vertexShader = depth ? s.vertexShader.replace('#include <begin_vertex>', 'vec3 transformed=position,qn=normal; wx(transformed,qn);') : s.vertexShader.replace('#include <beginnormal_vertex>', 'vec3 qp=position,objectNormal=normal; wx(qp,objectNormal); vX=vec3(aL.y,aL.z,aG.x); vW=qp; vWN=objectNormal;').replace('#include <begin_vertex>', 'vec3 transformed=qp;');

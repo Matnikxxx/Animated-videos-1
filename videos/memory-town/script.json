@@ -1,0 +1,117 @@
+{
+ "engine": "kokoro",
+ "kokoro_voice": "am_puck",
+ "kokoro_speed": 1.0,
+ "lines": [
+  {
+   "id": 0,
+   "text": "In this town, nobody pays with money. You pay with memories.",
+   "gap": 0.35
+  },
+  {
+   "id": 1,
+   "text": "Bread costs a boring Tuesday. New shoes cost a birthday. You hold the jar, you think of it, and it's gone.",
+   "gap": 0.35
+  },
+  {
+   "id": 2,
+   "text": "The richest man in town, Mister Vance, owns nine thousand jars. He bought the biggest house on the hill.",
+   "gap": 0.35
+  },
+  {
+   "id": 3,
+   "text": "I'm Theo. I never sold anything good. Until my mum got sick.",
+   "gap": 0.35
+  },
+  {
+   "id": 4,
+   "text": "The medicine had a price tag. One best memory.",
+   "gap": 0.35
+  },
+  {
+   "id": 5,
+   "text": "Mine was easy. The day my dad taught me to ride a bike. I held the jar. It glowed like the sun.",
+   "gap": 0.35
+  },
+  {
+   "id": 6,
+   "text": "Then it was just a jar. And I couldn't remember why I was crying.",
+   "gap": 0.35
+  },
+  {
+   "id": 7,
+   "text": "The medicine worked. By Friday, mum was dancing in the kitchen. She said, great news. Dad's ship comes home tonight!",
+   "gap": 0.35
+  },
+  {
+   "id": 8,
+   "text": "And I said, who's dad?",
+   "gap": 0.35
+  },
+  {
+   "id": 9,
+   "text": "That night, a man knocked on our door. He opened his arms. I hid behind mum.",
+   "gap": 0.35
+  },
+  {
+   "id": 10,
+   "text": "He didn't get angry. He just looked at the empty hook, where my bike helmet used to hang. And he walked out into the rain.",
+   "gap": 0.35
+  },
+  {
+   "id": 11,
+   "text": "I followed him. All the way up the hill, to the house of Mister Vance.",
+   "gap": 0.35
+  },
+  {
+   "id": 12,
+   "text": "My jar was there, shining on the top shelf. And dad said, I'll swap you. Take my best one.",
+   "gap": 0.35
+  },
+  {
+   "id": 13,
+   "text": "Mister Vance asked, which one is it? And dad said, the day he was born.",
+   "gap": 0.35
+  },
+  {
+   "id": 14,
+   "text": "I ran in, and I screamed, no! Keep it! If you sell that one, then nobody remembers us!",
+   "gap": 0.35
+  },
+  {
+   "id": 15,
+   "text": "The room went quiet. Then Mister Vance sat down on the floor.",
+   "gap": 0.35
+  },
+  {
+   "id": 16,
+   "text": "He said, I have nine thousand memories. And not one of them is mine. I sold my own to buy the first shelf. I don't even know if I had a son.",
+   "gap": 0.35
+  },
+  {
+   "id": 17,
+   "text": "He gave me the jar. And he didn't want anything for it.",
+   "gap": 0.35
+  },
+  {
+   "id": 18,
+   "text": "But here's the thing. I never opened it.",
+   "gap": 0.35
+  },
+  {
+   "id": 19,
+   "text": "Because the next morning, dad took me outside, with an old red bike. And he said, want to learn?",
+   "gap": 0.35
+  },
+  {
+   "id": 20,
+   "text": "I fell off eleven times. And it was the best day of my life. Again.",
+   "gap": 0.35
+  },
+  {
+   "id": 21,
+   "text": "Now our town has a new rule. You can still buy bread with a boring Tuesday. But the best ones are not for sale.",
+   "gap": 0.35
+  }
+ ]
+}

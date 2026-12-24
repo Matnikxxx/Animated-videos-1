@@ -1,0 +1,67 @@
+{
+ "engine": "kokoro",
+ "kokoro_voice": "am_puck",
+ "kokoro_speed": 1.0,
+ "lines": [
+  {
+   "id": 0,
+   "text": "Right now, somewhere above you, a piece of metal is sitting in gas that's hotter than its own melting point. And it isn't melting.",
+   "gap": 0.4
+  },
+  {
+   "id": 1,
+   "text": "It's inside a jet engine. Air gets crushed, fuel goes in, and it burns at over sixteen hundred degrees.",
+   "gap": 0.4
+  },
+  {
+   "id": 2,
+   "text": "Right behind that fire spins the turbine. Its blades are made of a nickel alloy that melts at around thirteen hundred.",
+   "gap": 0.4
+  },
+  {
+   "id": 3,
+   "text": "So they should drip out of the back like candle wax. Here's why they don't.",
+   "gap": 0.4
+  },
+  {
+   "id": 4,
+   "text": "Trick one. The blade is hollow. Cooler air, stolen from the front of the engine, rushes through tiny tunnels inside it.",
+   "gap": 0.4
+  },
+  {
+   "id": 5,
+   "text": "Cooler is a funny word. That air is still hundreds of degrees. But next to this fire, it's a cold shower.",
+   "gap": 0.4
+  },
+  {
+   "id": 6,
+   "text": "Trick two. The air escapes through rows of tiny holes, and wraps the blade in a thin, cool blanket. The fire hardly touches the metal.",
+   "gap": 0.4
+  },
+  {
+   "id": 7,
+   "text": "Trick three. A coat of ceramic, thinner than a coin. It can keep out more than a hundred and fifty degrees by itself.",
+   "gap": 0.4
+  },
+  {
+   "id": 8,
+   "text": "Trick four is the strangest. Normal metal is made of millions of grains. When it's hot, and pulled hard, it slowly tears between them.",
+   "gap": 0.4
+  },
+  {
+   "id": 9,
+   "text": "So each blade is grown as one single crystal. No grains. No gaps. Nowhere to tear.",
+   "gap": 0.4
+  },
+  {
+   "id": 10,
+   "text": "And that matters, because it spins thousands of times a minute, right in the middle of the fire.",
+   "gap": 0.4
+  },
+  {
+   "id": 11,
+   "text": "So the metal never beats the heat. It just never lets the heat get in.",
+   "gap": 0.4
+  }
+ ]
+}

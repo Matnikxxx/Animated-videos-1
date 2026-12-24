@@ -1,0 +1,62 @@
+{
+ "engine": "kokoro",
+ "kokoro_voice": "am_puck",
+ "kokoro_speed": 1.0,
+ "lines": [
+  {
+   "id": 0,
+   "text": "PSG start games by giving the ball away. On purpose. And now Liverpool have copied it.",
+   "gap": 0.4
+  },
+  {
+   "id": 1,
+   "text": "Here's the plan. Step one. The ball goes back to Vitinha.",
+   "gap": 0.4
+  },
+  {
+   "id": 2,
+   "text": "Step two. He smashes it out of play, right down by the corner flag.",
+   "gap": 0.4
+  },
+  {
+   "id": 3,
+   "text": "Step three. Everybody runs. The whole team moves up the pitch.",
+   "gap": 0.4
+  },
+  {
+   "id": 4,
+   "text": "Now look at the man with the throw-in. He's off the pitch. So there are only nine teammates out there for him to find, and ten PSG players hunting them.",
+   "gap": 0.4
+  },
+  {
+   "id": 5,
+   "text": "And the line behind him can't be beaten. It's an extra defender.",
+   "gap": 0.4
+  },
+  {
+   "id": 6,
+   "text": "Throw it short, and you get robbed next to your own goal. Throw it long, and PSG are waiting.",
+   "gap": 0.4
+  },
+  {
+   "id": 7,
+   "text": "But does it work? ESPN counted forty-three of these. Not one led to a shot within a minute.",
+   "gap": 0.4
+  },
+  {
+   "id": 8,
+   "text": "And one bad kick ruins it. Over the end line, it's just a goal kick. That happened against Inter Miami.",
+   "gap": 0.4
+  },
+  {
+   "id": 9,
+   "text": "So why keep doing it? Because of where the game starts. Not at the halfway line. At your corner flag.",
+   "gap": 0.4
+  },
+  {
+   "id": 10,
+   "text": "You get the ball. They get the pitch. Would you try it?",
+   "gap": 0.4
+  }
+ ]
+}
