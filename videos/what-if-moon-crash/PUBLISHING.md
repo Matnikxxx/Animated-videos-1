@@ -1,6 +1,6 @@
 # What if the Moon crashed into the Earth? — YouTube Short (no-narration "What if" format)
 
-Length: 1:20. Format: 1080×1920, 30 fps.
+Length: 1:25. Format: 1080×1920, 30 fps.
 
 ## Titles
 1. What if the Moon crashed into the Earth?
@@ -12,7 +12,7 @@ Length: 1:20. Format: 1080×1920, 30 fps.
 ## Description
 The Moon is 384,400 km away. What if it started to fall?
 
-This 3D simulation follows it all the way down: tides 1,000 times stronger, earthquakes everywhere, and the moment Earth's gravity rips the Moon apart before it can even hit.
+Follow one 3D canal city through its last festival nights: tides 1,000 times stronger, earthquakes and volcanoes, and the moment Earth's gravity rips the Moon apart before it can even hit.
 
 Luckily, the real Moon is moving away from us.
 
@@ -25,7 +25,7 @@ Luckily, the real Moon is moving away from us.
 what if the moon crashed into earth, what if the moon fell, moon falling to earth simulation, roche limit, what if earth had rings, moon hits earth, moon getting closer, moon tides, what if 3d animation
 
 ## On-screen text (no narration)
-A normal night, under a normal Moon. / Between us and the Moon there is room for thirty Earths. / Now imagine it starts to fall towards us. / Every night, it hangs bigger in the sky. / At half the distance, the tides are 8 times stronger. / At a tenth, 1,000 times stronger. / It even stretches solid rock. / Earthquakes. Volcanoes. Everywhere. / Millions flee to high ground, and watch it grow. / Then, before it can even hit… Earth's gravity rips the Moon apart. / A whole world, falling to pieces above our heads. / Pieces rain down for years. / The sky itself glows with heat. / The rest spreads out into a ring. / Earth would look like Saturn. / Any survivors would wake up under this. / But what if it hit us in one piece? / The blast would circle the whole planet. / Oceans boil. The ground melts. Nothing survives. / Luckily, the real Moon is doing the opposite. / It moves away from us, a little every year.
+Between us and the Moon there is room for thirty Earths. / One night, it looks a little bigger than usual. / Now imagine it starts to fall towards us. / Every night, it hangs bigger in the sky. / Nobody can look away. / At half the distance, tides are 8 times stronger. / At a tenth, 1,000 times stronger. / It even stretches solid rock. / Earthquakes. Volcanoes. Everywhere. / Then, before it can even hit… / Earth’s gravity rips the Moon apart. / A whole world, falling to pieces above our heads. / Pieces rain down for years. / The sky itself glows with heat. / The rest spreads out into a ring. / Earth would look like Saturn. / Any survivors would wake up under this. / But what if it hit us in one piece? / The blast would circle the whole planet. / Oceans boil. The ground melts. / Nothing survives. / Luckily, the real Moon is doing the opposite. / It moves away from us, a little every year.
 
 End card: "It won't. Every year the Moon moves 3.8 cm further away."
 
@@ -38,9 +38,9 @@ End card: "It won't. Every year the Moon moves 3.8 cm further away."
 - The Moon hitting in one piece is shown as a "what if". In reality it would break up first.
 
 ## Upload setting
-In YouTube Studio, answer **Yes** to "Altered or synthetic content". The disaster scenes look realistic but were made with AI pictures and 3D.
+In YouTube Studio, answer **Yes** to "Altered or synthetic content". The disaster scenes were made in 3D.
 
 ## Production notes
 - The Earth, the Moon and the rubble are 3D, built in code. Earth's surface uses NASA's public-domain Blue Marble maps.
-- The scenes on the ground are pictures made with an open AI image model (FLUX.2 klein 4B, Apache 2.0), turned into 3D scenes with moving wind, water, embers and cameras. The people and cities in them are not real.
+- Every shot is moving 3D built in code: the city, people, traffic, boats, sea, sky and destruction. No photos and no AI pictures. The city and the people in it are made up.
 - Music and sound effects are synthesised in `videos/_shared/whatif_audio.py`. Font: EB Garamond (SIL Open Font License).

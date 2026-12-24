@@ -36,7 +36,7 @@ Reference frames from the user's examples are in `docs/style-refs/` (ex1: channe
 
 ## Channel 2: "What if" videos with no narration
 - On-screen captions and numbers only, with sound effects and music.
-- **Everything is full 3D and moving, in every shot.** Never use still pictures, AI pictures or depth-map plates (the user called them stale). One living, vibrant 3D city with people, traffic, shops and water, and the camera moves through it while the disaster happens. Every new video gets its own city. `videos/_shared/planet.js` has a 3D Earth and Moon; `whatif_audio.py` makes the sound.
+- **Everything is full 3D and moving, in every shot.** Never use still pictures, AI pictures or depth-map plates (the user called them stale). One living, vibrant 3D city with people, traffic, shops and water, and the camera moves through it while the disaster happens. Every new video gets its own city. `videos/_shared/world.js` and `props.js` build a living, breakable city; `planet.js` has a 3D Earth and Moon; `whatif_audio.py` makes the sound.
 
 ## Channel 3: blocky "what if" story shorts (trigger: "create the next roblox video")
 - **Format:**
@@ -64,10 +64,11 @@ Reference frames from the user's examples are in `docs/style-refs/` (ex1: channe
 - **Shorts:**
   - Everything on screen is 3D illustration. No photos of real people.
   - Voice: Kokoro "am_puck", recorded with `tools/speak.py` so that names keep their exact sounds.
-- **Shorts that compare players:** only this season's stats, checked in current sources. Write our own script and choose mostly our own stats, not the set from an example video.
+- **Shorts that compare players:** only this season's stats, checked in current sources. Write our own script and choose mostly our own stats, not the set from an example video. The stage is `videos/_shared/duel.js` (3D players, tubes, towers, stopwatches) with `duel_audio.py`; give each Short its own stadium, light and mix of props.
 - **Long-form pictures (user's choice, from the Raphinha season video on):** a mix of anime drawings, animated graphics and only the sharpest real photos, like `videos/raphinha-season` (`ink.js` has the desk, calendar, phone, cards, shirts, tilted tactics board, full-frame scenes and the manga page). Never use a blurry photo.
 - **Drawings of people (all football videos):** high-quality anime that looks like the real person, made with `tools/anime.py` from a sharp free-licence photo. Check likeness and skin tone against the photo. Do not use `tools/ink.py`: the user found those drawings horrible. Never copy or trace pictures from Pinterest or other artists. No crests, sponsors or maker's logos, including redrawn or anime versions of a crest.
 - **Long-form story:** stick to the subject. No childhood or background chapters.
+- **Thumbnails (long-form):** one huge sharp face, strong emotion, two to four big words (the user's own: "BEST IN THE WORLD?"). Nothing generic.
 - **Voice (user's choice, permanent, all football videos):** Kokoro "am_puck" for long-form and Shorts. Record with `tools/speak.py` (exact name sounds from `tools/names.json`), then run `tools/check_names.py` and `tools/align_takes.py`. Do not use the documentary voice again. Keep one even, natural tone. Never add sighs, chuckles, huffing or puffing. Pauses are fine.
 - **Pace (long-form):** calm. The user found 177 words a minute too fast. Aim for about 150 (`kokoro_speed` .88, about half a second between sentences), hold most pictures 4–7 s, and use slow camera moves and soft transitions.
 - **Pictures:**

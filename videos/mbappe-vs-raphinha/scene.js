@@ -1,0 +1,17 @@
+// Mbappé vs Raphinha, 2026/27 league season. Sunset stadium; every number is a moving 3D prop.
+import { film } from '../_shared/duel.js';
+await film({ A: 'mbappe', B: 'raphinha', colA: '#5b8cff', colB: '#ff3f6c',
+  look: { cloud: '#ffb27a', sky: ['#2a1457', '#ff8a4c'], crowd: ['#f7f7f5', '#a5163f', '#1f3f9e', '#ffd23c'], seat: '#2a1b4a', boards: ['THIS SEASON', 'LEAGUE GAMES'], boardCol: '#ffb02e', fog: '#7a3a5c', sun: '#ffc187', si: 2.7, rim: '#ff6fa8', dir: [10, 13, 11] },
+  build({ shot, ev, l, wt }) {
+    const S = i => l(i).s - .1;
+    shot(0, 'intro', {}); const h = wt(0, 'This') - .1; shot(h, 'solo', { i: 1, back: 1, act: 'arms', line: 'REALLY?', tl: wt(0, 'something') }); ev(.15, 'boom'); ev(wt(0, 'something'), 'win');
+    shot(S(1), 'tubes', { a: 17, b: 24, ta: wt(1, 'Mbappé') - .1, tb: wt(1, 'Raphinha') - .1, head: 'LEAGUE GOALS', win: 1, wt: wt(1, 'twenty-four') + .35 }); ev(wt(1, 'seventeen'), 'hit'); ev(wt(1, 'twenty-four') + .35, 'win');
+    shot(S(2), 'clocks', { max: 120, a: 90, b: 53, ta: wt(2, 'Mbappé') - .1, tb: wt(2, 'scores') - .1, head: 'MINUTES PER GOAL', sub: 'minutes', win: 1, wt: wt(2, 'ninety') + .4 }); ev(wt(2, 'fifty-three'), 'win'); ev(wt(2, 'ninety'), 'thud');
+    shot(S(3), 'towers', { a: 12, b: 19, max: 26, ta: wt(3, 'twelve') - .7, tb: wt(3, 'Nineteen') - .7, head: 'WITHOUT PENALTIES', sub: 'goals', win: 1, wt: wt(3, 'twelve') + .4 }); ev(wt(3, 'Nineteen'), 'hit'); ev(wt(3, 'twelve'), 'thud');
+    shot(S(4), 'carpet', { a: 89, b: 57, ta: wt(4, 'Mbappé') - .1, tb: wt(4, 'Raphinha') - .3, head: 'SHOTS TAKEN' }); ev(wt(4, 'eighty-nine'), 'hit'); ev(wt(4, 'fifty-seven'), 'hit');
+    shot(S(5), 'row', { i: 0, n: 5, per: .3, head: 'SHOTS FOR ONE GOAL', big: '5.2', lab: 'shots for every goal', tbig: wt(5, 'five') }); const r = wt(5, 'Raphinha') - .15; shot(r, 'row', { i: 1, n: 3, per: .3, head: 'SHOTS FOR ONE GOAL', big: '2.4', lab: 'shots for every goal', tbig: wt(5, 'two') }); for (let k = 0; k < 5; k++) ev(S(5) + .25 + k * .3, 'boot'); for (let k = 0; k < 3; k++) ev(r + .25 + k * .3, 'boot');
+    shot(S(6), 'solo', { i: 0, act: 'arms', line: "MBAPPÉ'S TURN", tl: wt(6, 'win') }); const d = wt(6, 'He') - .1, d2 = wt(6, 'Raphinha') - .1; shot(d, 'slalom', { i: 0, n: 44, dur: Math.max(.8, wt(6, 'forty-four') - d + .3), head: 'DRIBBLES COMPLETED', lab: 'players beaten' }); shot(d2, 'slalom', { i: 1, n: 22, dur: Math.max(.6, wt(6, 'twenty-two') - d2 + .3), head: 'DRIBBLES COMPLETED', lab: 'players beaten' }); ev(wt(6, 'forty-four') + .3, 'win'); ev(wt(6, 'twenty-two') + .3, 'thud');
+    shot(S(7), 'level', { n: 33, head: 'CHANCES CREATED', lab: 'chances' }); ev(wt(7, 'Dead'), 'boom');
+    const g = wt(8, 'scored'); shot(S(8), 'goal', { i: 0, tg: g - .15, head: 'THE CLÁSICO, 25 OCTOBER', line: '2 GOALS', tl: wt(8, 'twice') }); const g2 = wt(8, 'won') - .15; shot(g2, 'goal', { i: 0, side: -1, tg: wt(8, 'eighty-seventh') - .1, head: 'REAL MADRID 2-1 BARCELONA', line: "87'", tl: wt(8, 'eighty-seventh') + .5, cele: 'cheer' }); ev(g - .15, 'boot'); ev(wt(8, 'eighty-seventh') - .1, 'boot'); ev(g + .4, 'win'); ev(wt(8, 'eighty-seventh') + .45, 'win');
+    shot(S(9), 'solo', { i: 1, act: 'cheer', head: 'SO WHO IS AHEAD?', line: 'NOT MBAPPÉ', tl: wt(9, 'ahead', 1) }); ev(wt(9, 'ahead', 1), 'boom'); const e = wt(9, 'Who') - .3; shot(e, 'end', { sa: ['17 goals', '4 assists', '44 dribbles'], sb: ['24 goals', '5 assists', '22 dribbles'], q: 'WHO YOU GOT?', tq: wt(9, 'Who') + .1 }); ev(wt(9, 'Who') + .1, 'win');
+  } });

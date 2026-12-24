@@ -1,0 +1,17 @@
+// Cherki vs Wirtz, 2026/27 Premier League season. Rainy night stadium; every number is a moving 3D prop.
+import { film } from '../_shared/duel.js';
+await film({ A: 'cherki', B: 'wirtz', colA: '#4cc3ff', colB: '#ff3b46', rain: 1,
+  look: { cloud: '#3a5f98', sky: ['#040a1c', '#15386a'], crowd: ['#74bdf0', '#c50f27', '#f4f4f4', '#20242f'], seat: '#10233f', boards: ['PER MINUTE', 'OR EVERY MINUTE'], boardCol: '#37e0c8', fog: '#122c52', sun: '#e6f0ff', si: 2.3, rim: '#4fa8ff', dir: [8, 16, 12] },
+  build({ shot, ev, l, wt }) {
+    const S = i => l(i).s - .1;
+    shot(0, 'intro', { big: 'OR' }); const h = wt(0, 'The') - .1; shot(h, 'clocks', { max: 120, a: 40, b: 80, ta: h, tb: h, head: 'ONE NUMBER FLIPS IT', blank: 1 }); ev(.15, 'boom'); ev(wt(0, 'Minutes'), 'win');
+    shot(S(1), 'towers', { a: 690, b: 1326, max: 1800, ta: wt(1, 'Cherki') - .1, tb: S(1) + .6, dur: 1.6, f: v => Math.round(v).toLocaleString('en-GB'), sub: 'league minutes', head: 'TIME ON THE PITCH', win: 1, wt: wt(1, 'half') }); ev(wt(1, 'six'), 'hit'); ev(wt(1, 'half'), 'win');
+    shot(S(2), 'tubes', { a: 5, b: 3, ta: wt(2, 'Cherki') - .3, tb: wt(2, 'Wirtz') - .3, head: 'LEAGUE GOALS', win: 0, wt: wt(2, 'three') + .35 }); ev(wt(2, 'five'), 'hit'); ev(wt(2, 'three') + .35, 'win');
+    shot(S(3), 'clocks', { max: 180, a: 99, b: 147, ta: wt(3, 'Cherki'), tb: wt(3, 'Wirtz'), sub: 'minutes', head: 'ONE GOAL OR ASSIST EVERY', win: 0, wt: wt(3, 'forty-seven') + .4 }); ev(wt(3, 'ninety-nine'), 'hit'); ev(wt(3, 'forty-seven') + .4, 'win');
+    const w = wt(4, 'Wirtz') - .1; shot(S(4), 'row', { i: 0, n: 5, per: .3, head: 'SHOTS FOR ONE GOAL', big: '4.4', lab: 'shots for every goal', tbig: wt(4, 'four') }); shot(w, 'row', { i: 1, n: 13, per: .1, head: 'SHOTS FOR ONE GOAL', big: '13', lab: 'shots for every goal', tbig: wt(4, 'thirteen') }); for (let k = 0; k < 5; k++) ev(S(4) + .25 + k * .3, 'boot'); for (let k = 0; k < 13; k++) ev(w + .25 + k * .1, 'boot');
+    const n = wt(5, 'Not') - .1; shot(S(5), 'solo', { i: 0, act: 'cheer' }); shot(n, 'solo', { i: 1, back: 1, act: 'arms', line: 'NOT SO FAST', tl: n }); ev(n, 'bad');
+    shot(S(6), 'fan', { i: 1, n: 52, dur: Math.max(1.5, wt(6, 'fifty-two') - S(6) + .3), head: 'CHANCES CREATED', lab: 'most in the Premier League' }); ev(S(6) + .2, 'boot'); ev(wt(6, 'fifty-two') + .3, 'win');
+    const it = [[21, 'tackles', wt(7, 'Twenty-one')], [11, 'interceptions', wt(7, 'Eleven')], [72, 'won back', wt(7, 'seventy-two')]]; shot(S(7), 'steal', { i: 1, head: 'THE DIRTY WORK', items: it }); shot(wt(7, 'And', 1) - .1, 'steal', { i: 1, head: 'THE DIRTY WORK', items: it }); it.forEach(x => ev(x[2], 'hit'));
+    const c = wt(8, 'Cherki') - .1; shot(S(8), 'solo', { i: 1, act: 'cheer', head: 'LEAGUE GAMES STARTED', line: '16 OUT OF 16', tl: wt(8, 'sixteen') }); shot(c, 'out', { i: 0, head: 'STILL FIGHTING', line: 'FOR HIS PLACE', tl: wt(8, 'place') }); ev(wt(8, 'sixteen') + .3, 'win'); ev(wt(8, 'place'), 'thud');
+    const s2 = wt(9, 'Wirtz') - .1, e = wt(9, 'Which') - .3; shot(S(9), 'solo', { i: 0, act: 'arms', line: 'PER MINUTE', tl: wt(9, 'more') }); shot(s2, 'solo', { i: 1, act: 'arms', line: 'EVERY MINUTE', tl: wt(9, 'every') }); shot(e, 'end', { sa: ['5 goals', '2 assists', '690 minutes'], sb: ['3 goals', '6 assists', '1,326 minutes'], q: 'WHO STARTS?', tq: wt(9, 'Which') + .1 }); ev(wt(9, 'more'), 'hit'); ev(wt(9, 'every'), 'hit'); ev(wt(9, 'Which') + .1, 'win');
+  } });

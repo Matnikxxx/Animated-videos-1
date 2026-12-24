@@ -13,7 +13,7 @@
 - Both use the free-licence Raphinha photos credited in the description. The fire and text are our own, the stadium is our own AI-made drawing, and no crest or sponsor is visible.
 
 ## Description
-Raphinha has 24 league goals in 17 games, and he isn't even supposed to be a striker. In September, the Ballon d'Or picked the thirty best players in the world and left him out. Here is what he did next, the three things defenders can't solve, and whether he can really catch Lionel Messi's record of 50.
+Raphinha has 24 league goals in 17 games, and he isn't even supposed to be a striker. So is he the best player in the world right now? In September, the Ballon d'Or picked the thirty best players in the world and left him out. Here is what he did next, the three things defenders can't solve, and whether he can really catch Lionel Messi's record of 50.
 
 CHAPTERS
 0:00 24 goals
