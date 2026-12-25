@@ -175,9 +175,15 @@ ev(49, 'verdict', 'gavel'); ev(50, 'Not', 'stamp'); ev(50, 'fast', 'roar'); ev(5
 const B = '/assets/plc/img/', D = '/assets/ink/';
 await Promise.all([...['slot', 'carrick', 'raphinha', 'haaland', 'haaland2'].map(k => [k, B + 'cut_' + k + '.webp']), ['emi3', B + 'full_emi3.jpg'], ['emirates', B + 'full_s_emirates.jpg'], ['oldtrafford', B + 'full_s_oldtrafford.jpg'], ...['s_stad', 's_crowd', ...['court', 'bill', 'gate', 'ny', 'ref', 'sack', 'pile', 'storm', 'kid', 'long', 'small', 'poch', 'haal', 'empty'].map(k => 'l_' + k)].map(k => [k, D + k + '.webp'])].map(a => K.load(...a).catch(e => { console.log(e.message); K.IM[a[0]] = document.createElement('canvas'); })).concat(['900 90px Jost', '700 90px Jost', '500 90px Jost', '90px Hand', '90px Marker'].map(f => document.fonts.load(f, 'Aé’–£€½')))).catch(e => console.log(e.message));
 SH.sort((a, b) => a.t - b.t); EV.sort((a, b) => a[0] - b[0]); window.END = TM.duration + 1.8; SH.forEach((s, i) => { s.e = i + 1 < SH.length ? SH[i + 1].t : window.END; if (s.e - s.t < 1.2 || s.e - s.t > 8.5) console.log('shot length', i, s.l, (s.e - s.t).toFixed(1)); });
+const BIG = new Set([4, 13, 22, 30, 35, 42, 49].map(l => SH.find(s => s.l === l)));
 window.CUTS = SH.map(s => [s.t, s.wipe ? 'wipe' : s.cut || 'cut', s.l]);
 window.renderAt = t => { let i = SH.findIndex(s => t < s.e); if (i < 0) i = SH.length - 1; const s = SH[i], u = t - s.t, d = s.e - s.t, q = w => t - Wt(s.l, w); g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.filter = 'none';
   const z = 1 + .02 * u / d + (s.wipe ? 0 : .02 * (1 - out(u / .5))); g.save(); g.translate(W / 2, H / 2); g.scale(z, z); g.translate(-W / 2, -H / 2); s.f(u, d, q); g.restore();
-  // a case file swings across the cut
-  const n = SH[i + 1], a = s.wipe && u < .45 ? [s, .5 + u / .9] : n && n.wipe && s.e - t < .45 ? [n, .5 - (s.e - t) / .9] : null; if (a) { const [w, p] = a, y = lerp(-1700, 1700, p) * (w.wipe === 2 ? -1 : 1); g.save(); g.translate(W / 2, H / 2 + y); g.rotate((p - .5) * .16); box(-1240, -760, 2480, 1520, 30, MAN, { lw: 14, sh: 0 }); box(-1240, -760, 2480, 150, 30, '#cfa262', { lw: 10 }); line([[-1000, 0], [1000, 0]], WINE, 16); line([[-1000, 40], [1000, 40]], WINE, 6); g.restore(); } };
+  const n = SH[i + 1]; if (!(s.wipe || n && n.wipe)) return;
+  const late = n && n.wipe && s.e - t < .45, w = late ? n : s.wipe && u < .45 ? s : null; if (!w) return;
+  if (BIG.has(w)) { // a case file swings across the cut at every new charge
+    const p = late ? .5 - (s.e - t) / .9 : .5 + u / .9, y = lerp(-1700, 1700, p) * (w.wipe === 2 ? -1 : 1); g.save(); g.translate(W / 2, H / 2 + y); g.rotate((p - .5) * .16); box(-1240, -760, 2480, 1520, 30, MAN, { lw: 14, sh: 0 }); box(-1240, -760, 2480, 150, 30, '#cfa262', { lw: 10 }); line([[-1000, 0], [1000, 0]], WINE, 16); line([[-1000, 40], [1000, 40]], WINE, 6); g.restore();
+  } else if (late) { // elsewhere the next picture slides in, with a soft shadow, from a different side each time
+    const k = 1 - io((s.e - t) / .45), side = SH.indexOf(w) % 4, x = [1, 0, -1, 0][side] * (1 - k) * W, y = [0, 1, 0, -1][side] * (1 - k) * H; g.save(); g.fillStyle = `rgba(0,0,0,${.45 * k})`; g.fillRect(0, 0, W, H); g.translate(x, y); g.beginPath(); g.rect(0, 0, W, H); g.clip(); w.f(0, w.e - w.t, v => w.t - Wt(w.l, v)); g.restore();
+  } };
 window.ready = true;
