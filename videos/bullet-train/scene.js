@@ -37,7 +37,7 @@ const ring = (x, y, z, q, n, sp, c, w = 1) => waves.forEach((m, i) => { const u 
 // 0 hook: the train at full speed, an airliner at takeoff, a cup that does not care
 shot(0, 'coast', 'gold', 46, [-9.5, 1.6, -13, 1, 1.9, 8], [-8.2, 3.4, -19, .6, 2.0, 7], t => go(t, { d0: 20 }));
 shot(Wt(0, 'Thats') - .12, 'coast', 'gold', 50, [-10, 6.5, 40, 6, 6.5, -8], [-9, 7.5, 34, 7, 8, -12], (t, u) => { go(t, { d0: 60 }); PL.visible = true; PL.position.set(21, 17 + u * 3.2, -52 + u * 11); PL.rotation.set(0, -PI / 2, 0); PL.rotation.z = -.16; });
-shot(Wt(0, 'And', 1) - .1, 'coast', 'gold', 38, [.05, 2.62, -.75, -.72, 2.34, .95], [-.2, 2.5, -.3, -.74, 2.27, .85], t => { go(t, { notrain: 1 }); sect(t, { sl: .3, fill: 3 }); });
+shot(Wt(0, 'And', 1) - .1, 'coast', 'gold', 42, [.05, 2.62, -.75, -.72, 2.17, .95], [-.2, 2.52, -.3, -.74, 2.10, .85], t => { go(t, { notrain: 1 }); sect(t, { sl: .3, fill: 3 }); });
 // 1 a boxy train against the air
 shot(mid(1), 'coast', 'day', 42, [8.6, 2.6, -13, .2, 2.0, 3], [7.2, 2.4, -11, .2, 2.1, 2], (t, u) => go(t, { blunt: 1, v: .55, air: ramp(u, .7, 1.6), d0: 100 }));
 shot(Wt(1, 'Because') - .1, 'coast', 'day', 44, [-7.6, 3.4, -9.5, -.2, 2.1, 1.5], [-5.4, 2.6, -8.2, -.2, 2.2, .5], (t, u) => go(t, { blunt: 1, air: 1, aw: 1.35, d0: 140 }));
