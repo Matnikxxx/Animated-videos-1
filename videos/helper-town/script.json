@@ -1,0 +1,137 @@
+{
+ "engine": "kokoro",
+ "kokoro_voice": "am_puck",
+ "kokoro_speed": 1.0,
+ "lines": [
+  {
+   "id": 0,
+   "text": "In this town, every time you help someone, your house grows.",
+   "gap": 0.25
+  },
+  {
+   "id": 1,
+   "text": "Carry a bag? One new brick. Save a cat? A whole new window.",
+   "gap": 0.2
+  },
+  {
+   "id": 2,
+   "text": "That's my house. One room, and a door I have to duck through. I'm Milo, and I'm new here.",
+   "gap": 0.25
+  },
+  {
+   "id": 3,
+   "text": "And that is Mayor Grand's house. Forty rooms, six towers, and a slide.",
+   "gap": 0.2
+  },
+  {
+   "id": 4,
+   "text": "Everybody loves him. A wheel falls off your cart? He's there with a hammer. Your roof leaks? He's already on a ladder.",
+   "gap": 0.25
+  },
+  {
+   "id": 5,
+   "text": "Then there's Nana Moss. She's lived here for seventy years. And her house is the size of a shed.",
+   "gap": 0.2
+  },
+  {
+   "id": 6,
+   "text": "The kids laughed at it. \"Seventy years,\" they said, \"and she never helped anyone.\"",
+   "gap": 0.25
+  },
+  {
+   "id": 7,
+   "text": "Then the mayor made a new law. On Sunday, the biggest house wins. And the winner is mayor forever.",
+   "gap": 0.3
+  },
+  {
+   "id": 8,
+   "text": "That night, I couldn't sleep. So I saw it. The mayor, in the dark, with a saw.",
+   "gap": 0.25
+  },
+  {
+   "id": 9,
+   "text": "He cut the wheel. He broke the pipe. He made a hole in the roof. And in the morning, he came to fix them all.",
+   "gap": 0.3
+  },
+  {
+   "id": 10,
+   "text": "I told everyone. Nobody believed me. \"Look at your house,\" they said. \"Now look at his.\"",
+   "gap": 0.25
+  },
+  {
+   "id": 11,
+   "text": "Only Nana Moss opened her door. \"Come in,\" she said. \"Mind the stairs.\"",
+   "gap": 0.3
+  },
+  {
+   "id": 12,
+   "text": "Stairs? Her house only had one floor.",
+   "gap": 0.35
+  },
+  {
+   "id": 13,
+   "text": "But the stairs went down. And down. And down.",
+   "gap": 0.3
+  },
+  {
+   "id": 14,
+   "text": "There were bedrooms. Kitchens. A library. A whole street, under the ground, glowing like a lantern.",
+   "gap": 0.25
+  },
+  {
+   "id": 15,
+   "text": "\"When you help and tell everyone,\" she said, \"your house grows up. When you help and tell nobody, it grows down.\"",
+   "gap": 0.35
+  },
+  {
+   "id": 16,
+   "text": "Seventy years of secrets. That was the biggest house in the world, and nobody knew.",
+   "gap": 0.3
+  },
+  {
+   "id": 17,
+   "text": "Then on Sunday, the storm came.",
+   "gap": 0.25
+  },
+  {
+   "id": 18,
+   "text": "The river jumped the wall. The wind hit the mayor's towers. And they were hollow. All forty rooms folded up like paper.",
+   "gap": 0.3
+  },
+  {
+   "id": 19,
+   "text": "There was nowhere to run. Until one tiny door opened, with a light inside.",
+   "gap": 0.25
+  },
+  {
+   "id": 20,
+   "text": "The whole town went in. All of them. And there was still room.",
+   "gap": 0.25
+  },
+  {
+   "id": 21,
+   "text": "Last of all came the mayor, soaked, with nothing left. Everybody went quiet.",
+   "gap": 0.25
+  },
+  {
+   "id": 22,
+   "text": "Nana Moss gave him a blanket. \"Mind the stairs,\" she said.",
+   "gap": 0.35
+  },
+  {
+   "id": 23,
+   "text": "In the morning, they wanted to make her mayor forever. She said no. She was busy.",
+   "gap": 0.25
+  },
+  {
+   "id": 24,
+   "text": "Now the houses in our town look really small. And sometimes, at night, you can hear them growing.",
+   "gap": 0.35
+  },
+  {
+   "id": 25,
+   "text": "So, if nobody ever found out, would you still help?",
+   "gap": 0.4
+  }
+ ]
+}

@@ -1,0 +1,287 @@
+{
+ "kokoro_voice": "am_puck",
+ "kokoro_lang": "en-us",
+ "kokoro_speed": 0.88,
+ "lines": [
+  {
+   "id": 0,
+   "text": "The club that won six of the last ten Premier League titles was found guilty this season. A hundred and fourteen times.",
+   "gap": 0.68
+  },
+  {
+   "id": 1,
+   "text": "They say they're innocent, and they've appealed. The answer is due in January. So right now, nobody knows what happens to the biggest league in the world.",
+   "gap": 0.81
+  },
+  {
+   "id": 2,
+   "text": "And that's only one of its problems. It can cost up to seven hundred and thirty pounds to watch. Its six biggest clubs have lost eight managers in one year. And its most famous team is dead last.",
+   "gap": 0.88
+  },
+  {
+   "id": 3,
+   "text": "So today, I'm putting the Premier League on trial. Five charges. And at the end, one piece of evidence that could set it free.",
+   "gap": 1.33
+  },
+  {
+   "id": 4,
+   "text": "Charge one. It costs too much.",
+   "gap": 0.81
+  },
+  {
+   "id": 5,
+   "text": "Let's say you live in Britain, and you want to watch every game they show on TV. You need two different companies.",
+   "gap": 0.61
+  },
+  {
+   "id": 6,
+   "text": "One football site added it all up. For the whole season, it can cost you as much as seven hundred and thirty pounds.",
+   "gap": 0.81
+  },
+  {
+   "id": 7,
+   "text": "And here's the strange part. That still isn't every game. There are three hundred and eighty matches in a season. Only about two hundred and seventy are shown.",
+   "gap": 0.61
+  },
+  {
+   "id": 8,
+   "text": "Most of the missing ones kick off at three o'clock on a Saturday. And in Britain, live football isn't allowed on TV at that time.",
+   "gap": 0.81
+  },
+  {
+   "id": 9,
+   "text": "So a fan in New York can sit on the sofa and watch a match, that a fan who lives next to the stadium can't.",
+   "gap": 0.88
+  },
+  {
+   "id": 10,
+   "text": "Okay. So forget TV, and go to the stadium instead.",
+   "gap": 0.61
+  },
+  {
+   "id": 11,
+   "text": "At Arsenal, the cheapest adult season ticket is one thousand, one hundred and seventy-one pounds. That's the cheapest one.",
+   "gap": 0.61
+  },
+  {
+   "id": 12,
+   "text": "At Hoffenheim, in Germany, it's a hundred and fifty-eight euros. Same sport. Same ninety minutes.",
+   "gap": 1.33
+  },
+  {
+   "id": 13,
+   "text": "Charge two. Nobody gets any time.",
+   "gap": 0.81
+  },
+  {
+   "id": 14,
+   "text": "On New Year's Day, Enzo Maresca lost his job at Chelsea. Four days later, Ruben Amorim lost his at Manchester United.",
+   "gap": 0.61
+  },
+  {
+   "id": 15,
+   "text": "February, Thomas Frank, Tottenham. March, Igor Tudor, the man who was filling in for him. April, Liam Rosenior, Chelsea again. He got about three months.",
+   "gap": 0.61
+  },
+  {
+   "id": 16,
+   "text": "May. Pep Guardiola leaves Manchester City, after ten years. And Arne Slot is sacked by Liverpool, one year after winning them the league.",
+   "gap": 0.61
+  },
+  {
+   "id": 17,
+   "text": "Then, in November, Michael Carrick, at Manchester United. Eight managers. Six clubs. One year.",
+   "gap": 0.88
+  },
+  {
+   "id": 18,
+   "text": "And guess who replaced Guardiola? Enzo Maresca. The first man on the list is already back, at a bigger job.",
+   "gap": 0.81
+  },
+  {
+   "id": 19,
+   "text": "So how is a team supposed to get good at anything? Every new manager wants new players, and a new style. By the time it starts to work, he's gone.",
+   "gap": 0.81
+  },
+  {
+   "id": 20,
+   "text": "Just look at Manchester United. Two wins in sixteen games. Bottom of the table at Christmas, for the first time since 1936.",
+   "gap": 0.61
+  },
+  {
+   "id": 21,
+   "text": "They changed the manager in November. And they're still last.",
+   "gap": 1.33
+  },
+  {
+   "id": 22,
+   "text": "Charge three. The video referee.",
+   "gap": 0.81
+  },
+  {
+   "id": 23,
+   "text": "The twenty-ninth of November. Arsenal against Manchester City. They're first and second in the table today. It finishes two two.",
+   "gap": 0.61
+  },
+  {
+   "id": 24,
+   "text": "Then the league's own panel looks at it again. And they say Arsenal's equaliser should not have counted. There was a foul on the goalkeeper.",
+   "gap": 0.61
+  },
+  {
+   "id": 25,
+   "text": "And in stoppage time, City should have had a penalty, for handball. Everybody on the panel agreed.",
+   "gap": 0.81
+  },
+  {
+   "id": 26,
+   "text": "Two big mistakes. In the biggest game of the season. With a video referee watching the whole thing.",
+   "gap": 0.88
+  },
+  {
+   "id": 27,
+   "text": "After twelve rounds, the panel had counted nine video mistakes. And seven of them came in just four rounds of games.",
+   "gap": 0.61
+  },
+  {
+   "id": 28,
+   "text": "But here's what's funny. The same panel says that after video, ninety-seven percent of the big decisions are right.",
+   "gap": 0.81
+  },
+  {
+   "id": 29,
+   "text": "Ninety-seven percent! And it still feels broken. Because you wait to celebrate a goal, and half the stadium doesn't know what it's waiting for.",
+   "gap": 1.33
+  },
+  {
+   "id": 30,
+   "text": "Charge four. The stars are somewhere else.",
+   "gap": 0.81
+  },
+  {
+   "id": 31,
+   "text": "Erling Haaland has fifteen league goals. The next best player in the league has ten.",
+   "gap": 0.61
+  },
+  {
+   "id": 32,
+   "text": "In Spain, Raphinha has twenty-four. He used to play for Leeds.",
+   "gap": 0.81
+  },
+  {
+   "id": 33,
+   "text": "And when the Ballon d'Or was handed out this year, there was exactly one Premier League player in the top ten. It was Haaland again.",
+   "gap": 0.61
+  },
+  {
+   "id": 34,
+   "text": "So take one man out of this league, and ask yourself. Who are you paying seven hundred and thirty pounds to see?",
+   "gap": 1.33
+  },
+  {
+   "id": 35,
+   "text": "And charge five. The big one. Is it even fair?",
+   "gap": 0.88
+  },
+  {
+   "id": 36,
+   "text": "In February 2023, the Premier League charged Manchester City with breaking its money rules. A hundred and fifteen charges.",
+   "gap": 0.61
+  },
+  {
+   "id": 37,
+   "text": "This September, after more than three and a half years, the answer came back. Guilty, on a hundred and fourteen.",
+   "gap": 0.81
+  },
+  {
+   "id": 38,
+   "text": "The report is nine hundred and fifty-eight pages long. It says the club made its income look hundreds of millions of pounds bigger than it really was, between 2009 and 2018.",
+   "gap": 0.61
+  },
+  {
+   "id": 39,
+   "text": "City say that's wrong. They say they have the proof, and that the judges made clear mistakes.",
+   "gap": 0.81
+  },
+  {
+   "id": 40,
+   "text": "The appeal finished on the twenty-first of December. The judges have thirty days. If City lose, they could lose points. In the worst case, they could even be thrown out of the league.",
+   "gap": 0.88
+  },
+  {
+   "id": 41,
+   "text": "So think about that. There are children who grew up watching those seasons. And they still don't know if the results will stand.",
+   "gap": 1.33
+  },
+  {
+   "id": 42,
+   "text": "So, five charges. It looks pretty bad. But I promised you one piece of evidence. And here it is.",
+   "gap": 0.88
+  },
+  {
+   "id": 43,
+   "text": "The football.",
+   "gap": 0.94
+  },
+  {
+   "id": 44,
+   "text": "This summer, they changed the rules, to stop players wasting time on throw-ins and goal kicks. And after five weeks, the ball was in play more than in any season since 2021.",
+   "gap": 0.61
+  },
+  {
+   "id": 45,
+   "text": "Goals are up. Last season, there were two point seven five in every game. This season, it's two point eight four.",
+   "gap": 0.61
+  },
+  {
+   "id": 46,
+   "text": "Everybody complained about corners and long throws. Well, goals from set pieces are down. And in the first few weeks, goals from long range nearly doubled.",
+   "gap": 0.88
+  },
+  {
+   "id": 47,
+   "text": "And look at this table. Brighton are third. Leeds are fifth. Hull City, who came up in the summer, are ninth. And Chelsea, who paid a hundred and seventeen million for one player, are below them.",
+   "gap": 0.61
+  },
+  {
+   "id": 48,
+   "text": "On any given weekend, you really don't know who's going to win. Ask a fan in Germany how that feels.",
+   "gap": 1.2
+  },
+  {
+   "id": 49,
+   "text": "So here's my verdict.",
+   "gap": 0.88
+  },
+  {
+   "id": 50,
+   "text": "The football? Not guilty. It's fast, it's wild, and it's hard to guess.",
+   "gap": 0.61
+  },
+  {
+   "id": 51,
+   "text": "Everything around the football? Guilty. The price. The panic. The waiting. And a money case that took nearly four years.",
+   "gap": 0.88
+  },
+  {
+   "id": 52,
+   "text": "The Premier League doesn't suck because the game got worse. It sucks because the people running it keep standing in front of the game.",
+   "gap": 0.88
+  },
+  {
+   "id": 53,
+   "text": "And that's actually good news. You can't fix bad football with a phone call. But you can lower a price. You can give a manager two years. You can explain a decision out loud.",
+   "gap": 1.2
+  },
+  {
+   "id": 54,
+   "text": "Now it's your turn. You're the jury. If you could change one single thing about the Premier League tomorrow, what would it be?",
+   "gap": 0.61
+  },
+  {
+   "id": 55,
+   "text": "Tell me in the comments. And I'll see you in the next one.",
+   "gap": 0.61
+  }
+ ]
+}

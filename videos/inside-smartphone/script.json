@@ -1,0 +1,57 @@
+{
+ "engine": "kokoro",
+ "kokoro_voice": "am_puck",
+ "kokoro_speed": 1.0,
+ "lines": [
+  {
+   "id": 0,
+   "text": "There are about nineteen billion tiny switches inside a top smartphone. Let's open one up, and find them.",
+   "gap": 0.3
+  },
+  {
+   "id": 1,
+   "text": "First, the glass. It doesn't feel you pushing. Under it is a grid of see-through wires, holding a little electric charge. Your finger steals some of it. And the phone knows exactly where.",
+   "gap": 0.3
+  },
+  {
+   "id": 2,
+   "text": "Then, the screen. Zoom in on white, and there is no white. Just millions of red, green and blue lights. And when you see black? Those lights are simply off.",
+   "gap": 0.3
+  },
+  {
+   "id": 3,
+   "text": "The biggest part inside is the battery. Tiny charged particles, called ions, drift from one side to the other. That pushes electricity out into the phone. Plug it in, and they all go back.",
+   "gap": 0.3
+  },
+  {
+   "id": 4,
+   "text": "And this little square is the brain. Here are your nineteen billion switches, packed into something the size of your fingernail. They can flip billions of times a second.",
+   "gap": 0.3
+  },
+  {
+   "id": 5,
+   "text": "All that work makes heat. But a phone has no fan. So thin sheets of metal and graphite spread the heat out, until the whole phone is the cooler.",
+   "gap": 0.3
+  },
+  {
+   "id": 6,
+   "text": "Now turn it sideways. How did it know? Inside is a speck of silicon, hanging on tiny springs. Gravity pulls it, and the phone feels which way is down.",
+   "gap": 0.3
+  },
+  {
+   "id": 7,
+   "text": "Even the camera moves. Magnets push the lens around, to cancel out your shaky hands.",
+   "gap": 0.3
+  },
+  {
+   "id": 8,
+   "text": "And the map? Your phone listens to satellites, twenty thousand kilometers up. Each one keeps shouting the time. The signals arrive a tiny bit late, and from those delays, it works out where you are.",
+   "gap": 0.3
+  },
+  {
+   "id": 9,
+   "text": "So it isn't really a phone. It's a camera, a compass, a battery and a supercomputer, squeezed into something thinner than your finger.",
+   "gap": 0.3
+  }
+ ]
+}
