@@ -1,3 +1,5 @@
 node_modules/
 *.raw.wav
 __pycache__/
+tools/live-board/.highlightly_key
+tools/live-board/.usage.json

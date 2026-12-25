@@ -1,0 +1,165 @@
+<!doctype html><meta charset="utf-8"><title>Live match board</title>
+<style>html,body{margin:0;height:100%;background:#060a14;overflow:hidden}canvas{width:100vw;height:100vh;object-fit:contain;display:block}</style>
+<canvas id="c" width="1920" height="1080"></canvas>
+<script>
+const cv = document.getElementById('c'), g = cv.getContext('2d'), only = +new URLSearchParams(location.search).get('m') || 0;
+const FONT = '"Barlow Condensed","Arial Narrow",Arial,sans-serif', TAU = Math.PI * 2;
+const R = Math.random, cl = (v, a, b) => Math.max(a, Math.min(b, v)), mix = (a, b, k) => a + (b - a) * k;
+const GOALS = ['Goal', 'Penalty', 'Own Goal'];
+// Plain shirt colours only, no badges. Unlisted clubs get blue at home and orange away.
+const KIT = { Arsenal: '#e02424', 'Aston Villa': '#8a1538', Bournemouth: '#c8102e', Brentford: '#e30613', Brighton: '#0a57c2', Chelsea: '#1546c8', 'Crystal Palace': '#2a4fb0', Everton: '#1b3fa8', Fulham: '#f2f2f2', Hull: '#f5a12d', Leeds: '#f7f7f7', Liverpool: '#c8102e', 'Manchester City': '#6cabdd', 'Manchester United': '#da291c', Newcastle: '#2b2b2b', Nottingham: '#dd1428', Sunderland: '#e8202f', Tottenham: '#f5f5f5', 'Real Madrid': '#fafafa', Barcelona: '#a3164a', 'Atl': '#cb3524', Bayern: '#dc052d', Dortmund: '#fde100', Leverkusen: '#e32221', Leipzig: '#f4f4f4', Schalke: '#0a4fa3', Bremen: '#1d9053', 'Paris Saint': '#12357a', PSG: '#12357a', Juventus: '#2a2a2a', Inter: '#0d5cb6', Milan: '#d01c2a', Napoli: '#17a0dd' };
+const rgb = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16)), lum = h => { const [r, a, b] = rgb(h); return (r * 2 + a * 5 + b) / 8 };
+const far = (a, b) => Math.hypot(...rgb(a).map((v, i) => v - rgb(b)[i])) > 120;
+const kit = (n, d) => { const k = Object.keys(KIT).find(k => n.toLowerCase().includes(k.toLowerCase())); return k ? KIT[k] : d };
+
+// ---------- crowd, whistle and horn, all made here ----------
+let ac, crowd;
+function sound() {
+  if (ac) return ac.resume();
+  ac = new AudioContext(); const n = ac.sampleRate * 4, b = ac.createBuffer(2, n, ac.sampleRate);
+  for (let c = 0; c < 2; c++) { const d = b.getChannelData(c); let l = 0; for (let i = 0; i < n; i++) { l = l * .97 + (R() * 2 - 1) * .03; d[i] = l * 7 * (1 + .25 * Math.sin(i / n * TAU * 3 + c)) } }
+  const s = ac.createBufferSource(), f = ac.createBiquadFilter(); s.buffer = b; s.loop = true; f.type = 'bandpass'; f.frequency.value = 700; f.Q.value = .5;
+  crowd = ac.createGain(); crowd.gain.value = .22; s.connect(f).connect(crowd).connect(ac.destination); s.start();
+}
+const swell = (v, hold) => { if (!ac) return; const t = ac.currentTime, p = crowd.gain; p.cancelScheduledValues(t); p.setTargetAtTime(v, t, .25); p.setTargetAtTime(.22, t + hold, 1.6) };
+const whistle = n => { if (!ac) return; for (let i = 0; i < n; i++) { const t = ac.currentTime + i * .45, o = ac.createOscillator(), l = ac.createOscillator(), lg = ac.createGain(), a = ac.createGain(); o.frequency.value = 2900; l.frequency.value = 38; lg.gain.value = 160; l.connect(lg).connect(o.frequency); a.gain.setValueAtTime(0, t); a.gain.linearRampToValueAtTime(.09, t + .02); a.gain.setValueAtTime(.09, t + .3); a.gain.linearRampToValueAtTime(0, t + .38); o.connect(a).connect(ac.destination); o.start(t); l.start(t); o.stop(t + .4); l.stop(t + .4) } };
+sound(); addEventListener('click', sound); addEventListener('keydown', sound);
+
+// ---------- one match ----------
+const SHAPE = [[1, 'GK'], [4, 'DF'], [3, 'MF'], [3, 'FW']], evKey = e => [e.min, e.type, e.side, e.player, e.out].join('|');
+const last = s => s.trim().split(/\s+/).slice(-1)[0], norm = s => last(s).normalize('NFD').replace(/[^a-z]/gi, '').toLowerCase();
+class Match {
+  constructor(d) {
+    this.d = d; this.seen = null; this.q = []; this.log = []; this.t = 0; this.banner = null; this.act = null; this.shake = 0; this.conf = [];
+    const a = kit(d.home, '#2f6bff'); let b = kit(d.away, '#ff7a1a');
+    if (!far(a, b)) b = lum(a) > 150 ? '#1c2b4a' : '#f4f4f4'; this.col = [a, b];
+    this.ball = { x: 52.5, y: 34, z: 0 }; this.p = []; this.named = [false, false]; this.team(0); this.team(1); this.hold = this.p[9]; this.next = 1; this.pass = null;
+  }
+  team(s) {
+    const L = this.d.lineups[s]; if (this.named[s]) return; this.named[s] = !!L;
+    const rows = L || SHAPE.map(([n, r]) => Array(n).fill({ n: '', name: r })); this.p = this.p.filter(p => p.s !== s);
+    rows.forEach((row, i) => row.forEach((pl, j) => { const bx = i ? 16 + (i - 1) * 32 / Math.max(1, rows.length - 2) : 4, by = (j + 1) * 68 / (row.length + 1);
+      this.p.push({ s, gk: !i, name: pl.name, n: pl.n, bx: s ? 105 - bx : bx, by: s ? 68 - by : by, x: 52, y: s ? 80 : -12, w: R() * 9, yc: 0, off: 0, glow: 0 }) }));
+    this.p.sort((a, b) => a.s - b.s);
+    if (this.hold) { this.hold = this.p.find(p => p.s === this.hold.s && !p.gk); this.pass = null }
+  }
+  get playing() { return /half$|Extra|In progress/.test(this.d.state) && !/^Half/.test(this.d.state) }
+  feed(d) {
+    const was = this.d; this.d = d; if (d.lineups[0] && !this.named[0]) this.team(0); if (d.lineups[1] && !this.named[1]) this.team(1);
+    const keys = d.events.map(evKey);
+    if (!this.seen) { d.events.forEach(e => { this.write(e); this.apply(e) }); this.shown = d.score.slice() }
+    else {
+      const fresh = d.events.filter((e, i) => !this.seen.has(keys[i])); this.q.push(...fresh);
+      const claimed = [0, 1].map(s => this.shown[s] + this.q.filter(e => GOALS.includes(e.type) && e.side === s).length + (this.act?.goal === s ? 1 : 0));
+      [0, 1].forEach(s => { if (d.score[s] < this.shown[s]) this.shown[s] = d.score[s];
+        else if (d.score[s] > claimed[s] && was.score[s] === d.score[s] && !this.late) { this.late = 1; this.q.push({ type: 'Goal', side: s, min: d.clock ? '' + d.clock : '', player: '', bare: 1 }); setTimeout(() => this.late = 0, 9e4) } });
+    }
+    this.seen = new Set([...(this.seen || []), ...keys]);
+    if (this.st !== d.state) { if (this.st) { const S = d.state;
+        if (S === 'First half') { this.say('KICK-OFF', '', '#fff'); whistle(1) } else if (S === 'Half time') { this.say('HALF-TIME', d.score.join(' - '), '#fff'); whistle(2) }
+        else if (S === 'Second half') { this.say('SECOND HALF', '', '#fff'); whistle(1) } else if (/^Finished/.test(S)) { this.say('FULL-TIME', d.score.join(' - '), '#fff'); whistle(3); swell(.6, 4) } } this.st = d.state }
+  }
+  say(a, b, c) { this.banner = { a, b, c, t: 0 } }
+  find(s, n) { const k = norm(n || ''); return k && this.p.find(p => p.s === s && !p.off && norm(p.name) === k) }
+  write(e) {
+    const T = [this.d.home, this.d.away][e.side], w = e.player || T, icon = { Goal: '#ffd23e', Penalty: '#ffd23e', 'Own Goal': '#ffd23e', 'Yellow Card': '#ffe03a', 'Red Card': '#ff2f3d', Substitution: '#5fe08a' }[e.type] || '#8fb4ff';
+    const t = { Goal: e.player ? `GOAL! ${w}` : `GOAL for ${T}!`, Penalty: `GOAL! ${w} (penalty)`, 'Own Goal': `Own goal, ${w}`, 'Yellow Card': `Yellow card, ${w}`, 'Red Card': `RED CARD! ${w}`, Substitution: `${w} on${e.out ? ', ' + last(e.out) + ' off' : ''}`, 'Missed Penalty': `${w} misses a penalty!` }[e.type] || `${e.type.replace('VAR', 'Video check:')}`;
+    this.log.unshift({ m: e.min, t: t + (GOALS.includes(e.type) && e.assist ? `, assist ${last(e.assist)}` : ''), c: icon, k: this.col[e.side], a: 0 }); this.log.length = Math.min(this.log.length, 9);
+  }
+  apply(e) {
+    const p = this.find(e.side, e.player);
+    if (e.type === 'Yellow Card' && p) p.yc = 1;
+    if (e.type === 'Red Card') { const q = p || (this.named[e.side] ? null : this.p.find(p => p.s === e.side && !p.off && !p.gk)); if (q) { q.off = 1; if (this.hold === q) this.hold = this.p.find(o => o.s === q.s && !o.off && !o.gk) } }
+    if (e.type === 'Substitution') { const q = this.find(e.side, e.out) || null; if (q) { q.name = e.player; q.n = ''; q.yc = 0; q.glow = 3 } }
+  }
+  start(e) {
+    if (GOALS.includes(e.type)) {
+      const s = e.side, own = e.type === 'Own Goal', sc = (!own && this.find(s, e.player)) || this.p.filter(p => p.s === s && !p.off && !p.gk).sort((a, b) => Math.abs(b.bx - (s ? 105 : 0)) - Math.abs(a.bx - (s ? 105 : 0)))[1];
+      this.act = { e, goal: s, sc, t: 0, y: 26 + R() * 16, gy: 31.4 + R() * 5.2, done: 0 }; this.pass = null; this.hold = sc; swell(.55, 3);
+    } else { this.act = { e, t: 0, small: 1 }; this.write(e); this.apply(e); const T = [this.d.home, this.d.away][e.side];
+      if (e.type === 'Yellow Card') { this.say('YELLOW CARD', e.player || T, '#ffe03a'); whistle(1) } else if (e.type === 'Red Card') { this.say('RED CARD', e.player || T, '#ff3b48'); whistle(1); swell(.7, 2) }
+      else if (e.type === 'Substitution') this.say('SUBSTITUTION', `${e.player} on`, '#5fe08a'); else { this.say(e.type.toUpperCase().replace('VAR', 'VIDEO CHECK:'), e.player || '', '#8fb4ff'); swell(.5, 2) } }
+  }
+  step(dt) {
+    this.t += dt; const B = this.ball, A = this.act, on = this.playing || A;
+    if (!A && this.q.length && !(this.banner && this.banner.t < 1.5)) this.start(this.q.shift());
+    if (A) { A.t += dt;
+      if (A.small) { if (A.t > 3.6) this.act = null }
+      else { const X = A.goal ? 0 : 105, gx = X ? 107 : -2;
+        if (A.t < 3) { const k = cl(dt * 6, 0, 1); B.x = mix(B.x, A.sc.x + (X ? 1.6 : -1.6), k); B.y = mix(B.y, A.sc.y, k); A.sx = B.x; A.sy = B.y }
+        else if (A.t < 3.45) { const k = (A.t - 3) / .45; B.x = mix(A.sx, gx, k); B.y = mix(A.sy, A.gy, k); B.z = Math.sin(k * Math.PI) * 2 }
+        else if (!A.done) { A.done = 1; B.z = 0; this.shown[A.goal]++; if (this.shown[A.goal] > this.d.score[A.goal]) this.shown[A.goal] = this.d.score[A.goal]; this.write(A.e); this.shake = 1; swell(1, 5); const T = [this.d.home, this.d.away][A.goal];
+          this.say(A.e.type === 'Own Goal' ? 'OWN GOAL' : 'GOAL!', A.e.player || T, '#ffd23e'); for (let i = 0; i < 130; i++) this.conf.push({ x: X, y: 34, u: (X ? -1 : 1) * R() * 34, v: (R() - .5) * 50, t: 0, c: i % 3 ? this.col[A.goal] : '#ffd23e', r: R() * 6 }) }
+        else if (A.t > 8.5) { this.act = null; B.x = 52.5; B.y = 34; this.hold = this.p.find(p => p.s !== A.goal && !p.gk && !p.off); this.next = 2 } } }
+    else if (on && this.hold) {
+      if (this.pass) { const P = this.pass; P.t += dt / P.d; const k = Math.min(1, P.t); B.x = mix(P.x, P.to.x, k); B.y = mix(P.y, P.to.y, k); B.z = P.h * Math.sin(k * Math.PI); if (k >= 1) { this.hold = P.to; this.pass = null; this.next = .5 + R() * 1.6; B.z = 0 } }
+      else { const h = this.hold, d = h.s ? -1 : 1; B.x = mix(B.x, h.x + d * 1.5, dt * 9); B.y = mix(B.y, h.y, dt * 9);
+        if ((this.next -= dt) < 0) { const lose = R() < .16, c = this.p.filter(p => p !== h && !p.off && (p.s === h.s) !== lose && (!p.gk || R() < .1)).map(p => [p, Math.hypot(p.x - h.x, p.y - h.y) - (p.x - h.x) * d * .35 + R() * 16 - 2]).filter(q => q[1] > -9).sort((a, b) => a[1] - b[1]);
+          const to = c[Math.floor(R() * Math.min(3, c.length))]?.[0]; if (to) { const L = Math.hypot(to.x - B.x, to.y - B.y); this.pass = { x: B.x, y: B.y, to, t: 0, d: .25 + L / 34, h: L > 28 ? 3.5 : 0 } } else this.next = .3 } } }
+    const cel = A && A.done, rest = !on;
+    for (const p of this.p) { if (p.off) { p.off = Math.min(9, p.off + dt); p.y -= dt * 9; continue }
+      const own = this.hold && this.hold.s === p.s, d = p.s ? -1 : 1; let x, y;
+      if (rest) { x = p.bx; y = p.by }                       // kick-off shape before the match and at the breaks
+      else if (cel && p.s === A.goal && !p.gk) { x = mix(A.sc.x, A.goal ? 8 : 97, .6) + Math.cos(p.w * 9) * 6; y = 10 + Math.sin(p.w * 7) * 6 }
+      else if (A && !A.small && p === A.sc && !A.done) { x = A.goal ? 15 : 90; y = A.y }
+      else { x = p.gk ? p.bx + d * 2 : p.bx + (B.x - 52.5) * .5 + d * (own ? 9 : 0) + Math.sin(this.t * .45 + p.w) * 3.5; y = p.by + (B.y - 34) * (p.gk ? .12 : .3) + Math.cos(this.t * .38 + p.w * 2) * 3.5;
+        const db = Math.hypot(p.x - B.x, p.y - B.y); if (!own && !p.gk && db < 11) { x = mix(x, B.x - d, .55); y = mix(y, B.y, .55) } }
+      const vx = cl(x, 1, 104) - p.x, vy = cl(y, 2, 66) - p.y, L = Math.hypot(vx, vy) || 1, v = Math.min(L * 1.6, A && !A.small ? 17 : 8.5) * dt; p.x += vx / L * v; p.y += vy / L * v; p.glow = Math.max(0, p.glow - dt) }
+    for (let i = 0; i < this.p.length; i++) for (let j = 0; j < i; j++) { const a = this.p[i], b = this.p[j]; if (a.off || b.off) continue; const x = a.x - b.x, y = a.y - b.y, L = Math.hypot(x, y) || .1, m = 5.4; if (L < m) { const k = (m - L) / L * .12; a.x += x * k; a.y += y * k; b.x -= x * k; b.y -= y * k } }
+    if (this.banner && (this.banner.t += dt) > 4.6) this.banner = null; this.shake = Math.max(0, this.shake - dt * 1.4);
+    this.conf = this.conf.filter(c => (c.t += dt) < 3); for (const c of this.conf) { c.x += c.u * dt; c.y += c.v * dt; c.u *= .97; c.v *= .97 } for (const l of this.log) l.a = Math.min(1, l.a + dt * 2.5);
+  }
+  draw(X, W, tall) {                                         // tall: half-width panel with the pitch turned upright
+    const H = 1080, pad = 34, top = 176, S = tall ? 7.05 : 10.5, pw = (tall ? 68 : 105) * S, ph = (tall ? 105 : 68) * S, ox = tall ? X + 60 : X + 64, oy = tall ? top + 40 : top + 62;
+    const P = (x, y) => tall ? [ox + y * S, oy + ph - x * S] : [ox + x * S, oy + y * S];
+    g.save(); g.beginPath(); g.rect(X, 0, W, H); g.clip(); if (this.shake) g.translate((R() - .5) * 16 * this.shake, (R() - .5) * 16 * this.shake);
+    let G = g.createLinearGradient(0, 0, 0, H); G.addColorStop(0, '#0c1630'); G.addColorStop(1, '#070b18'); g.fillStyle = G; g.fillRect(X - 20, -20, W + 40, H + 40);
+    // stands: fans that bounce, livelier after a goal
+    const jump = this.act?.done ? 1 : .15, sw = pw + 108, sh = ph + 88; g.fillStyle = '#131f3f'; g.beginPath(); g.roundRect(ox - 54, oy - 44, sw, sh, 26); g.fill();
+    let k = 0; const fan = (x, y) => { k++; const n = Math.sin(k * 127.1) * 43758.5, f = n - Math.floor(n), b = Math.max(0, Math.sin(this.t * (5 + f * 5) + k)) * 5 * jump; g.fillStyle = f < .38 ? this.col[0] : f < .7 ? this.col[1] : ['#e9c9a4', '#7a8fbf', '#c9d4ee'][k % 3]; g.globalAlpha = .55 + f * .4; g.beginPath(); g.arc(x + f * 3, y - b, 3.7, 0, TAU); g.fill() };
+    for (let r = 0; r < 3; r++) { for (let x = ox - 42; x < ox + pw + 44; x += 10.5) { fan(x, oy - 33 + r * 10); fan(x, oy + ph + 13 + r * 10) } for (let y = oy - 4; y < oy + ph + 4; y += 10.5) { fan(ox - 45 + r * 10, y); fan(ox + pw + 17 + r * 10, y) } } g.globalAlpha = 1;
+    // pitch
+    g.save(); g.beginPath(); g.rect(ox - 10, oy - 8, pw + 20, ph + 16); g.clip(); for (let i = -1; i < 13; i++) { g.fillStyle = i % 2 ? '#1f8a47' : '#249a50'; const a = P(i * 8.75, -2), b = P(i * 8.75 + 8.8, 70); g.fillRect(Math.min(a[0], b[0]), Math.min(a[1], b[1]), Math.abs(a[0] - b[0]) + 1, Math.abs(a[1] - b[1])) }
+    for (const [x, y] of [[0, 0], [105, 0], [0, 68], [105, 68]]) { const c = P(x, y), q = g.createRadialGradient(c[0], c[1], 0, c[0], c[1], S * 60); q.addColorStop(0, 'rgba(255,255,220,.2)'); q.addColorStop(1, 'rgba(255,255,220,0)'); g.fillStyle = q; g.fillRect(ox - 10, oy - 10, pw + 20, ph + 20) } g.restore();
+    g.strokeStyle = 'rgba(255,255,255,.85)'; g.lineWidth = 2.5; const box = (x, y, w, h) => { const a = P(x, y), b = P(x + w, y + h); g.strokeRect(Math.min(a[0], b[0]), Math.min(a[1], b[1]), Math.abs(a[0] - b[0]), Math.abs(a[1] - b[1])) };
+    box(0, 0, 105, 68); box(0, 0, 52.5, 68); box(0, 13.8, 16.5, 40.4); box(88.5, 13.8, 16.5, 40.4); box(0, 24.8, 5.5, 18.4); box(99.5, 24.8, 5.5, 18.4); g.fillStyle = 'rgba(255,255,255,.28)'; for (const x of [-2.6, 105]) { const a = P(x, 30.3), b = P(x + 2.6, 37.7); g.fillRect(Math.min(a[0], b[0]), Math.min(a[1], b[1]), Math.abs(a[0] - b[0]), Math.abs(a[1] - b[1])) } box(-2.6, 30.3, 2.6, 7.4); box(105, 30.3, 2.6, 7.4);
+    let c = P(52.5, 34); g.beginPath(); g.arc(c[0], c[1], 9.15 * S, 0, TAU); g.stroke();
+    // ball trail and players
+    this.tr = [...(this.tr || []), [this.ball.x, this.ball.y]].slice(-16); this.tr.forEach((q, i) => { const a = P(...q); g.fillStyle = `rgba(255,255,255,${i / 60})`; g.beginPath(); g.arc(a[0], a[1], i / 2.2, 0, TAU); g.fill() });
+    const rr = tall ? 17 : 23; g.textAlign = 'center'; g.textBaseline = 'middle';
+    for (const p of this.p) { if (p.off > 7) continue; const [x, y] = P(p.x, p.y), k = this.col[p.s], w = lum(k) > 150 ? '#111' : '#fff'; g.globalAlpha = p.off ? cl(1 - (p.off - 1) / 5, 0, 1) : 1; g.fillStyle = 'rgba(0,0,0,.32)'; g.beginPath(); g.ellipse(x + 4, y + 7, rr, rr * .8, 0, 0, TAU); g.fill();
+      if (this.hold === p && this.playing || p.glow) { g.strokeStyle = p.glow ? '#5fe08a' : 'rgba(255,255,255,.9)'; g.lineWidth = 3; g.beginPath(); g.arc(x, y, rr + 6 + Math.sin(this.t * 7) * 1.5, 0, TAU); g.stroke() }
+      const q = g.createRadialGradient(x - rr * .4, y - rr * .5, 2, x, y, rr); q.addColorStop(0, '#fff'); q.addColorStop(.28, k); q.addColorStop(1, k); g.fillStyle = q; g.beginPath(); g.arc(x, y, rr, 0, TAU); g.fill(); g.strokeStyle = p.gk ? '#ffd23e' : w; g.lineWidth = 2.6; g.stroke();
+      g.fillStyle = w; g.font = `800 ${rr * 1.05}px ${FONT}`; g.fillText(p.n === '' ? (this.named[p.s] ? '' : p.name) : p.n, x, y + 1);
+      if (this.named[p.s]) { const nm = last(p.name); g.font = `700 ${tall ? 16 : 19}px ${FONT}`; g.lineWidth = 4; g.strokeStyle = 'rgba(0,20,8,.8)'; g.strokeText(nm, x, y + rr + 11); g.fillStyle = '#fff'; g.fillText(nm, x, y + rr + 11) }
+      if (p.yc || p.off) { g.fillStyle = p.off ? '#ff2f3d' : '#ffe03a'; g.fillRect(x + rr * .6, y - rr * 1.15, 9, 13) } g.globalAlpha = 1 }
+    if (!this.hold?.off) { c = P(this.ball.x, this.ball.y); const u = this.ball.z * 5; g.fillStyle = 'rgba(0,0,0,.35)'; g.beginPath(); g.ellipse(c[0] + 3 + u, c[1] + 5 + u, 8, 6, 0, 0, TAU); g.fill(); g.fillStyle = '#fff'; g.strokeStyle = '#111'; g.lineWidth = 2; g.beginPath(); g.arc(c[0], c[1] - u, 8.5 + this.ball.z, 0, TAU); g.fill(); g.stroke(); g.fillStyle = '#111'; g.beginPath(); g.arc(c[0], c[1] - u, 3, 0, TAU); g.fill() }
+    for (const q of this.conf) { c = P(q.x, q.y); g.save(); g.translate(...c); g.rotate(q.r + q.t * 6); g.globalAlpha = 1 - q.t / 3; g.fillStyle = q.c; g.fillRect(-5, -3, 10, 6); g.restore() }
+    // score strip
+    const D = this.d, f = tall ? .62 : 1, mid = X + W / 2, y0 = 34, hh = 100; g.fillStyle = 'rgba(255,255,255,.07)'; g.beginPath(); g.roundRect(X + pad, y0, W - pad * 2, hh, 18); g.fill();
+    [0, 1].forEach(s => { const e = s ? X + W - pad : X + pad; g.fillStyle = this.col[s]; g.beginPath(); g.roundRect(s ? e - 16 : e, y0, 16, hh, 8); g.fill(); g.fillStyle = '#fff'; g.textAlign = s ? 'right' : 'left'; let z = 58 * f; const n = [D.home, D.away][s].toUpperCase(), room = W / 2 - 180 * f - pad - 34; do g.font = `800 ${z}px ${FONT}`; while (g.measureText(n).width > room && (z -= 1) > 12); g.fillText(n, s ? e - 34 : e + 34, y0 + hh / 2 + 3) });
+    g.fillStyle = '#fff'; g.beginPath(); g.roundRect(mid - 150 * f, y0 - 6, 300 * f, hh + 12, 18); g.fill(); g.textAlign = 'center'; g.fillStyle = '#0c1630'; g.font = `900 ${92 * f}px ${FONT}`; g.fillText((this.shown || [0, 0]).join(' - '), mid, y0 + hh / 2 + 6);
+    const ck = this.playing ? (D.clock ? `${D.about ? 'about ' : ''}${D.clock}'` : 'LIVE') : D.state === 'Not started' && D.kickoff ? 'Kick-off ' + new Date(D.kickoff).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }) : D.state; g.font = `800 30px ${FONT}`; const cw = g.measureText(ck).width + 44; g.fillStyle = this.playing ? '#e4242f' : '#33456f'; g.beginPath(); g.roundRect(mid - cw / 2, y0 + hh + 1, cw, 40, 10); g.fill(); g.fillStyle = '#fff'; g.fillText(ck, mid, y0 + hh + 23);
+    // events
+    const lx = tall ? X + 640 : ox + pw + 90, ly = tall ? oy - 44 : oy - 44, lw = X + W - pad - lx, lh = tall ? 800 : sh; g.fillStyle = 'rgba(255,255,255,.06)'; g.beginPath(); g.roundRect(lx, ly, lw, lh, 18); g.fill(); g.textAlign = 'left'; g.fillStyle = '#8fb4ff'; g.font = `800 30px ${FONT}`; g.fillText('MATCH EVENTS', lx + 22, ly + 36);
+    if (!this.log.length) { g.fillStyle = 'rgba(255,255,255,.55)'; g.font = `600 26px ${FONT}`; g.fillText('Nothing yet', lx + 22, ly + 88) }
+    let yy = ly + 72; for (const l of this.log) { const z = tall ? 25 : 31, inn = lw - (tall ? 74 : 104); g.font = `700 ${z}px ${FONT}`; const ln = []; let cur = ''; for (const w of l.t.split(' ')) { if (g.measureText(cur + ' ' + w).width > inn && cur) { ln.push(cur); cur = w } else cur += (cur ? ' ' : '') + w } ln.push(cur); const bh = Math.max(1, ln.length) * (z + 4) + 22; if (yy + bh > ly + lh - 10) break;
+      g.globalAlpha = l.a; const dx = (1 - l.a) * 60; g.fillStyle = 'rgba(255,255,255,.08)'; g.beginPath(); g.roundRect(lx + 12 + dx, yy, lw - 24, bh, 10); g.fill(); g.fillStyle = l.c; g.fillRect(lx + 12 + dx, yy, 6, bh); g.fillStyle = l.c; g.font = `800 ${z}px ${FONT}`; g.fillText(l.m ? l.m.split('+')[0] + "'" : '', lx + 26 + dx, yy + bh / 2 + 1); g.fillStyle = '#fff'; g.font = `700 ${z}px ${FONT}`; ln.forEach((s, i) => g.fillText(s, lx + (tall ? 68 : 86) + dx, yy + 11 + (z + 4) * (i + .5))); g.globalAlpha = 1; yy += bh + 9 }
+    // honest label and data credit
+    const cr = { Highlightly: 'Data: Highlightly', OpenLigaDB: 'Data: OpenLigaDB (ODbL), openligadb.de', demo: 'DEMO: made-up match' }[D.feed]; g.textAlign = 'left'; g.fillStyle = 'rgba(255,255,255,.8)'; g.font = `700 ${tall ? 23 : 27}px ${FONT}`; g.fillText(D.feed === 'demo' ? 'Everything here is animated' : 'Score and events: live data. Player and ball movement: animation.', X + pad + 4, 1022); g.fillStyle = 'rgba(255,255,255,.5)'; g.fillText(cr + (D.note ? '   |   ' + D.note : ''), X + pad + 4, 1054);
+    if (this.banner) { const b = this.banner, i = Math.min(1, b.t * 5) * cl((4.6 - b.t) * 4, 0, 1), cy = oy + ph / 2, h2 = tall ? 190 : 230; g.save(); g.globalAlpha = i; g.fillStyle = 'rgba(6,10,24,.86)'; g.fillRect(ox - 54, cy - h2 / 2 * i, pw + 108, h2 * i); g.fillStyle = b.c; g.fillRect(ox - 54, cy - h2 / 2 * i, pw + 108, 7); g.fillRect(ox - 54, cy + h2 / 2 * i - 7, pw + 108, 7); g.textAlign = 'center'; const q = 1 + .35 * Math.max(0, 1 - b.t * 4); g.translate(ox + pw / 2, cy); g.scale(q, q); let z = tall ? 92 : 128; do g.font = `900 ${z}px ${FONT}`; while (g.measureText(b.a).width > pw - 20 && --z > 20); g.fillText(b.a, 0, b.b ? -28 : 4); g.fillStyle = '#fff'; g.font = `800 ${tall ? 46 : 60}px ${FONT}`; g.fillText(b.b, 0, h2 * .27); g.restore() }
+    g.restore();
+  }
+}
+const M = [];
+async function pull() {
+  try { const d = await (await fetch('state', { cache: 'no-store' })).json(); d.matches.forEach((m, i) => { M[i] ||= new Match(m); M[i].feed(m) }) } catch (e) { console.warn(e) }
+  setTimeout(pull, 1000);
+}
+pull(); let t0 = performance.now();
+function frame(t) {
+  const dt = Math.min(.05, (t - t0) / 1000); t0 = t; const L = only ? M.slice(only - 1, only) : M; g.fillStyle = '#060a14'; g.fillRect(0, 0, 1920, 1080);
+  L.forEach((m, i) => { m.step(dt); m.draw(i * 1920 / L.length, 1920 / L.length, L.length > 1) }); requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+</script>
