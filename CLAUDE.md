@@ -14,7 +14,8 @@ Finished files go in `output/`.
 6. Verify the result: ffprobe, a full decode, loudness of about −13 LUFS with true peak under 0, and a contact sheet.
 7. Check sharpness: `python3 tools/sharp.py output/X.mp4 sheet.jpg`. Look at every flagged scene and re-render it if it is blurry.
    The user found the sea-trade and gravity videos blurry. The cause was a depth-of-field pass that softened faces as well as backgrounds. Those two scored a median of 7.7 and 5.9; the sharp rocket video scores 33. **This is a must for every channel 3 video:** aim for a median of 20 or more, keep faces and subjects fully sharp in every shot, and blur only far backgrounds, lightly, or not at all.
-8. Check names before recording, and check the recorded takes with `tools/check_names.py` before `align_takes.py`. The spoken spellings that work are in `tools/names.json`. For a new name, test spellings with `tools/pronounce.py`, which records them and ranks them by the sounds a phoneme recogniser hears. The user noticed wrong names in the Premier League video, so do this for every video with names.
+8. Check for black flash frames: `python3 tools/glitch.py output/X.mp4`. Look at what it lists: fades also show up. The cause is one broken (NaN) pixel that the glow pass spreads; the fix is the `nan` pass in `videos/inside-smartphone/scene.js`.
+9. Check names before recording, and check the recorded takes with `tools/check_names.py` before `align_takes.py`. The spoken spellings that work are in `tools/names.json`. For a new name, test spellings with `tools/pronounce.py`, which records them and ranks them by the sounds a phoneme recogniser hears. The user noticed wrong names in the Premier League video, so do this for every video with names.
 
 ## Visual quality bar (all channels, every new video)
 The user finds the old videos dull. Every new video must look like a short movie, not a few props on a flat ground.
