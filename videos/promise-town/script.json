@@ -1,0 +1,171 @@
+{
+ "engine": "kokoro",
+ "kokoro_voice": "am_puck",
+ "kokoro_speed": 1.0,
+ "lines": [
+  {
+   "id": 0,
+   "text": "In this town, every promise you make ties a glowing string between you and that person.",
+   "gap": 0.28
+  },
+  {
+   "id": 1,
+   "text": "Keep the promise, and the string falls off. Break it, and it turns black. And everybody sees.",
+   "gap": 0.28
+  },
+  {
+   "id": 2,
+   "text": "The baker has three strings. My teacher has thirty. One for every kid in class.",
+   "gap": 0.28
+  },
+  {
+   "id": 3,
+   "text": "And the mayor? He made nine thousand promises. He hasn't been able to stand up since the election.",
+   "gap": 0.28
+  },
+  {
+   "id": 4,
+   "text": "I'm Juno. I've had one string my whole life. But nobody in town is on the other end.",
+   "gap": 0.28
+  },
+  {
+   "id": 5,
+   "text": "It goes out of the orphanage window, over the rooftops, and off into the mountains.",
+   "gap": 0.28
+  },
+  {
+   "id": 6,
+   "text": "The other kids laughed. Who would ever promise anything to you?",
+   "gap": 0.28
+  },
+  {
+   "id": 7,
+   "text": "Then last night, it started to go dark. Somebody out there was giving up. On me.",
+   "gap": 0.28
+  },
+  {
+   "id": 8,
+   "text": "So I grabbed a lantern and followed it. Through the forest. Past the waterfall. All the way up to the old bridge.",
+   "gap": 0.28
+  },
+  {
+   "id": 9,
+   "text": "Except there was no bridge. It fell down ten years ago. And my string went straight across the gap.",
+   "gap": 0.28
+  },
+  {
+   "id": 10,
+   "text": "On the other side, somebody was standing there, holding the other end.",
+   "gap": 0.28
+  },
+  {
+   "id": 11,
+   "text": "He looked just like me. Juno? he shouted. I'm your brother!",
+   "gap": 0.28
+  },
+  {
+   "id": 12,
+   "text": "The day the bridge fell, I was a baby on this side. He was six, stuck on the other. And he yelled, I'll come back for you. I promise.",
+   "gap": 0.28
+  },
+  {
+   "id": 13,
+   "text": "For ten years, he'd been building a new bridge. All alone, plank by plank. And now he was out of wood.",
+   "gap": 0.28
+  },
+  {
+   "id": 14,
+   "text": "So I ran back to town, kicked open the mayor's door, and dug through nine thousand strings. And there it was. One old, dusty promise. I'll fix the bridge.",
+   "gap": 0.28
+  },
+  {
+   "id": 15,
+   "text": "The whole town went quiet. Then the baker said, I promise to help. And a new string shot straight to me.",
+   "gap": 0.28
+  },
+  {
+   "id": 16,
+   "text": "Then my teacher. Then the kids who laughed. Hundreds of strings, all tied to me.",
+   "gap": 0.28
+  },
+  {
+   "id": 17,
+   "text": "And here's the thing about those strings. As long as a promise is alive, nothing can break it.",
+   "gap": 0.28
+  },
+  {
+   "id": 18,
+   "text": "So we threw them across, and pulled them tight. Even the mayor stood up. It was the first bridge ever made of promises.",
+   "gap": 0.28
+  },
+  {
+   "id": 19,
+   "text": "My brother walked across it, and hugged me. And after ten years, my string fell off.",
+   "gap": 0.28
+  },
+  {
+   "id": 20,
+   "text": "My wrist felt so empty. So he held out his hand, and said, I'm never leaving you again.",
+   "gap": 0.28
+  },
+  {
+   "id": 21,
+   "text": "And that string? It's never coming off.",
+   "gap": 0.28
+  }
+ ],
+ "highlight": [
+  "promise",
+  "string",
+  "glowing",
+  "black.",
+  "three",
+  "thirty.",
+  "nine",
+  "thousand",
+  "mayor?",
+  "mayor",
+  "stand",
+  "Juno.",
+  "one",
+  "nobody",
+  "mountains.",
+  "laughed.",
+  "dark.",
+  "giving",
+  "up.",
+  "me.",
+  "lantern",
+  "forest.",
+  "waterfall.",
+  "bridge.",
+  "fell",
+  "ten",
+  "years",
+  "gap.",
+  "somebody",
+  "brother!",
+  "baby",
+  "six,",
+  "back",
+  "promise.",
+  "alone,",
+  "wood.",
+  "kicked",
+  "dusty",
+  "fix",
+  "quiet.",
+  "help.",
+  "Hundreds",
+  "alive,",
+  "nothing",
+  "break",
+  "stood",
+  "first",
+  "promises.",
+  "hugged",
+  "off.",
+  "never",
+  "empty."
+ ]
+}

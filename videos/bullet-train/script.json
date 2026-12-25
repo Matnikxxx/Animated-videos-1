@@ -1,0 +1,106 @@
+{
+ "engine": "kokoro",
+ "kokoro_voice": "am_puck",
+ "kokoro_speed": 1.0,
+ "lines": [
+  {
+   "id": 0,
+   "text": "This train is doing three hundred and twenty kilometers an hour. That's faster than an airliner at takeoff. And the coffee isn't even spilling.",
+   "gap": 0.4
+  },
+  {
+   "id": 1,
+   "text": "So why can't a normal train do that? Because at this speed, everything is trying to stop it.",
+   "gap": 0.4
+  },
+  {
+   "id": 2,
+   "text": "Enemy number one is air. At three hundred, about three quarters of the train's push goes into just shoving air out of the way.",
+   "gap": 0.4
+  },
+  {
+   "id": 3,
+   "text": "So the nose gets stretched. On this kind of train, it's fifteen meters long. And that isn't only for speed.",
+   "gap": 0.4
+  },
+  {
+   "id": 4,
+   "text": "A fast train hits a tunnel like a cork going into a bottle. It squeezes the air, and the far end goes boom. A long nose squeezes it slowly, so the boom fades away.",
+   "gap": 0.4
+  },
+  {
+   "id": 5,
+   "text": "Next, power. There's no big engine at the front. Thirty-two motors hide under the floor, spread along the whole train. So almost every car pushes.",
+   "gap": 0.4
+  },
+  {
+   "id": 6,
+   "text": "Then, the track. No road crossings. No slow trains in the way. And the curves are so wide, you'd need a circle eight kilometers across.",
+   "gap": 0.4
+  },
+  {
+   "id": 7,
+   "text": "Even then, a curve at this speed would throw you sideways. So air springs lean the whole car into the bend. That's your coffee, saved.",
+   "gap": 0.4
+  },
+  {
+   "id": 8,
+   "text": "And to stop? The motors flip, and turn into generators. The train's own speed becomes electricity, and flows back up into the wires.",
+   "gap": 0.4
+  },
+  {
+   "id": 9,
+   "text": "And if an earthquake hits, sensors catch the first tiny wave, and cut the power before the big one arrives.",
+   "gap": 0.4
+  },
+  {
+   "id": 10,
+   "text": "So a bullet train isn't just a fast train. It's a straighter track, a sharper nose, and thirty-two motors, all winning one long fight against the air.",
+   "gap": 0.4
+  }
+ ],
+ "highlight": [
+  "three",
+  "hundred",
+  "twenty",
+  "faster",
+  "airliner",
+  "takeoff.",
+  "coffee",
+  "spilling.",
+  "stop",
+  "air.",
+  "quarters",
+  "nose",
+  "stretched.",
+  "fifteen",
+  "tunnel",
+  "cork",
+  "boom.",
+  "boom",
+  "slowly,",
+  "power.",
+  "motors",
+  "Thirty-two",
+  "pushes.",
+  "track.",
+  "No",
+  "curves",
+  "eight",
+  "kilometers",
+  "sideways.",
+  "springs",
+  "lean",
+  "saved.",
+  "generators.",
+  "electricity,",
+  "wires.",
+  "earthquake",
+  "wave,",
+  "cut",
+  "before",
+  "straighter",
+  "sharper",
+  "air"
+ ]
+}
