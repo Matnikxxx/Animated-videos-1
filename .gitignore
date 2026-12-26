@@ -3,3 +3,4 @@ node_modules/
 __pycache__/
 tools/live-board/.highlightly_key
 tools/live-board/.usage.json
+*.tmp.mp4
