@@ -82,3 +82,10 @@ Reference frames from the user's examples are in `docs/style-refs/` (ex1: channe
   - Do not edit real people beyond cropping, cutting out, grading and turning a photo into a drawing. Drawings may use plain kit colours without crests or sponsors. Credit the source photo and say it was redrawn.
 - **Captions:** none burned in, on long-form or Shorts. Supply an `.srt` in `output/`.
 - **Rendering:** `node tools/render.mjs <page> <frames> 30 <from> <to> 1920 1080`.
+
+## Planned: documentary videos (not started; wait for the user to ask)
+- Topics the user named: most dangerous prisons (start here), most dangerous gangs, Hollywood's dark side.
+- Tone (user's choice): serious and dark. Not stickman comedy.
+- Proposed look: about 80% our own drawn, moody animation with simple characters and one strong colour; about 20% real photos, maps and documents.
+- Real pictures and video only from public-domain or free-licence sources, each one checked. No news clips, film scenes or other documentaries' footage.
+- State only what courts, police or major outlets have confirmed. Say "accused" where nobody was convicted. No graphic images, no glorifying.
