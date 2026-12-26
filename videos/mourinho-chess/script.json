@@ -1,0 +1,317 @@
+{
+ "kokoro_voice": "am_puck",
+ "kokoro_lang": "en-us",
+ "kokoro_speed": 0.88,
+ "lines": [
+  {
+   "id": 0,
+   "text": "Real Madrid have played six games in Europe this season. They've won all six.",
+   "gap": 1.24
+  },
+  {
+   "id": 1,
+   "text": "They went to Barcelona, and they won there too. Kylian Mbappé has twenty-five goals in twenty-four games.",
+   "gap": 1.24
+  },
+  {
+   "id": 2,
+   "text": "And they are losing the league. By eight points.",
+   "gap": 1.44
+  },
+  {
+   "id": 3,
+   "text": "How can one team be perfect, and in trouble, at the same time? Well, there's one man standing in the middle of it. José Mourinho. He's back.",
+   "gap": 1.3
+  },
+  {
+   "id": 4,
+   "text": "So let's look at this like a game of chess. Five moves. And in the last one, there's a number that makes this whole season look different. The funny thing is, Mourinho invented that number himself.",
+   "gap": 1.76
+  },
+  {
+   "id": 5,
+   "text": "Move one. The return.",
+   "gap": 1.24
+  },
+  {
+   "id": 6,
+   "text": "Last season, Real Madrid won nothing. They started with Xabi Alonso as coach, and sacked him in January. They finished with Álvaro Arbeloa, and he left in May.",
+   "gap": 1.24
+  },
+  {
+   "id": 7,
+   "text": "Two coaches. No trophies. And Barcelona were champions again.",
+   "gap": 1.04
+  },
+  {
+   "id": 8,
+   "text": "So in June, thirteen years after he left, Real Madrid called Mourinho. They gave him three years. And they gave him a lot of money.",
+   "gap": 1.24
+  },
+  {
+   "id": 9,
+   "text": "The biggest signing was Yan Diomande, a winger from Leipzig. With bonuses, that deal could reach a hundred and forty million euros.",
+   "gap": 1.04
+  },
+  {
+   "id": 10,
+   "text": "They also got Marc Cucurella from Chelsea, and two big names for free. Bernardo Silva, from Manchester City. And Ibrahima Konaté, from Liverpool.",
+   "gap": 1.24
+  },
+  {
+   "id": 11,
+   "text": "But the best thing Mourinho did cost nothing at all.",
+   "gap": 1.76
+  },
+  {
+   "id": 12,
+   "text": "Move two. The piece in the wrong place.",
+   "gap": 1.24
+  },
+  {
+   "id": 13,
+   "text": "Last season, Jude Bellingham played almost everywhere. A bit deeper. A bit wider. Whoever was injured, he filled the hole.",
+   "gap": 1.04
+  },
+  {
+   "id": 14,
+   "text": "All season, he had thirteen goals and assists put together.",
+   "gap": 1.24
+  },
+  {
+   "id": 15,
+   "text": "Mourinho took him, and put him back in one spot. Right behind Mbappé. And he told him to stay there.",
+   "gap": 1.3
+  },
+  {
+   "id": 16,
+   "text": "Look at what happened. He passes the ball less. About forty-three times a game now, instead of fifty-five.",
+   "gap": 1.04
+  },
+  {
+   "id": 17,
+   "text": "But his shots inside the box went from one point two, to two point one.",
+   "gap": 1.24
+  },
+  {
+   "id": 18,
+   "text": "And it's Christmas, and he already has nine goals and eight assists. That's more than all of last season.",
+   "gap": 1.04
+  },
+  {
+   "id": 19,
+   "text": "Somebody asked Bellingham what changed. He said, Mourinho, full stop.",
+   "gap": 1.76
+  },
+  {
+   "id": 20,
+   "text": "Move three. Attack in Europe.",
+   "gap": 1.24
+  },
+  {
+   "id": 21,
+   "text": "Inter, two one. Roma away, four three. Leipzig, four one. AEK Athens away, three two. PSV, five one.",
+   "gap": 1.04
+  },
+  {
+   "id": 22,
+   "text": "Every one of those is a win. But look closely. Three of those five were won by a single goal. They won, but they were wobbling.",
+   "gap": 1.3
+  },
+  {
+   "id": 23,
+   "text": "This isn't the old Mourinho, who parked the bus and won one nil. This team wants the game to be wild. Because when it's wild, they have the fastest men on the pitch.",
+   "gap": 1.3
+  },
+  {
+   "id": 24,
+   "text": "And then came the ninth of December. Arsenal away. The champions of England.",
+   "gap": 1.04
+  },
+  {
+   "id": 25,
+   "text": "Mbappé scores after two minutes. Diomande scores after four. Before half-time, it's four nil.",
+   "gap": 1.24
+  },
+  {
+   "id": 26,
+   "text": "Mourinho was almost confused. He said they didn't expect Arsenal to leave them so much space.",
+   "gap": 1.24
+  },
+  {
+   "id": 27,
+   "text": "It finished four two. Real Madrid had never beaten Arsenal in the Champions League before. And they were the first team in the competition to reach the last sixteen.",
+   "gap": 1.76
+  },
+  {
+   "id": 28,
+   "text": "Move four. Take the king's castle.",
+   "gap": 1.24
+  },
+  {
+   "id": 29,
+   "text": "The twenty-fifth of October. Barcelona against Real Madrid. Barcelona have played nine league games, and won all nine.",
+   "gap": 1.04
+  },
+  {
+   "id": 30,
+   "text": "And Real Madrid come without Vinícius. He's banned for four games, after pulling an opponent's hair.",
+   "gap": 1.3
+  },
+  {
+   "id": 31,
+   "text": "It's one one, with three minutes left. Real win the ball. Bellingham starts the run. Camavinga finds Mbappé. Two one.",
+   "gap": 1.37
+  },
+  {
+   "id": 32,
+   "text": "It's the only league game Barcelona have lost all season.",
+   "gap": 1.24
+  },
+  {
+   "id": 33,
+   "text": "And Mourinho still complained. He said the video referee fell asleep in the sixtieth minute.",
+   "gap": 1.3
+  },
+  {
+   "id": 34,
+   "text": "At that point, Real Madrid looked like they could beat anybody. They won ten games in a row. And then somebody turned up, that nobody was worried about.",
+   "gap": 1.76
+  },
+  {
+   "id": 35,
+   "text": "Move five. The pawns.",
+   "gap": 1.24
+  },
+  {
+   "id": 36,
+   "text": "In chess, you don't always lose to the queen. Sometimes you lose to a pawn, that you forgot to look at.",
+   "gap": 1.24
+  },
+  {
+   "id": 37,
+   "text": "In September, Real lost one nil to Real Betis. Then two one to Atlético.",
+   "gap": 1.04
+  },
+  {
+   "id": 38,
+   "text": "On the twenty-eighth of November, Alavés came to the Bernabéu. Everyone expected an easy night. Alavés won, two one. Bellingham was sent off for diving.",
+   "gap": 1.24
+  },
+  {
+   "id": 39,
+   "text": "A week later, in Bilbao, Tchouaméni was sent off after half an hour. One one.",
+   "gap": 1.3
+  },
+  {
+   "id": 40,
+   "text": "Three defeats and a draw. That's eleven points gone. And not one of them against Barcelona.",
+   "gap": 1.3
+  },
+  {
+   "id": 41,
+   "text": "Now, the strange part. You'd think the problem is the defence. It isn't. Real Madrid have let in fourteen league goals. Barcelona have let in eighteen.",
+   "gap": 1.24
+  },
+  {
+   "id": 42,
+   "text": "The problem is at the other end. Real have scored forty-seven. Barcelona have scored seventy-one.",
+   "gap": 1.24
+  },
+  {
+   "id": 43,
+   "text": "And one Barcelona player, Raphinha, has twenty-four by himself. That's half of everything Real Madrid have scored.",
+   "gap": 1.3
+  },
+  {
+   "id": 44,
+   "text": "So why does this team score four at Arsenal, and one against Alavés? Here's what I think. Real Madrid love space. Arsenal gave them space. Barcelona gave them space. But a team like Alavés sits deep, and says, okay, you have the ball. Now what?",
+   "gap": 1.3
+  },
+  {
+   "id": 45,
+   "text": "Then you need patience. You need a clever pass, in a small space. And Real Madrid sold a player who's very good at exactly that. Nico Paz. He's at Como, and he's having the season of his life.",
+   "gap": 1.3
+  },
+  {
+   "id": 46,
+   "text": "When there's nowhere to run, the fastest team in the world is just a team that's standing still.",
+   "gap": 1.76
+  },
+  {
+   "id": 47,
+   "text": "Mourinho, of course, has his own explanation. He's gone after the referees so often, that they've been looking into a complaint about him.",
+   "gap": 1.04
+  },
+  {
+   "id": 48,
+   "text": "He even said, maybe the league was over before it started.",
+   "gap": 1.3
+  },
+  {
+   "id": 49,
+   "text": "And you can laugh at that. But this is where I have to be fair to him. Because here comes the number.",
+   "gap": 1.44
+  },
+  {
+   "id": 50,
+   "text": "Real Madrid have forty-three points from eighteen games. There are thirty-eight in a season. If they keep that up, they'll finish with ninety-one.",
+   "gap": 1.24
+  },
+  {
+   "id": 51,
+   "text": "Ninety-one points. When Barcelona won the league in 2025, they had eighty-eight. So this is a team that would win the league, in a normal year.",
+   "gap": 1.3
+  },
+  {
+   "id": 52,
+   "text": "But it isn't a normal year. Barcelona have won seventeen out of eighteen. At that speed, they finish with more than a hundred and seven.",
+   "gap": 1.3
+  },
+  {
+   "id": 53,
+   "text": "And the record in Spain is one hundred. And the first coach who ever got there was José Mourinho. With Real Madrid. In 2012.",
+   "gap": 1.44
+  },
+  {
+   "id": 54,
+   "text": "So he isn't failing. He's being chased out of his own record book.",
+   "gap": 1.76
+  },
+  {
+   "id": 55,
+   "text": "So who wins this game? Real have two boards in front of them.",
+   "gap": 1.04
+  },
+  {
+   "id": 56,
+   "text": "In Spain, they need Barcelona to fall. And there's only one night where they can push them. The ninth of May, at the Bernabéu.",
+   "gap": 1.3
+  },
+  {
+   "id": 57,
+   "text": "In Europe, they don't need anybody to fall. No table. No Alavés. Just big teams, who want to attack, and leave space behind them.",
+   "gap": 1.3
+  },
+  {
+   "id": 58,
+   "text": "He's done it before. He won the Champions League with Porto. He won it with Inter. He never won it with Real Madrid. That's the one that's missing.",
+   "gap": 1.3
+  },
+  {
+   "id": 59,
+   "text": "And if you've watched Mourinho for twenty years, you know which one of those boards he likes.",
+   "gap": 1.63
+  },
+  {
+   "id": 60,
+   "text": "So here's my question. If you're a Real Madrid fan, and you can only have one. Do you take the league, or the Champions League?",
+   "gap": 1.04
+  },
+  {
+   "id": 61,
+   "text": "Tell me in the comments. It's your move.",
+   "gap": 1.04
+  }
+ ]
+}
