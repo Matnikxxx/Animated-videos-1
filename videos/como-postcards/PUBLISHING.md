@@ -34,9 +34,10 @@ Photo credits:
 - Stadio Sinigaglia, inside: Vale93b, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), https://commons.wikimedia.org/wiki/File:Interno_stadio_Sinigaglia_Como_10_settembre_2022.jpg. Changed: cropped, colour graded, in motion.
 - Cesc Fàbregas: Web Summit, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0), https://commons.wikimedia.org/wiki/File:2023_-_Cesc_Fabregas_%28cropped%29.jpg. Changed: cropped, cut out, white outline, and redrawn as an anime illustration.
 - Nico Paz: Bryan Berlin, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), https://commons.wikimedia.org/wiki/File:Nico_Paz_Argentina_v_Spain_19_July_2026-028_%28cropped%29.jpg. Changed: cropped, cut out, white outline, and redrawn as an anime illustration.
+- Nico Paz (thumbnail B only): Bryan Berlin, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), https://commons.wikimedia.org/wiki/File:Nico_Paz_Argentina_v_Egypt_7_July_2026-031_%28cropped%29.jpg. Changed: cropped, cut out, colour graded.
 - Old Trafford: Luis.ortizgt07, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), https://commons.wikimedia.org/wiki/File:Stretford_End_2019.jpg. Changed: cropped, colour graded, in motion.
 
-The other drawings are AI-made anime illustrations. Boards, shirts and charts are our own illustrations. Thumbnail: the Nico Paz photo credited above, cut out and colour graded, on an AI-made background.
+The other drawings are AI-made anime illustrations. Boards, shirts and charts are our own illustrations. Thumbnail: a photo credited above, cut out and colour graded, on an AI-made background.
 
 ## Search keywords
 como 1907, como champions league, how did como get so good, cesc fabregas como, nico paz, nico paz buy back real madrid, como 9-1 lens, como manchester united 4-1, como owners hartono, serie a 2026-27, como tactics
