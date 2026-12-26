@@ -25,7 +25,10 @@ def creak(): q = tt(1.0); return filt(np.sign(np.sin(TAU * np.cumsum(120 + 70 * 
 def crack(): return many(lambda: filt(K.noise(.12), 700, 7000) * np.exp(-tt(.12) / .015), 6, .045) + .8 * np.pad(K.thud(), (0, 99999))[:int(1.67 * SR)]
 def chap(): q = tt(1.8); return sum(a * S(110 * r, q) for r, a in ((1, 1), (1.5, .6), (2, .5), (3, .25))) * np.exp(-q / .6) * np.minimum(1, q / .01) + .5 * stampy(1.8)
 def stampy(d): return np.pad(stamp(), (0, int(d * SR) - int(.5 * SR)))
-def mando(ms=(76, 79, 83, 88)): return sum(np.pad(many(lambda m=m: pluck(m, .25), 5, .07), (int(i * .11 * SR), int((.5 - i * .11) * SR))) for i, m in enumerate(ms))
+def mando(ms=(76, 79, 83, 88)):
+    x = np.zeros(int(2.4 * SR))
+    for i, m in enumerate(ms): y = many(lambda: pluck(m, .25), 5, .07); k = int(i * .11 * SR); x[k:k + len(y)] += y
+    return x
 def pluck(m, d=1.2, br=.5, ks=None):  # Karplus-Strong string
     f = mid(m); n = int(SR / f); r = np.random.default_rng(m); b = r.uniform(-1, 1, n); b = br * b + (1 - br) * np.convolve(b, np.ones(5) / 5, "same"); N = int(d * SR); o = np.empty(N); p = 0
     while p < N: m2 = min(n, N - p); o[p:p + m2] = b[:m2]; b = .4985 * (b + np.roll(b, 1)); p += n
