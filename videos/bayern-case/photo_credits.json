@@ -1,0 +1,66 @@
+{
+ "aa1": {
+  "what": "Allianz Arena in snow",
+  "author": "Flocci Nivis",
+  "license": "CC BY 4.0",
+  "licurl": "https://creativecommons.org/licenses/by/4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:20201229_Allianz_Arena_03.jpg",
+  "how": "cropped, colour graded, in motion"
+ },
+ "aa2": {
+  "what": "Allianz Arena",
+  "author": "Flocci Nivis",
+  "license": "CC BY 4.0",
+  "licurl": "https://creativecommons.org/licenses/by/4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:20200228_Allianz_Arena_02.jpg",
+  "how": "cropped, colour graded, in motion"
+ },
+ "aa3": {
+  "what": "Allianz Arena at night",
+  "author": "Richard Bartz , Munich aka Makro Freak",
+  "license": "CC BY-SA 2.5",
+  "licurl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "url": "https://commons.wikimedia.org/wiki/File:Allianz_arena_at_night_Richard_Bartz.jpg",
+  "how": "cropped, colour graded, in motion"
+ },
+ "hoe": {
+  "what": "Uli Hoeness",
+  "author": "Sven Mandel",
+  "license": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Uli_Hoene%C3%9F_2019.jpg",
+  "how": "cropped, cut out, white outline"
+ },
+ "kane": {
+  "what": "Harry Kane",
+  "author": "Bryan Berlin",
+  "license": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Harry_Kane_England_v_Ghana_23_June_2026-219.jpg",
+  "how": "cropped, cut out, white outline"
+ },
+ "olise": {
+  "what": "Michael Olise",
+  "author": "Bryan Berlin",
+  "license": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Michael_Olise_France_v_Senegal_16_June_2026-307.jpg",
+  "how": "cropped, cut out, white outline"
+ },
+ "kane2": {
+  "what": "Harry Kane (reference)",
+  "author": "Bryan Berlin",
+  "license": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Harry_Kane_England_v_Panama_27_June_26-141.jpg",
+  "how": "redrawn as an anime illustration"
+ },
+ "komp": {
+  "what": "Vincent Kompany (reference)",
+  "author": "Timmy96",
+  "license": "CC0",
+  "licurl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "url": "https://commons.wikimedia.org/wiki/File:Vincent_Kompany_23122023.jpg",
+  "how": "redrawn as an anime illustration"
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "mou1": {
+  "what": "José Mourinho (reference)",
+  "author": "Zafer",
+  "license": "CC BY 4.0",
+  "licurl": "https://creativecommons.org/licenses/by/4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Mourinho_20250206_%283%29.jpg",
+  "how": "redrawn as an anime illustration"
+ },
+ "mou2": {
+  "what": "José Mourinho (reference)",
+  "author": "Zafer",
+  "license": "CC BY 4.0",
+  "licurl": "https://creativecommons.org/licenses/by/4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Mourinho_20250206_%281%29.jpg",
+  "how": "redrawn as an anime illustration"
+ },
+ "bel": {
+  "what": "Jude Bellingham (reference)",
+  "author": "Barcex",
+  "license": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Jude_Bellingham_-_240422_190551-2_%28cropped%29.jpg",
+  "how": "redrawn as an anime illustration"
+ },
+ "vin": {
+  "what": "Vinícius Júnior (reference)",
+  "author": "Junta de Andalucía",
+  "license": "CC BY-SA 2.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:2025_04_26_Final_de_la_Copa_del_Rey_-_54482387776_%28Vin%C3%ADcius_J%C3%BAnior%2C_Jude_Bellingham_e_Rodrygo_Go%C3%A9s%29_%28cropped%29.jpg",
+  "how": "redrawn as an anime illustration"
+ },
+ "mbappe": {
+  "what": "Kylian Mbappé (reference)",
+  "author": "Bryan Berlin",
+  "license": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Kylian_Mbappe_France_v_Senegal_16_June_2026-391.jpg",
+  "how": "redrawn as an anime illustration"
+ },
+ "paz1": {
+  "what": "Nico Paz",
+  "author": "Bryan Berlin",
+  "license": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Nico_Paz_Argentina_v_Spain_19_July_2026-028_%28cropped%29.jpg",
+  "how": "cropped, cut out, white outline"
+ },
+ "raphinha": {
+  "what": "Raphinha",
+  "author": "Bryan Berlin",
+  "license": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Raphinha_Brazil_V_Morocco_13_June_2026-133.jpg",
+  "how": "cropped, cut out, white outline"
+ },
+ "s_emirates": {
+  "what": "Emirates Stadium",
+  "author": "Ed g2s",
+  "license": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Emirates_Stadium_Night_-_East_side_-_Composite.jpg",
+  "how": "cropped, colour graded, in motion"
+ },
+ "s_campnou": {
+  "what": "Camp Nou",
+  "author": "JaflaumS05",
+  "license": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Camp_Nou_at_Night_-_april_2022.jpg",
+  "how": "cropped, colour graded, in motion"
+ }
+}

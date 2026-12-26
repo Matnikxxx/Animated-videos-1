@@ -1,0 +1,58 @@
+{
+ "sin1": {
+  "what": "Stadio Sinigaglia from above",
+  "author": "Kaitu",
+  "license": "CC0",
+  "licurl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "url": "https://commons.wikimedia.org/wiki/File:Stadium_Giuseppe_Sinigaglia_seen_from_Monte_Croce.jpg",
+  "how": "cropped, colour graded, in motion"
+ },
+ "sin2": {
+  "what": "Stadio Sinigaglia, crowd",
+  "author": "Vale93b",
+  "license": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Stadio_Sinigaglia_Como_16-07-2025.jpg",
+  "how": "cropped, colour graded, in motion"
+ },
+ "sin3": {
+  "what": "Stadio Sinigaglia, evening",
+  "author": "Vale93b",
+  "license": "CC0",
+  "licurl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "url": "https://commons.wikimedia.org/wiki/File:Stadio_Sinigaglia_Como_2024_01.jpg",
+  "how": "cropped, colour graded, in motion"
+ },
+ "sin4": {
+  "what": "Stadio Sinigaglia, inside",
+  "author": "Vale93b",
+  "license": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Interno_stadio_Sinigaglia_Como_10_settembre_2022.jpg",
+  "how": "cropped, colour graded, in motion"
+ },
+ "fab2": {
+  "what": "Cesc Fàbregas",
+  "author": "Web Summit",
+  "license": "CC BY 2.0",
+  "licurl": "https://creativecommons.org/licenses/by/2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:2023_-_Cesc_Fabregas_%28cropped%29.jpg",
+  "how": "cropped, cut out, white outline, and redrawn as an anime illustration"
+ },
+ "paz1": {
+  "what": "Nico Paz",
+  "author": "Bryan Berlin",
+  "license": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Nico_Paz_Argentina_v_Spain_19_July_2026-028_%28cropped%29.jpg",
+  "how": "cropped, cut out, white outline, and redrawn as an anime illustration"
+ },
+ "s_oldtrafford": {
+  "what": "Old Trafford",
+  "author": "Luis.ortizgt07",
+  "license": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Stretford_End_2019.jpg",
+  "how": "cropped, colour graded, in motion"
+ }
+}
