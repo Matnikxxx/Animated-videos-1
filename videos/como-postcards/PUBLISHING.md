@@ -36,7 +36,7 @@ Photo credits:
 - Nico Paz: Bryan Berlin, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), https://commons.wikimedia.org/wiki/File:Nico_Paz_Argentina_v_Spain_19_July_2026-028_%28cropped%29.jpg. Changed: cropped, cut out, white outline, and redrawn as an anime illustration.
 - Old Trafford: Luis.ortizgt07, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), https://commons.wikimedia.org/wiki/File:Stretford_End_2019.jpg. Changed: cropped, colour graded, in motion.
 
-The other drawings are AI-made anime illustrations. Boards, shirts and charts are our own illustrations.
+The other drawings are AI-made anime illustrations. Boards, shirts and charts are our own illustrations. Thumbnail: the Nico Paz photo credited above, cut out and colour graded, on an AI-made background.
 
 ## Search keywords
 como 1907, como champions league, how did como get so good, cesc fabregas como, nico paz, nico paz buy back real madrid, como 9-1 lens, como manchester united 4-1, como owners hartono, serie a 2026-27, como tactics

@@ -38,7 +38,7 @@ Photo credits:
 - Emirates Stadium: Ed g2s, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0), https://commons.wikimedia.org/wiki/File:Emirates_Stadium_Night_-_East_side_-_Composite.jpg. Changed: cropped, colour graded, in motion.
 - Camp Nou: JaflaumS05, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), https://commons.wikimedia.org/wiki/File:Camp_Nou_at_Night_-_april_2022.jpg. Changed: cropped, colour graded, in motion.
 
-The other drawings are AI-made anime illustrations. Boards, shirts and charts are our own illustrations.
+The other drawings are AI-made anime illustrations. Boards, shirts and charts are our own illustrations. Thumbnail: the José Mourinho photo credited above, cut out and colour graded, on an AI-made background.
 
 ## Search keywords
 mourinho real madrid 2026, mourinho is back, real madrid analysis, real madrid barcelona 2026-27, bellingham position mourinho, mbappe goals 2026-27, real madrid arsenal 4-2, la liga title race, yan diomande real madrid, 100 points la liga

@@ -37,7 +37,7 @@ Photo credits:
 - Harry Kane (reference): Bryan Berlin, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), https://commons.wikimedia.org/wiki/File:Harry_Kane_England_v_Panama_27_June_26-141.jpg. Changed: redrawn as an anime illustration.
 - Vincent Kompany (reference): Timmy96, CC0 (https://creativecommons.org/publicdomain/zero/1.0/deed.en), https://commons.wikimedia.org/wiki/File:Vincent_Kompany_23122023.jpg. Changed: redrawn as an anime illustration.
 
-The other drawings are AI-made anime illustrations. Boards, shirts and charts are our own illustrations.
+The other drawings are AI-made anime illustrations. Boards, shirts and charts are our own illustrations. Thumbnail: the Harry Kane photo credited above, cut out and colour graded, on an AI-made background.
 
 ## Search keywords
 what happened to bayern munich, bayern munich crisis 2026, bayern 3-5 slavia prague, bayern slavia prague, vincent kompany bayern, harry kane injury, bundesliga 2026-27, bayern champions league table, bayern tactics high line, bayern munich season analysis
