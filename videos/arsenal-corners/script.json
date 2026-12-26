@@ -1,0 +1,88 @@
+{
+ "lines": [
+  {
+   "id": 0,
+   "text": "The deadliest corner in Premier League history has just disappeared.",
+   "gap": 0.2
+  },
+  {
+   "id": 1,
+   "text": "Last season, Arsenal scored nineteen goals from corners. An all-time league record.",
+   "gap": 0.2
+  },
+  {
+   "id": 2,
+   "text": "This season, after eleven games, they had just one.",
+   "gap": 0.35
+  },
+  {
+   "id": 3,
+   "text": "So who broke it?",
+   "gap": 0.35
+  },
+  {
+   "id": 4,
+   "text": "Here's the trick. Gabriel starts far out, away from the crowd.",
+   "gap": 0.15,
+   "say": "Here's the trick. Gabri-el starts far out, away from the crowd."
+  },
+  {
+   "id": 5,
+   "text": "His teammates pack in tight around the goalkeeper. And one of them blocks the man marking Gabriel.",
+   "gap": 0.15,
+   "say": "His teammates pack in tight around the goalkeeper. And one of them blocks the man marking Gabri-el."
+  },
+  {
+   "id": 6,
+   "text": "Then Declan Rice bends the ball in, right on top of the goal.",
+   "gap": 0.15
+  },
+  {
+   "id": 7,
+   "text": "The keeper is stuck. Gabriel has a free run. Goal.",
+   "gap": 0.4,
+   "say": "The keeper is stuck. Gabri-el has a free run. Goal."
+  },
+  {
+   "id": 8,
+   "text": "So what changed? First, the referees. They were told to get tougher on holding at corners.",
+   "gap": 0.25
+  },
+  {
+   "id": 9,
+   "text": "Second, the wrong heads. This whole trick is built to find Gabriel. But in the first seven games, he got to the ball first just once.",
+   "gap": 0.25,
+   "say": "Second, the wrong heads. This whole trick is built to find Gabri-el. But in the first seven games, he got to the ball first just once."
+  },
+  {
+   "id": 10,
+   "text": "And third, bad luck. In those eleven games, their corners were worth about two and a half goals. They scored one.",
+   "gap": 0.3
+  },
+  {
+   "id": 11,
+   "text": "It isn't only them. By November, corner goals across the league were down by about forty percent.",
+   "gap": 0.35
+  },
+  {
+   "id": 12,
+   "text": "But here's the crazy part. At Christmas, Arsenal were still top. Six points clear.",
+   "gap": 0.3
+  },
+  {
+   "id": 13,
+   "text": "Because now they score from open play instead. More than last season.",
+   "gap": 0.2
+  },
+  {
+   "id": 14,
+   "text": "Everybody got ready for the corner. And Arsenal stopped needing it.",
+   "gap": 0.35
+  },
+  {
+   "id": 15,
+   "text": "So, is the corner dead? Or is it just sleeping?",
+   "gap": 0.5
+  }
+ ]
+}
