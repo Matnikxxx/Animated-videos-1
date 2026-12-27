@@ -1,0 +1,77 @@
+{
+ "engine": "kokoro",
+ "kokoro_voice": "am_puck",
+ "kokoro_speed": 1.0,
+ "lines": [
+  {
+   "id": 0,
+   "text": "In thirteen of their seventeen league games, Brighton have let in two goals. In total.",
+   "gap": 0.3
+  },
+  {
+   "id": 1,
+   "text": "And they do it with the scariest idea in football.",
+   "gap": 0.3
+  },
+  {
+   "id": 2,
+   "text": "Every opponent gets a shadow.",
+   "gap": 0.4
+  },
+  {
+   "id": 3,
+   "text": "Watch this goal kick. Most teams drop back, and guard the space. Brighton guard the people.",
+   "gap": 0.25
+  },
+  {
+   "id": 4,
+   "text": "Man for man, all over the pitch. You move, he moves. You stop, he stops.",
+   "gap": 0.3
+  },
+  {
+   "id": 5,
+   "text": "So the keeper looks up, and nobody is free. He kicks it long. And that's exactly what Brighton want.",
+   "gap": 0.35
+  },
+  {
+   "id": 6,
+   "text": "But here's the danger. Lose one duel, and there's nobody left to save you.",
+   "gap": 0.3
+  },
+  {
+   "id": 7,
+   "text": "So Brighton keep a spare. You attack with three, they defend with four.",
+   "gap": 0.25
+  },
+  {
+   "id": 8,
+   "text": "And if they lose the ball, the first five seconds are everything. Everybody hunts.",
+   "gap": 0.35
+  },
+  {
+   "id": 9,
+   "text": "It has beaten Arsenal. It has beaten Manchester City. And on Boxing Day, it took Brighton up to second.",
+   "gap": 0.35
+  },
+  {
+   "id": 10,
+   "text": "But it isn't perfect. Back in August, Chelsea had the ball for only a quarter of the game. And still beat them four three.",
+   "gap": 0.35
+  },
+  {
+   "id": 11,
+   "text": "In fact, nine of the eleven goals Brighton have let in came in just four games. The four they lost.",
+   "gap": 0.35
+  },
+  {
+   "id": 12,
+   "text": "So when the shadows stick, you get nothing. When they slip, it all goes wrong at once.",
+   "gap": 0.35
+  },
+  {
+   "id": 13,
+   "text": "Can a team of shadows win the league? Or is one bad day always coming?",
+   "gap": 0.6
+  }
+ ]
+}
