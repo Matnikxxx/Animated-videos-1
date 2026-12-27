@@ -1,0 +1,131 @@
+{
+ "engine": "kokoro",
+ "kokoro_voice": "am_puck",
+ "kokoro_speed": 1.0,
+ "lines": [
+  {
+   "id": 0,
+   "text": "This machine can pick up a boulder that weighs more than two cars. And the secret is just oil.",
+   "gap": 0.35
+  },
+  {
+   "id": 1,
+   "text": "There are no ropes in this arm. No giant gears. Only these shiny tubes.",
+   "gap": 0.35
+  },
+  {
+   "id": 2,
+   "text": "Here's the trick. You can squash air. But you can barely squash oil.",
+   "gap": 0.3
+  },
+  {
+   "id": 3,
+   "text": "So push on oil in one place, and that push shows up everywhere. At full strength.",
+   "gap": 0.3
+  },
+  {
+   "id": 4,
+   "text": "Now watch. Push a small piston with ten kilos. Make the other piston a hundred times bigger, and it pushes back with a whole tonne.",
+   "gap": 0.35
+  },
+  {
+   "id": 5,
+   "text": "But nothing is free. The big one only moves a hundredth as far.",
+   "gap": 0.35
+  },
+  {
+   "id": 6,
+   "text": "So who does all that pushing? The engine spins a pump. Inside, nine little pistons take turns, hundreds of pushes every second.",
+   "gap": 0.3
+  },
+  {
+   "id": 7,
+   "text": "That squeezes the oil to about three hundred and fifty times the pressure of the air around you.",
+   "gap": 0.35
+  },
+  {
+   "id": 8,
+   "text": "The driver moves a joystick. A valve slides open. And the oil rushes into the cylinder.",
+   "gap": 0.3
+  },
+  {
+   "id": 9,
+   "text": "The piston inside is only as wide as a CD. But at that pressure, it pushes with about forty tonnes.",
+   "gap": 0.3
+  },
+  {
+   "id": 10,
+   "text": "And the arm has two of them. That's eighty tonnes. More than a dozen elephants.",
+   "gap": 0.4
+  },
+  {
+   "id": 11,
+   "text": "So why can't it lift eighty tonnes? Because the arm is a lever, working backwards. The cylinders push close to the hinge. The bucket hangs way out at the end.",
+   "gap": 0.3
+  },
+  {
+   "id": 12,
+   "text": "So you lose force, but you gain reach and speed. What's left is still several tonnes.",
+   "gap": 0.35
+  },
+  {
+   "id": 13,
+   "text": "And why doesn't it just tip over? Because there's a huge block of metal hiding in the back. More than four tonnes of it.",
+   "gap": 0.35
+  },
+  {
+   "id": 14,
+   "text": "The biggest ones use the exact same trick. This giant weighs about a thousand tonnes, and takes around ninety in a single bite.",
+   "gap": 0.4
+  },
+  {
+   "id": 15,
+   "text": "So it isn't muscle. It's just oil, with nowhere to go.",
+   "gap": 0.6
+  }
+ ],
+ "highlight": [
+  "oil",
+  "boulder",
+  "two",
+  "cars",
+  "secret",
+  "tubes",
+  "squash",
+  "barely",
+  "everywhere",
+  "strength",
+  "ten",
+  "kilos",
+  "hundred",
+  "bigger",
+  "tonne",
+  "tonnes",
+  "free",
+  "hundredth",
+  "pump",
+  "nine",
+  "pistons",
+  "hundreds",
+  "pressure",
+  "joystick",
+  "valve",
+  "cylinder",
+  "cd",
+  "forty",
+  "eighty",
+  "elephants",
+  "lever",
+  "backwards",
+  "hinge",
+  "reach",
+  "speed",
+  "tip",
+  "block",
+  "four",
+  "thousand",
+  "ninety",
+  "muscle",
+  "nowhere"
+ ]
+}

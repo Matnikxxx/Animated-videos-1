@@ -1,0 +1,127 @@
+{
+ "engine": "kokoro",
+ "kokoro_voice": "am_puck",
+ "kokoro_speed": 1.0,
+ "lines": [
+  {
+   "id": 0,
+   "text": "In this town, you only get one hundred words a day.",
+   "gap": 0.3
+  },
+  {
+   "id": 1,
+   "text": "They live in a jar on your belt. Every time you speak, one flies out. And when it's empty, you're silent until sunrise.",
+   "gap": 0.35
+  },
+  {
+   "id": 2,
+   "text": "So nobody says good morning here. We just wave.",
+   "gap": 0.3
+  },
+  {
+   "id": 3,
+   "text": "My dad once used ninety words to order one pizza. He had to mime for the rest of the day.",
+   "gap": 0.4
+  },
+  {
+   "id": 4,
+   "text": "But there was one girl who never spoke at all. She kept a cloth over her jar. So everyone called her Empty.",
+   "gap": 0.35
+  },
+  {
+   "id": 5,
+   "text": "One day, I spent four words on her. Is this seat taken?",
+   "gap": 0.35
+  },
+  {
+   "id": 6,
+   "text": "She smiled like I'd handed her gold.",
+   "gap": 0.45
+  },
+  {
+   "id": 7,
+   "text": "Then Mister Gold came to town. And he was buying words. One dollar each.",
+   "gap": 0.3
+  },
+  {
+   "id": 8,
+   "text": "Everybody sold. A new bike. A giant TV. Who needs words, when you can have stuff?",
+   "gap": 0.35
+  },
+  {
+   "id": 9,
+   "text": "By winter, the whole town was silent. And Mister Gold never stopped talking.",
+   "gap": 0.35
+  },
+  {
+   "id": 10,
+   "text": "He said the park was his. Nobody could say no. He said the school was his. Nobody had a no left.",
+   "gap": 0.45
+  },
+  {
+   "id": 11,
+   "text": "Then one night, I smelled smoke. I ran outside, and I tried to shout. But my jar was empty. I'd sold it all, for shoes.",
+   "gap": 0.45
+  },
+  {
+   "id": 12,
+   "text": "And then I heard a voice. Fire! Everybody out!",
+   "gap": 0.35
+  },
+  {
+   "id": 13,
+   "text": "It was her.",
+   "gap": 0.5
+  },
+  {
+   "id": 14,
+   "text": "Everyone got out. Even Mister Gold.",
+   "gap": 0.4
+  },
+  {
+   "id": 15,
+   "text": "And then she showed me her house. It was full of jars. Thousands of them, all glowing.",
+   "gap": 0.35
+  },
+  {
+   "id": 16,
+   "text": "Because words you don't use don't disappear. They add up. She'd been saving them since she was three.",
+   "gap": 0.4
+  },
+  {
+   "id": 17,
+   "text": "I pointed at my mouth. Why did you never talk? She said, I was waiting for something worth saying.",
+   "gap": 0.5
+  },
+  {
+   "id": 18,
+   "text": "Then she opened every jar, and gave them all away.",
+   "gap": 0.6
+  },
+  {
+   "id": 19,
+   "text": "The next morning, Mister Gold walked in to take the library. And the whole town spent their first word on the same thing.",
+   "gap": 0.35
+  },
+  {
+   "id": 20,
+   "text": "No.",
+   "gap": 0.7
+  },
+  {
+   "id": 21,
+   "text": "He still has a million words. But nobody's listening.",
+   "gap": 0.45
+  },
+  {
+   "id": 22,
+   "text": "And her? She gets a hundred a day, just like us. And every morning, she spends the first four on me.",
+   "gap": 0.35
+  },
+  {
+   "id": 23,
+   "text": "Is this seat taken?",
+   "gap": 0.7
+  }
+ ]
+}
