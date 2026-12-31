@@ -10,6 +10,7 @@ Joints keep identity rest rotation, so a joint's rotation is about world axes in
 import gzip, json, os, struct, sys, io
 import numpy as np
 import scipy.sparse as sp
+from scipy.spatial import cKDTree
 from PIL import Image
 
 DT = {"Uint32Array": "u4", "Uint16Array": "u2", "Uint8Array": "u1", "Float32Array": "f4", "Int16Array": "i2", "Int8Array": "i1", "Int32Array": "i4"}
@@ -41,9 +42,9 @@ def main(A, cfg, out):
     base = B["positions"].reshape(-1, 3).astype("f8").copy(); nv = len(base)
 
     def delta(name):
-        o, n, s = tm["targets"][name]; idx = T["idx"][o:o + n].astype(int); d = np.zeros((nv, 3))
+        o, n, s = tm["targets"][name]; idx = np.cumsum(T["idx"][o:o + n].astype(int)); d = np.zeros((nv, 3))
         for k, ax in enumerate("xyz"):
-            v = T[ax + "lo"][o:o + n].astype(int) | (T[ax + "hi"][o:o + n].astype(int) << 8); d[idx, k] = np.where(v > 32767, v - 65536, v) * s
+            v = T[ax + "lo"][o:o + n].astype(int) | (T[ax + "hi"][o:o + n].astype(int) << 8); d[idx, k] = np.cumsum(np.where(v > 32767, v - 65536, v)) * s  # stored as running differences
         return d
 
     r, g, a = P.get("race", "caucasian"), P.get("gender", "male"), P.get("age", "young"); mu, we = P.get("muscle", "average"), P.get("weight", "average")
@@ -77,7 +78,10 @@ def main(A, cfg, out):
         mat = dict(m.get("material") or {"teeth": {"diffuse": "teeth_teeth_base.png", "roughness": .25}, "tongue": {"diffuse": "tongue_tongue01.jpg", "roughness": .4}}.get(kind[grp], {"roughness": .12, "alpha": "mask"}))
         if grp == "eyeMesh": mat["diffuse"] = f"eyes_{P.get('eyes', 'brown')}.png"
         mat.update((P.get("materials") or {}).get(kind[grp], {}))
-        q, qu, uv, mor, sizes = X["faceVerts"].astype(int), X["faceUVs"], X["uvs"].reshape(-1, 2), {k: fit(d) for k, d in morph.items()}, X["faceSizes"]
+        mv = fit
+        if grp in ("eyebrows", "eyelashes"):  # their own helper points carry no expressions, so follow the nearest skin
+            dist, near = cKDTree(base[:13380]).query(pos, 3); nw = 1 / (dist + 1e-4); nw /= nw.sum(1, keepdims=True); mv = lambda d: np.einsum("ijk,ij->ik", d[near], nw)
+        q, qu, uv, mor, sizes = X["faceVerts"].astype(int), X["faceUVs"], X["uvs"].reshape(-1, 2), {k: mv(d) for k, d in morph.items()}, X["faceSizes"]
         if grp in P.get("smooth_parts", []) and (sizes == 4).all():
             M, q, uv = smooth(len(pos), q.reshape(-1, 4), uv[qu].reshape(-1, 4, 2)); q, uv, qu = q.ravel(), uv.reshape(-1, 2), np.arange(q.size); pos, wt, mor, sizes = M @ pos, M @ wt, {k: M @ d for k, d in mor.items()}, None
         if grp == "outfits" and P.get("puff"):  # lift cloth off the skin (decimetres)

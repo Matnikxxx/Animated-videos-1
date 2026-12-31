@@ -14,7 +14,7 @@ float fbm(vec3 p){ return .5*vn(p)+.25*vn(p*2.03)+.125*vn(p*4.1)+.0625*vn(p*8.3)
 // Skin: wrinkles run along the pads of the fingertips. u.wr holds the amount for thumb..little finger.
 export function skinMaterial(map, { tint = '#ffffff', detail = 1, fingers = false } = {}) {
   const m = new THREE.MeshPhysicalMaterial({ map, color: tint, roughness: .52, sheen: .35, sheenRoughness: .5, sheenColor: new THREE.Color('#ff8a66'), clearcoat: 0, clearcoatRoughness: .25 });
-  const u = m.userData.u = { wr: { value: [0, 0, 0, 0, 0] }, wet: { value: 0 }, glow: { value: [0, 0, 0, 0, 0] }, det: { value: detail }, cp: { value: V(0, 0, 0) }, cd: { value: V(0, 0, 0) } };
+  const u = m.userData.u = { wr: { value: [0, 0, 0, 0, 0] }, wet: { value: 0 }, glow: { value: [0, 0, 0, 0, 0] }, det: { value: detail }, cp: { value: V(0, 0, 0) }, cd: { value: V(0, 0, 0) }, sP: { value: V(9, 9, 9) }, sD: { value: V(0, 1, 0) }, sS: { value: V(1, 0, 0) }, sK: { value: 0 } };
   m.defines = { ...m.defines, ...(fingers ? { FING: '' } : {}) };
   m.onBeforeCompile = s => {
     Object.assign(s.uniforms, u);
@@ -32,7 +32,9 @@ vRest=position; vWr=0.;
 vF=_finger; if(_finger.x>.5){ int i=int(_finger.x+.5)-1; float w=i==0?wr[0]:i==1?wr[1]:i==2?wr[2]:i==3?wr[3]:wr[4]; vWr=w; float pad=smoothstep(.0,.3,_finger.y)*smoothstep(1.2,.8,_finger.y)*smoothstep(.4,.9,_finger.w); transformed+=objectNormal*w*(folds(_finger)*.0008-pad*.0010); }
 #endif`);
     s.fragmentShader = s.fragmentShader.replace('#include <common>', `#include <common>
-varying vec3 vRest; varying float vWr; uniform float wet, det; uniform float glow[5]; uniform vec3 cp, cd;
+varying vec3 vRest; varying float vWr; uniform float wet, det; uniform float glow[5]; uniform vec3 cp, cd, sP, sD, sS; uniform float sK;
+float vn(vec3 x);
+float scarF(){ vec3 q=vRest-sP; float a=dot(q,sS), y=dot(q,sD)-a*.28+(vn(vRest*900.)-.5)*.0007; return sK*smoothstep(.00085,.00025,abs(y))*smoothstep(.0068,.0054,abs(a))*step(length(q),.011); }
 #ifdef FING
 varying vec4 vF;
 #endif
@@ -43,13 +45,13 @@ float skinH(){ float px=length(fwidth(vRest)); float h=0.;
 #ifdef FING
  if(vF.x>.5&&vF.x<5.5){ float a=vF.z; vec2 q=vec2(a*1.9,(vF.y-.55)*1.7); float rr=length(q*vec2(1.,.8)+.12*vec2(vn(vec3(q*4.,vF.x)),vn(vec3(q*4.,vF.x+7.)))); h+=sin(rr*78.)*.000035*smoothstep(.45,.85,vF.w)*smoothstep(-.1,.2,vF.y)*smoothstep(.00016,.00006,px); h+=vWr*folds(vF)*.0003; }
 #endif
- return h*det; }
+ h+=scarF()*.00022; return h*det; }
 vec3 bumped(vec3 n, vec3 p, float h){ vec3 dx=dFdx(p), dy=dFdy(p); float dhx=dFdx(h), dhy=dFdy(h); vec3 r1=cross(dy,n), r2=cross(n,dx); float d=dot(dx,r1); vec3 g=sign(d)*(dhx*r1+dhy*r2); return normalize(abs(d)*n-g); }`)
       .replace('#include <normal_fragment_maps>', `#include <normal_fragment_maps>
 normal=bumped(normal,-vViewPosition,skinH());`)
       .replace('#include <color_fragment>', `if(dot(cd,cd)>.5&&dot(vRest-cp,cd)>0.) discard;
 #include <color_fragment>
-{ float b=fbm(vRest*70.); diffuseColor.rgb*=.93+.16*b; diffuseColor.r*=1.+.05*(vn(vRest*160.)-.5);
+{ float b=fbm(vRest*70.); diffuseColor.rgb*=.93+.16*b; diffuseColor.r*=1.+.05*(vn(vRest*160.)-.5); diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.95,.62,.54),scarF()*.85);
 #ifdef FING
  if(vF.x>.5&&vF.x<5.5){ int i=int(vF.x+.5)-1; float tip=smoothstep(.15,.9,vF.y)*smoothstep(.35,.8,vF.w); diffuseColor.rgb*=mix(vec3(1.),vec3(1.08,.86,.8),tip*(1.-.75*vWr)); float f=folds(vF); diffuseColor.rgb=mix(diffuseColor.rgb,diffuseColor.rgb*mix(vec3(.72,.55,.5),vec3(1.16,1.13,1.12),smoothstep(.05,.6,f)),vWr*smoothstep(.5,.85,vF.w)*smoothstep(.05,.25,vF.y)*smoothstep(1.12,.9,vF.y)); }
 #endif
@@ -76,7 +78,7 @@ export async function loadPerson(url, { tint, detail = 1, cloth } = {}) {
   const sk = parts.skin, hasF = !!sk.geometry.attributes._finger; sk.material = skinMaterial(sk.material.map, { tint, detail, fingers: hasF });
   if (sk.material.map) sk.material.map.anisotropy = 8;
   if (parts.eyes) { const e = parts.eyes.material; parts.eyes.material = new THREE.MeshPhysicalMaterial({ map: e.map, alphaTest: .3, roughness: .06, clearcoat: 1, clearcoatRoughness: .03, envMapIntensity: 1.4 }); }
-  for (const k of ['hair', 'eyebrows', 'eyelashes']) if (parts[k]) { const m = parts[k].material; m.alphaTest = k === 'hair' ? .42 : .3; m.side = THREE.DoubleSide; m.roughness = .55; if (k !== 'hair') m.color.set('#1a0f0a'); }
+  for (const k of ['hair', 'eyebrows', 'eyelashes']) if (parts[k]) { const m = parts[k].material; m.alphaTest = k === 'hair' ? .42 : .3; m.side = THREE.DoubleSide; m.roughness = .55; if (k !== 'hair') m.color.set('#6b4a38'); }
   if (cloth) cloth(parts.outfit?.material);
   const H = {}; // resting hand frames
   for (const s of ['L', 'R']) { const up = at('finger3-1.' + s).clone().sub(at('wrist.' + s)).normalize(), sd = at('finger5-1.' + s).clone().sub(at('finger2-1.' + s)), palm = up.clone().cross(sd).normalize().multiplyScalar(s === 'R' ? 1 : -1); H[s] = { up, palm }; }

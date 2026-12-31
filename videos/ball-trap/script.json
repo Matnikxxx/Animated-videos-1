@@ -1,0 +1,81 @@
+{
+ "engine": "kokoro",
+ "kokoro_voice": "am_puck",
+ "kokoro_speed": 1.0,
+ "lines": [
+  {
+   "id": 0,
+   "text": "Want to win in the Premier League? Give them the ball.",
+   "gap": 0.25
+  },
+  {
+   "id": 1,
+   "text": "Last season, the team with less of the ball won a hundred and thirty nine games. The team with more won a hundred and thirty seven.",
+   "gap": 0.25
+  },
+  {
+   "id": 2,
+   "text": "That hadn't happened for twenty years.",
+   "gap": 0.25
+  },
+  {
+   "id": 3,
+   "text": "So why is the ball a trap? Imagine you're a defender. You've got it. You feel safe.",
+   "gap": 0.25
+  },
+  {
+   "id": 4,
+   "text": "Now look up. There used to be a free man. Today, more and more teams put a marker on every single one.",
+   "gap": 0.25
+  },
+  {
+   "id": 5,
+   "text": "So you pass sideways. And sideways again. Your whole team creeps forward, looking for a gap.",
+   "gap": 0.25
+  },
+  {
+   "id": 6,
+   "text": "And that's when the trap is set. Because behind you, there's half a pitch of empty grass.",
+   "gap": 0.25
+  },
+  {
+   "id": 7,
+   "text": "One bad touch. One long ball. Goal.",
+   "gap": 0.25
+  },
+  {
+   "id": 8,
+   "text": "In August, Chelsea had the ball for about a quarter of the game against Brighton. They still won, four three.",
+   "gap": 0.25
+  },
+  {
+   "id": 9,
+   "text": "And in the autumn, teams with sixty percent of the ball had won only eight games out of twenty two.",
+   "gap": 0.25
+  },
+  {
+   "id": 10,
+   "text": "But here's the problem. Every manager can read those numbers.",
+   "gap": 0.25
+  },
+  {
+   "id": 11,
+   "text": "So what happens when both teams want to give the ball away?",
+   "gap": 0.5
+  }
+ ],
+ "highlight": [
+  "ball",
+  "trap",
+  "less",
+  "free",
+  "sideways",
+  "goal",
+  "twenty",
+  "quarter",
+  "eight",
+  "both",
+  "empty",
+  "win"
+ ]
+}
