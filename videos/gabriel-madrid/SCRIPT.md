@@ -15,13 +15,12 @@ How to say the names: Gabriel = GAY-bree-ul. Castilla = kas-TEE-ya. Mourinho = m
 In September, JJ Gabriel walked away from Manchester United.
 He was fifteen. And he was reportedly about to make his first-team debut in that very match.
 
-Now he is joining Real Madrid.
-Except he isn't joining the Real Madrid you are thinking of.
-He is expected to start in their reserve team.
-A team sitting eighth, in one half of the Spanish third division.
+Now he is going to Madrid. But not to the team you think.
+He is expected to start in the reserves.
+They are eighth in their group, in the Spanish third division.
 
 So the best young player in England left the door of one first team...
-to stand at the back of the queue for another.
+to stand at the back of the queue at another.
 
 And here is the strangest part.
 When the manager of Real Madrid was asked how he felt about him, he said this.
@@ -29,8 +28,8 @@ When the manager of Real Madrid was asked how he felt about him, he said this.
 **[CLIP 1: Mourinho, "I have no feeling"]**
 
 So is this the right move?
-Three questions. Why did he really leave? What happens to teenagers who go to Real Madrid?
-And what has to happen for this to work?
+Three questions. Why did he really leave? What happens to teenagers who go to Madrid?
+And what needs to go right?
 At the end, you decide.
 
 ## 2. How good is he?
@@ -39,7 +38,7 @@ First, the hype. Because this time there is something behind it.
 
 Last season he scored twenty-eight goals in thirty-five games for United's under-eighteens.
 He was fifteen, playing against boys almost three years older.
-The Premier League gave him its first ever Under-18 Player of the Season award.
+The league named him its best under-eighteen player. Nobody had ever won that award before.
 
 In March, people were already asking Michael Carrick to play him.
 
@@ -61,7 +60,7 @@ ESPN reported that the people representing him had made a demand.
 Before they would even discuss a new deal, they wanted him to play at least twenty minutes in three matches.
 Sabah. Brighton. Bournemouth.
 
-United did not agree to it.
+United said no.
 They had also left him out of their Champions League squad.
 
 And then, the sixteenth of September. Brighton, in the League Cup.
@@ -78,18 +77,16 @@ Carrick could have been angry. He was not.
 
 **[CLIP 3: Carrick, September, "really careful of the whole situation"]**
 
-Gary Neville was a lot less gentle. But look at who he is talking about.
-Not the player.
+Gary Neville was a lot less gentle.
 
 **[CLIP 4: Neville on Stick to Football, "duty of care"]**
 
 And that matters. Because whatever you think of this transfer, he was fifteen.
-Fifteen-year-olds do not negotiate alone.
 
 ## 4. How can he even do this?
 
 Now, normally an English teenager cannot do this at all.
-Since Brexit, English clubs and Spanish clubs live under different rules. You wait until you are eighteen.
+Since Britain left the European Union, English clubs and Spanish clubs have different rules. You wait until you are eighteen.
 
 But Gabriel's father played for the Republic of Ireland.
 An Irish passport means the European Union. And inside the European Union, the door opens at sixteen.
@@ -103,7 +100,7 @@ The contract is three years. At his age, that is the longest the rules allow.
 
 And United? Under the standard rules, they were looking at around three hundred thousand pounds.
 For the best teenager in the country.
-In the end, the clubs talked. United are now reported to be getting a seven-figure fee,
+In the end, the clubs made a deal. United are now reported to be getting a seven-figure fee,
 and a share of the money if Madrid ever sell him.
 
 Remember that last part. A share, if Madrid ever sell him.
@@ -120,7 +117,7 @@ And the plan was almost the same.
 Train with the stars. Play for Castilla.
 
 It sounds perfect. It did not feel that way.
-He trained with one team, and played with another.
+He trained with one team. He played for another.
 Years later he wrote that he had felt like an outsider.
 That he became careful. That he had started worrying about mistakes, instead of playing his own game.
 
@@ -131,11 +128,11 @@ Just not for Real Madrid.
 
 Then there is Endrick. Around sixty million euros, from Brazil.
 He had to go to Lyon, on loan, to find football.
-Mastantuono, from Argentina. Signed at seventeen.
-Today he is on loan at Fiorentina.
+And another boy, from Argentina. Signed at seventeen.
+Today he is on loan in Italy.
 
 Three teenagers. Three big signings.
-And all three had to leave Madrid, on loan, to play.
+And all three had to leave Madrid to play.
 
 ## 6. The other side
 
@@ -177,15 +174,15 @@ Mbappé. Vinícius. Rodrygo. Endrick. Diomande. All of them forwards.
 So from here, watch three things.
 One. Does he live with Castilla, or does he train in one place and play in another? That was the part Ødegaard struggled with.
 Two. How many minutes does he get? That is what the whole argument at United was about.
-And three. If the minutes don't come, is there a loan? Because that is where Ødegaard, Endrick and Mastantuono all ended up.
+And three. If the minutes don't come, is there a loan? Because that is where all three of those boys ended up.
 
 ## 8. The last line
 
 In September, his side asked for twenty minutes.
-Real Madrid have given him three years.
+Madrid gave him three years.
 
 So now it's your turn.
-You are sixteen. Real Madrid is on the phone. Your debut at Manchester United is tonight.
+You are sixteen. Madrid is on the phone. And tonight is your first game for Manchester United.
 Which one do you pick?
 
 ---
