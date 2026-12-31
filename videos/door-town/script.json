@@ -1,0 +1,238 @@
+{
+ "engine": "kokoro",
+ "kokoro_voice": "am_puck",
+ "kokoro_speed": 1.0,
+ "lines": [
+  {
+   "id": 0,
+   "text": "In this town, nobody opens the door after dark. Not even for their own mom.",
+   "gap": 0.2
+  },
+  {
+   "id": 1,
+   "text": "You see, every night, the Callers come out of the woods. They can copy any voice.",
+   "gap": 0.2
+  },
+  {
+   "id": 2,
+   "text": "Last week, one did my teacher. It asked for my homework.",
+   "gap": 0.2
+  },
+  {
+   "id": 3,
+   "text": "One does the pizza man. Every Friday. He sounds so sad.",
+   "gap": 0.25
+  },
+  {
+   "id": 4,
+   "text": "There's only one rule. If it calls your name, don't open the door.",
+   "gap": 0.25
+  },
+  {
+   "id": 5,
+   "text": "The people who do are gone by morning.",
+   "gap": 0.4
+  },
+  {
+   "id": 6,
+   "text": "But here's the weird part. Some of them don't call. They knock.",
+   "gap": 0.4
+  },
+  {
+   "id": 7,
+   "text": "Me? I've got the worst ears in town. Even with two hearing aids, I miss everything.",
+   "gap": 0.15
+  },
+  {
+   "id": 8,
+   "text": "I say \"pardon\" so much, Tess calls me Pardon.",
+   "gap": 0.2
+  },
+  {
+   "id": 9,
+   "text": "I'm only good for one job. I ring the sunset bell. Nobody else can stand that close.",
+   "gap": 0.25
+  },
+  {
+   "id": 10,
+   "text": "But Mom had a special knock, just for me. I could feel it through the floor.",
+   "gap": 0.3
+  },
+  {
+   "id": 11,
+   "text": "Knock. Knock knock. Knock.",
+   "gap": 0.3
+  },
+  {
+   "id": 12,
+   "text": "It meant, I'm home.",
+   "gap": 0.4
+  },
+  {
+   "id": 13,
+   "text": "Three years ago, our cat got out, and Mom went after him.",
+   "gap": 0.35
+  },
+  {
+   "id": 14,
+   "text": "She was gone by morning.",
+   "gap": 0.6
+  },
+  {
+   "id": 15,
+   "text": "Now her voice calls at our door every night. So I take my ears out, and Dad turns the radio up until the floor shakes.",
+   "gap": 0.45
+  },
+  {
+   "id": 16,
+   "text": "Then came the longest night of the year.",
+   "gap": 0.25
+  },
+  {
+   "id": 17,
+   "text": "They stood in the woods, and they all called at once.",
+   "gap": 0.2
+  },
+  {
+   "id": 18,
+   "text": "And everybody heard the one person they missed the most.",
+   "gap": 0.3
+  },
+  {
+   "id": 19,
+   "text": "The mayor had six locks. He opened all six.",
+   "gap": 0.2
+  },
+  {
+   "id": 20,
+   "text": "The policeman stuffed his ears with bread. Then he ate the bread.",
+   "gap": 0.2
+  },
+  {
+   "id": 21,
+   "text": "My teacher tied herself to the piano. She took the piano.",
+   "gap": 0.3
+  },
+  {
+   "id": 22,
+   "text": "Then Dad walked right past me. Smiling. I pulled his arm. Nothing.",
+   "gap": 0.3
+  },
+  {
+   "id": 23,
+   "text": "The whole town, in pajamas, walking into the dark.",
+   "gap": 0.2
+  },
+  {
+   "id": 24,
+   "text": "Everyone except me. My ears were on the shelf.",
+   "gap": 0.3
+  },
+  {
+   "id": 25,
+   "text": "So I ran the other way. Up, up, up the tower.",
+   "gap": 0.15
+  },
+  {
+   "id": 26,
+   "text": "And I hit that bell with everything I had.",
+   "gap": 0.1
+  },
+  {
+   "id": 27,
+   "text": "Bong!",
+   "gap": 0.9
+  },
+  {
+   "id": 28,
+   "text": "Windows cracked. The Callers screamed. And one dropped right in front of me.",
+   "gap": 0.3
+  },
+  {
+   "id": 29,
+   "text": "It was tall. Its whole face was one giant ear.",
+   "gap": 0.35
+  },
+  {
+   "id": 30,
+   "text": "And it had no hands.",
+   "gap": 0.6
+  },
+  {
+   "id": 31,
+   "text": "No hands.",
+   "gap": 0.5
+  },
+  {
+   "id": 32,
+   "text": "So who was knocking?",
+   "gap": 0.5
+  },
+  {
+   "id": 33,
+   "text": "Everyone woke up and ran home. Dad held our door shut. And then I felt it. Through the floor.",
+   "gap": 0.4
+  },
+  {
+   "id": 34,
+   "text": "Knock. Knock knock. Knock.",
+   "gap": 0.4
+  },
+  {
+   "id": 35,
+   "text": "\"Don't,\" said Dad. \"It's one of them.\"",
+   "gap": 0.3
+  },
+  {
+   "id": 36,
+   "text": "I said, \"They don't have hands.\"",
+   "gap": 0.4
+  },
+  {
+   "id": 37,
+   "text": "And I opened the door.",
+   "gap": 0.7
+  },
+  {
+   "id": 38,
+   "text": "She was muddy, and shaking, and holding the cat.",
+   "gap": 0.5
+  },
+  {
+   "id": 39,
+   "text": "The woods only let you out after dark. So every night, for three years, Mom had walked home and knocked.",
+   "gap": 0.3
+  },
+  {
+   "id": 40,
+   "text": "And every night, we turned the radio up.",
+   "gap": 0.6
+  },
+  {
+   "id": 41,
+   "text": "Then, all down the street, doors began to open.",
+   "gap": 0.5
+  },
+  {
+   "id": 42,
+   "text": "Now there's a new rule. If it knocks, let it in.",
+   "gap": 0.3
+  },
+  {
+   "id": 43,
+   "text": "Tess got her brother back. She even said my real name. I think. I didn't quite hear it.",
+   "gap": 0.4
+  },
+  {
+   "id": 44,
+   "text": "And the pizza man? He was just the pizza man.",
+   "gap": 0.3
+  },
+  {
+   "id": 45,
+   "text": "We owe him for a hundred and fifty pizzas.",
+   "gap": 0.2
+  }
+ ],
+ "highlight": []
+}

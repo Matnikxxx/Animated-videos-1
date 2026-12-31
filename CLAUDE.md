@@ -82,6 +82,11 @@ Reference frames from the user's examples are in `docs/style-refs/` (ex1: channe
 - **Story (user's choice, replaces the old stories, which did not go viral):**
   - Every story is an "In this town, …" video built on one strange rule. Those are the first words, and the first shot already shows the rule working. One complete story: no series, no "part 2", no cliffhanger.
   - About 2 minutes: 370–435 words at about 188 words a minute. Half the sentences have 7 words or fewer, a quarter have 4 or fewer. The narrator is a kid telling it straight-faced, as "I".
+  - **The plot must be strong (user's feedback on the weather-leash story: "the plot and script is not strong enough").** Model: `videos/door-town`.
+    - Real danger from the first line, and one person the narrator could lose or has lost.
+    - The twist comes from clues the viewer has already seen, and it turns the rule inside out ("They don't have hands. So who was knocking?").
+    - Every scene causes the next one. Test each fact against the twist: if the narrator should have noticed earlier, give a reason why not.
+    - Answer the big question only in the last fifth, then end on a joke that pays off an early detail. No poetic endings.
   - Work out the ending first: the thing everyone mocks turns out to be the one thing the town needs. Then plant everything it needs.
   - The order, as a share of the length: the rule (0%); "You see, …" with quick funny examples (2–6%); the one thing you must never do (3–17%); "But here's the weird part" (16–21%); the narrator has the worst version of it (12–27%); a keepsake or a parent's saying (17–40%); what it costs, and the mocking nickname (27–39%); "Then came …", the disaster (34–43%); the strong ones fail (45–62%); the rule seen in a new light (58–73%); the narrator acts (62–90%); a short calm ending with a 4–14 word joke that calls back to the start.
   - Give it a real feeling (a grandparent, being left out, losing a pet), a dark turn, and a small detail that people replay to find. Nobody is punished, and nobody says the moral.
