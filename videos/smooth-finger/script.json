@@ -1,0 +1,81 @@
+{
+ "engine": "kokoro",
+ "kokoro_voice": "am_puck",
+ "kokoro_speed": 1.0,
+ "lines": [
+  {
+   "id": 0,
+   "text": "If one of your fingers stays smooth in water, don't ignore it.",
+   "gap": 0.2
+  },
+  {
+   "id": 1,
+   "text": "You're doing the dishes. Minutes later, your fingertips wrinkle. All except one.",
+   "gap": 0.2
+  },
+  {
+   "id": 2,
+   "text": "Most people think skin just soaks up water, like a sponge. But then this finger would wrinkle too.",
+   "gap": 0.2
+  },
+  {
+   "id": 3,
+   "text": "So look inside a normal finger. Water slips in through the sweat pores. Nerves notice, and send one order. Squeeze.",
+   "gap": 0.2
+  },
+  {
+   "id": 4,
+   "text": "Blood vessels tighten. The fingertip shrinks from the inside. And the skin on top has to fold.",
+   "gap": 0.2
+  },
+  {
+   "id": 5,
+   "text": "Those folds seem to help you grip wet things, like the tread on a tyre.",
+   "gap": 0.2
+  },
+  {
+   "id": 6,
+   "text": "But this finger never got the order.",
+   "gap": 0.2
+  },
+  {
+   "id": 7,
+   "text": "Remember the glass that broke last month? One tiny cut. It healed in a week. But the tip stayed numb.",
+   "gap": 0.2
+  },
+  {
+   "id": 8,
+   "text": "Under that scar, the glass had sliced the nerve.",
+   "gap": 0.2
+  },
+  {
+   "id": 9,
+   "text": "Doctors test for this with a bowl of warm water. Reportedly, a mother spotted it first.",
+   "gap": 0.2
+  },
+  {
+   "id": 10,
+   "text": "A surgeon can stitch the nerve back together. Then it grows, about one millimetre a day.",
+   "gap": 0.2
+  },
+  {
+   "id": 11,
+   "text": "So months later, you're back at the sink. Staring at one smooth finger. Waiting for the best wrinkle of your life.",
+   "gap": 0.2
+  }
+ ],
+ "highlight": [
+  "smooth",
+  "one",
+  "squeeze",
+  "folds",
+  "nerve",
+  "order",
+  "wrinkle",
+  "mother",
+  "millimetre",
+  "sponge",
+  "grip",
+  "water"
+ ]
+}
