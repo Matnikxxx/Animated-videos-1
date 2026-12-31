@@ -1,0 +1,203 @@
+{
+ "engine": "kokoro",
+ "kokoro_voice": "am_puck",
+ "kokoro_speed": 1.0,
+ "gap": 0.3,
+ "lines": [
+  {
+   "id": 0,
+   "text": "In this town, everyone walks their weather on a leash.",
+   "gap": 0.42
+  },
+  {
+   "id": 1,
+   "text": "You see, the bakers have sunshine. Their bread rises at midnight.",
+   "gap": 0.24
+  },
+  {
+   "id": 2,
+   "text": "The twins have wind. It walks them.",
+   "gap": 0.3
+  },
+  {
+   "id": 3,
+   "text": "The mayor has lightning. He charges his phone with it.",
+   "gap": 0.42
+  },
+  {
+   "id": 4,
+   "text": "There's only one rule. Never let go of the leash. Weather doesn't come back.",
+   "gap": 0.42
+  },
+  {
+   "id": 5,
+   "text": "But here's the weird part. Nobody picks their weather.",
+   "gap": 0.24
+  },
+  {
+   "id": 6,
+   "text": "It just follows your family home, on the best day of your lives.",
+   "gap": 0.24
+  },
+  {
+   "id": 7,
+   "text": "The bakers got married in that sunshine. The mayor won his race in that storm.",
+   "gap": 0.42
+  },
+  {
+   "id": 8,
+   "text": "And me? I've got fog. Just fog.",
+   "gap": 0.24
+  },
+  {
+   "id": 9,
+   "text": "It doesn't shine. It doesn't roar. It sits on my shoes.",
+   "gap": 0.42
+  },
+  {
+   "id": 10,
+   "text": "\"What kind of best day is fog?\" said the mayor's son. Everybody laughed.",
+   "gap": 0.24
+  },
+  {
+   "id": 11,
+   "text": "So now they call me Smudge.",
+   "gap": 0.24
+  },
+  {
+   "id": 12,
+   "text": "At the weather parade, I walk at the back, next to the bins.",
+   "gap": 0.42
+  },
+  {
+   "id": 13,
+   "text": "The fog was my grandpa's. He had a tall green hat, and he smelled like toast.",
+   "gap": 0.24
+  },
+  {
+   "id": 14,
+   "text": "Once, I asked him about that best day.",
+   "gap": 0.24
+  },
+  {
+   "id": 15,
+   "text": "He just said, \"In fog, you only see what's right in front of you.\" Then he winked.",
+   "gap": 0.24
+  },
+  {
+   "id": 16,
+   "text": "Last winter, we lost him. The fog still sleeps on his chair.",
+   "gap": 0.55
+  },
+  {
+   "id": 17,
+   "text": "Then came the Lamp.",
+   "gap": 0.6
+  },
+  {
+   "id": 18,
+   "text": "It walked over the hills on a Tuesday, taller than the church.",
+   "gap": 0.24
+  },
+  {
+   "id": 19,
+   "text": "It had no face. Just one white light. And whatever the light touched, it kept.",
+   "gap": 0.42
+  },
+  {
+   "id": 20,
+   "text": "It took the sunshine first. The ovens went cold.",
+   "gap": 0.42
+  },
+  {
+   "id": 21,
+   "text": "So the twins let go of the wind. It hit the Lamp like a train.",
+   "gap": 0.24
+  },
+  {
+   "id": 22,
+   "text": "The Lamp didn't even wobble. But every roof blew off, and now it could see inside.",
+   "gap": 0.42
+  },
+  {
+   "id": 23,
+   "text": "The mayor threw his lightning. The whole street lit up.",
+   "gap": 0.24
+  },
+  {
+   "id": 24,
+   "text": "And the Lamp saw everyone who was hiding.",
+   "gap": 0.42
+  },
+  {
+   "id": 25,
+   "text": "Everything we had just helped it see. Everything, except one.",
+   "gap": 0.42
+  },
+  {
+   "id": 26,
+   "text": "I climbed the church tower. My hands were shaking.",
+   "gap": 0.24
+  },
+  {
+   "id": 27,
+   "text": "If I let go, the last bit of Grandpa was gone.",
+   "gap": 0.24
+  },
+  {
+   "id": 28,
+   "text": "I held on for one more second.",
+   "gap": 0.24
+  },
+  {
+   "id": 29,
+   "text": "Then I opened my hand.",
+   "gap": 0.6
+  },
+  {
+   "id": 30,
+   "text": "The fog stood up. And it grew. It filled the street. It filled the whole valley.",
+   "gap": 0.24
+  },
+  {
+   "id": 31,
+   "text": "The Lamp looked left. It looked right. It saw nothing but white.",
+   "gap": 0.24
+  },
+  {
+   "id": 32,
+   "text": "So it dropped every leash, and it walked off the wrong way.",
+   "gap": 0.42
+  },
+  {
+   "id": 33,
+   "text": "And in all that fog, I saw one thing. Right in front of me.",
+   "gap": 0.24
+  },
+  {
+   "id": 34,
+   "text": "An old bridge. A baby in a basket.",
+   "gap": 0.24
+  },
+  {
+   "id": 35,
+   "text": "And a man in a tall green hat, picking me up.",
+   "gap": 0.42
+  },
+  {
+   "id": 36,
+   "text": "That was his best day.",
+   "gap": 0.7
+  },
+  {
+   "id": 37,
+   "text": "Now the sunshine is back at the bakery. They bring me toast.",
+   "gap": 0.24
+  },
+  {
+   "id": 38,
+   "text": "And this morning, something was sitting on my shoes. It was wearing a hat.",
+   "gap": 0.42
+  }
+ ]
+}
