@@ -1,6 +1,6 @@
 # JJ Gabriel to Real Madrid: the right move?
 
-About 1,300 words, 8 to 9 minutes. Read it calmly, as if you were explaining it to a friend.
+About 1,050 words, 7 to 8 minutes. Read it calmly, as if you were explaining it to a friend.
 A blank line means a short pause. **[CLIP]** means stop talking: the clip plays there.
 If you make a mistake, wait two seconds and say the sentence again. I will cut it.
 
@@ -30,8 +30,8 @@ When the manager of Real Madrid was asked how he felt about him, he said this.
 
 So is this the right move?
 Three questions. Why did he really leave? What happens to teenagers who go to Real Madrid?
-And if you were sitting at his kitchen table, what would you tell him to do?
-I'll give you my answer at the end. And it is not the one I started with.
+And what has to happen for this to work?
+At the end, you decide.
 
 ## 2. How good is he?
 
@@ -119,8 +119,8 @@ Every big club in Europe wanted him. His name was Martin Ødegaard.
 And the plan was almost the same.
 Train with the stars. Play for Castilla.
 
-It sounds perfect. It was a trap.
-He trained with one team, and played with another. He belonged to neither.
+It sounds perfect. It did not feel that way.
+He trained with one team, and played with another.
 Years later he wrote that he had felt like an outsider.
 That he became careful. That he had started worrying about mistakes, instead of playing his own game.
 
@@ -134,13 +134,12 @@ He had to go to Lyon, on loan, to find football.
 Mastantuono, from Argentina. Signed at seventeen.
 Today he is on loan at Fiorentina.
 
-Do you see the pattern?
-These boys were not bad. Every one of them could play.
-Madrid just keeps buying the next one before the last one has finished growing.
+Three teenagers. Three big signings.
+And all three had to leave Madrid, on loan, to play.
 
 ## 6. The other side
 
-But let's be fair. Because there is another story.
+But there is another story.
 
 In 2018, a boy came from Brazil, for forty-five million euros. People laughed at his finishing.
 They sent him to Castilla.
@@ -149,50 +148,43 @@ And they never sent him back.
 
 That was Vinícius Júnior.
 
-So the door is real. It is narrow, but it is real.
+So it has been done. From Castilla, to the first team, to stay.
 
-And there is something else that nobody in England wants to say.
+And there is something else.
 Castilla is not a youth team. It plays in a proper league, against grown men, with points and relegation.
-At United, he had already beaten the boys. Twenty-eight goals. What was left to learn there?
+At United, he had been playing against boys. Twenty-eight goals in one season.
 
 One more thing. When Ødegaard was asked, he did not regret it.
 He said it is a massive part of who he is today.
 
-## 7. So what would I tell him?
+## 7. Two lists
 
-So here I am, at the kitchen table.
+So put it all on one table. Two lists.
 
-When I started this, my answer was simple. Madrid. Of course it's Madrid. You don't say no to Madrid.
-
-But look at what he left.
-A club that knew him since he was a child.
+On the first list, what he left.
+A club that already knew him.
 A manager who protected him in public.
-And a debut that was one evening away.
+And a debut that, according to ESPN, was one evening away.
 
-And look at who stands in front of him now.
-Mbappé. Vinícius. Rodrygo. Endrick. Diomande. All of them forwards. All of them already there.
+On the second list, what he gets.
+A three-year contract with Real Madrid.
+Football against grown men, at sixteen.
+And a path that Vinícius Júnior has already walked.
 
-So my answer is no.
-Not "never". Not yet.
-It is the right club, two years too early.
-I would have told him: stay. Play your twenty minutes. Then play forty. Go to Madrid at eighteen, as a player they need, and not as a boy they collect.
+But look at who stands in front of him.
+Mbappé. Vinícius. Rodrygo. Endrick. Diomande. All of them forwards.
 
-But he has gone. So here is what I would tell him today.
-
-One. Live with Castilla, not with the stars. Be in that dressing room every day. That is the mistake Ødegaard's story warns you about.
-Two. Count the minutes, not the likes. If you are not starting most weeks by next winter, ask for a loan. One loan. To one club. For a full season.
-And three. Let the football be the loudest thing about you. For a year, nobody should know your agent's name.
-
-If he does those three things, this could still become the best decision of his life.
+So from here, watch three things.
+One. Does he live with Castilla, or does he train in one place and play in another? That was the part Ødegaard struggled with.
+Two. How many minutes does he get? That is what the whole argument at United was about.
+And three. If the minutes don't come, is there a loan? Because that is where Ødegaard, Endrick and Mastantuono all ended up.
 
 ## 8. The last line
 
-In September, he wanted twenty minutes.
+In September, his side asked for twenty minutes.
 Real Madrid have given him three years.
 
-And I still think the twenty minutes were worth more.
-
-But maybe I'm wrong. So tell me.
+So now it's your turn.
 You are sixteen. Real Madrid is on the phone. Your debut at Manchester United is tonight.
 Which one do you pick?
 
@@ -217,9 +209,9 @@ If you cannot find one, tell me the number and I will rewrite that part without 
 
 ## Titles
 
-1. **JJ Gabriel Just Made a Huge Mistake (Or Did He?)**
+1. **Why JJ Gabriel Walked Out on Man United**
 2. **He Left Man United for the Third Division** (recommended: true, strange, and nobody else frames it this way)
-3. **Real Madrid Collect Wonderkids. He's Next.**
+3. **What Happens to Teenagers at Real Madrid?**
 
 ## Facts and sources
 
@@ -245,4 +237,4 @@ Checked on 31 December 2026. I could read search summaries of these articles, no
 | Endrick at Lyon on loan; Mastantuono at Fiorentina until June 2027 | Yahoo Sports, Sports Mole, December 2026 |
 | Madrid's forwards | realmadrid.com squad numbers |
 
-Left out on purpose: gossip about his family and his name. He is 16, and the criticism in the script is of the adults and the decision, not of him.
+Left out on purpose: gossip about his family and his name. He is 16, and the script gives no opinion on him or on the move: it shows both sides and lets the viewer decide.

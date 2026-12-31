@@ -112,7 +112,7 @@ Reference frames from the user's examples are in `docs/style-refs/` (ex1: channe
   2. "But here is the strangest part", the stakes, and three questions the film will answer. All inside 90 s.
   3. The evidence in order, each piece worse than the last. Then "but this is not the first time": the pattern behind it.
   4. The reversal: the real cause is not the one everybody names. Then the other side, fairly.
-  5. A verdict that answers the opening line, and one question for the comments.
+  5. No opinion in the user's voice (user's choice): no verdict, no "I think". Put both sides next to each other, come back to the opening line, and let the viewer decide with one question for the comments.
   Real quotes carry the turns, with name, place and date. Dry jokes are welcome, childish ones are not.
 - **News Shorts (second type of football Short):** 30–40 s, about 90–110 words, on something from the last day or two, in the user's voice. The strangest true fact first, then the context, the twist, and a question people want to argue about. Real pictures nearly all the way, a new one every 1–3 s, with short uppercase captions in a rounded box. No cartoon animation. Check every fact in two sources: "reported" is not "confirmed".
 - **Facts:** research every claim in several current sources and list them in `PUBLISHING.md`. Transcripts from the user are for ideas only: do not copy them, and check their claims.
