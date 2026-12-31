@@ -6,7 +6,7 @@ usage: captions_word.py timing.json out.ass [y_centre_px]
 import json, sys
 
 timing, out = sys.argv[1:3]
-Y = int(sys.argv[3]) if len(sys.argv) > 3 else 1240
+Y = int(sys.argv[3]) if len(sys.argv) > 3 else 1360
 words = json.load(open(timing))["words"]
 
 
