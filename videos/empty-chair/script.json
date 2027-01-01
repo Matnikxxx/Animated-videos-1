@@ -1,0 +1,217 @@
+{
+ "engine": "kokoro",
+ "kokoro_voice": "am_puck",
+ "kokoro_speed": 1.0,
+ "lines": [
+  {
+   "id": 0,
+   "text": "In this town, every house has one empty chair. And every night, something sits in it.",
+   "gap": 0.25
+  },
+  {
+   "id": 1,
+   "text": "You see, nobody ever sees it. The chair just moves. The soup just goes down.",
+   "gap": 0.2
+  },
+  {
+   "id": 2,
+   "text": "At our house, it even does the dishes.",
+   "gap": 0.3
+  },
+  {
+   "id": 3,
+   "text": "There's only one rule. Never talk to the chair.",
+   "gap": 0.25
+  },
+  {
+   "id": 4,
+   "text": "Because it comes in with the fog. And the fog takes people.",
+   "gap": 0.35
+  },
+  {
+   "id": 5,
+   "text": "But here's the weird part. Ask who it took, and nobody can name a single person.",
+   "gap": 0.4
+  },
+  {
+   "id": 6,
+   "text": "Me? I forget everything. Names. Shoes. My own birthday. Twice.",
+   "gap": 0.15
+  },
+  {
+   "id": 7,
+   "text": "The kids call me Goldfish.",
+   "gap": 0.2
+  },
+  {
+   "id": 8,
+   "text": "So I write it all on my arms. And every morning, I copy it again. Even the bits I don't understand.",
+   "gap": 0.25
+  },
+  {
+   "id": 9,
+   "text": "Like this one. Save the crusts for Pip.",
+   "gap": 0.35
+  },
+  {
+   "id": 10,
+   "text": "I don't know any Pip.",
+   "gap": 0.25
+  },
+  {
+   "id": 11,
+   "text": "I showed Mom once. She cried. She didn't know why.",
+   "gap": 0.4
+  },
+  {
+   "id": 12,
+   "text": "I've also got two toothbrushes. I thought I was just fancy.",
+   "gap": 0.4
+  },
+  {
+   "id": 13,
+   "text": "Then came the big fog. And this time, it didn't stop at the lake.",
+   "gap": 0.25
+  },
+  {
+   "id": 14,
+   "text": "The mayor switched on a giant fan. It blew the fog right over him.",
+   "gap": 0.3
+  },
+  {
+   "id": 15,
+   "text": "And then nobody could remember who the mayor was. We just had a really big hat.",
+   "gap": 0.3
+  },
+  {
+   "id": 16,
+   "text": "The firemen ran in. A minute later, people were asking why we had a fire truck.",
+   "gap": 0.35
+  },
+  {
+   "id": 17,
+   "text": "Dad carried me up to the roof. He gave me his jacket, and he went back for Mom.",
+   "gap": 0.45
+  },
+  {
+   "id": 18,
+   "text": "I waited. Then I looked down.",
+   "gap": 0.35
+  },
+  {
+   "id": 19,
+   "text": "There was a man in the fog, waving at me. I didn't know him.",
+   "gap": 0.5
+  },
+  {
+   "id": 20,
+   "text": "But I was wearing his jacket.",
+   "gap": 0.55
+  },
+  {
+   "id": 21,
+   "text": "So I read my arm. Plaid shirt. Bad pancakes. Dad.",
+   "gap": 0.3
+  },
+  {
+   "id": 22,
+   "text": "Dad!",
+   "gap": 0.4
+  },
+  {
+   "id": 23,
+   "text": "And just like that, I knew him.",
+   "gap": 0.35
+  },
+  {
+   "id": 24,
+   "text": "The fog never took anybody. It made us forget them. And when you're forgotten, nobody can see you.",
+   "gap": 0.25
+  },
+  {
+   "id": 25,
+   "text": "Not even if you're standing right there. Screaming.",
+   "gap": 0.45
+  },
+  {
+   "id": 26,
+   "text": "So I ran to the school, and I grabbed the loudspeaker. Mayor! Nothing.",
+   "gap": 0.25
+  },
+  {
+   "id": 27,
+   "text": "Then I found it, on my left elbow. Big hat. Gary.",
+   "gap": 0.2
+  },
+  {
+   "id": 28,
+   "text": "Gary!",
+   "gap": 0.3
+  },
+  {
+   "id": 29,
+   "text": "And there was Gary.",
+   "gap": 0.25
+  },
+  {
+   "id": 30,
+   "text": "I read both arms. I read both legs. And they walked out of the fog, one by one.",
+   "gap": 0.5
+  },
+  {
+   "id": 31,
+   "text": "That night, we ate our soup. And the chair moved.",
+   "gap": 0.4
+  },
+  {
+   "id": 32,
+   "text": "The soup went down. The dishes started.",
+   "gap": 0.35
+  },
+  {
+   "id": 33,
+   "text": "And I thought, what kind of monster does the dishes?",
+   "gap": 0.5
+  },
+  {
+   "id": 34,
+   "text": "So I looked at my arm. And I broke the only rule.",
+   "gap": 0.5
+  },
+  {
+   "id": 35,
+   "text": "Pip?",
+   "gap": 0.9
+  },
+  {
+   "id": 36,
+   "text": "She had soap up to her elbows. She was my sister.",
+   "gap": 0.5
+  },
+  {
+   "id": 37,
+   "text": "Four years. Every single night, she came home, and sat down right next to us. And we never said hello.",
+   "gap": 0.5
+  },
+  {
+   "id": 38,
+   "text": "Now, all over town, people sit by the empty chair, and try every name they can think of.",
+   "gap": 0.2
+  },
+  {
+   "id": 39,
+   "text": "Mrs. Ott got hers at four in the morning. It was Steve.",
+   "gap": 0.35
+  },
+  {
+   "id": 40,
+   "text": "I still forget everything. But not Pip.",
+   "gap": 0.3
+  },
+  {
+   "id": 41,
+   "text": "She wrote it on my forehead.",
+   "gap": 0.8
+  }
+ ]
+}
