@@ -1,0 +1,177 @@
+{
+ "engine": "kokoro",
+ "kokoro_voice": "am_puck",
+ "kokoro_speed": 1.0,
+ "lines": [
+  {
+   "id": 0,
+   "text": "In this town, you sleep tied to your bed. Because if the knot slips, you get up, and you walk.",
+   "gap": 0.25
+  },
+  {
+   "id": 1,
+   "text": "Last year, my grandpa walked out the door. And he never came back.",
+   "gap": 0.35
+  },
+  {
+   "id": 2,
+   "text": "You see, everybody here sleepwalks. The baker. The teacher. Even the dog.",
+   "gap": 0.2
+  },
+  {
+   "id": 3,
+   "text": "Before the ropes, you'd wake up with mud on your toes, and no idea why. And our spoons kept disappearing. Even mine, with the bite marks.",
+   "gap": 0.3
+  },
+  {
+   "id": 4,
+   "text": "Then we lost Grandpa. So now there's one rule. Nobody sleeps without a rope. Not even for a nap.",
+   "gap": 0.35
+  },
+  {
+   "id": 5,
+   "text": "But here's the weird part. At night, our kitchen tap hums. Always the same song. Dad says it's air in the pipes.",
+   "gap": 0.35
+  },
+  {
+   "id": 6,
+   "text": "And me? I've got it worst. One rope does nothing. I walked with the bed on my back.",
+   "gap": 0.15
+  },
+  {
+   "id": 7,
+   "text": "So I get nine ropes, two padlocks, and a piano.",
+   "gap": 0.2
+  },
+  {
+   "id": 8,
+   "text": "The kids at school call me Nine Knots.",
+   "gap": 0.25
+  },
+  {
+   "id": 9,
+   "text": "Grandpa never laughed. He just said, your feet know something you don't.",
+   "gap": 0.4
+  },
+  {
+   "id": 10,
+   "text": "Then came the rain. Eleven days of it.",
+   "gap": 0.2
+  },
+  {
+   "id": 11,
+   "text": "And up on the hill is the old dam. It holds back a whole lake. And nobody ever fixes it.",
+   "gap": 0.3
+  },
+  {
+   "id": 12,
+   "text": "On Sunday, it cracked.",
+   "gap": 0.45
+  },
+  {
+   "id": 13,
+   "text": "The mayor came with his cement truck. The cement washed away.",
+   "gap": 0.15
+  },
+  {
+   "id": 14,
+   "text": "The strongest man in town pushed. The crack got longer.",
+   "gap": 0.2
+  },
+  {
+   "id": 15,
+   "text": "So everybody ran. But the bridge was already gone.",
+   "gap": 0.35
+  },
+  {
+   "id": 16,
+   "text": "I looked up at the crack. There, in the old wall, was a spoon.",
+   "gap": 0.25
+  },
+  {
+   "id": 17,
+   "text": "My spoon. With the bite marks.",
+   "gap": 0.4
+  },
+  {
+   "id": 18,
+   "text": "The wall was full of them. Spoons. Mud. Little finger marks.",
+   "gap": 0.25
+  },
+  {
+   "id": 19,
+   "text": "And then I got it. We weren't getting lost at night. We were going to work.",
+   "gap": 0.25
+  },
+  {
+   "id": 20,
+   "text": "Every night, the whole town got up, fast asleep, and fixed the dam. And a year ago, we tied everybody up.",
+   "gap": 0.45
+  },
+  {
+   "id": 21,
+   "text": "Awake, nobody knew how. So I grabbed the mayor's loudspeaker, and said the worst thing you can say here.",
+   "gap": 0.2
+  },
+  {
+   "id": 22,
+   "text": "Cut the ropes! Everybody, go to sleep!",
+   "gap": 0.35
+  },
+  {
+   "id": 23,
+   "text": "Have you ever tried to fall asleep in a flood? It's really hard.",
+   "gap": 0.2
+  },
+  {
+   "id": 24,
+   "text": "I counted sheep. Nothing.",
+   "gap": 0.25
+  },
+  {
+   "id": 25,
+   "text": "And then a pipe began to hum. The song from our tap.",
+   "gap": 0.25
+  },
+  {
+   "id": 26,
+   "text": "Up here, I knew it. It was Grandpa's bedtime song. And that one knocks me out in three seconds.",
+   "gap": 0.2
+  },
+  {
+   "id": 27,
+   "text": "One. Two.",
+   "gap": 0.8
+  },
+  {
+   "id": 28,
+   "text": "When I woke up, it was morning. The whole town was on the dam, in pyjamas, covered in mud. And the crack was gone.",
+   "gap": 0.35
+  },
+  {
+   "id": 29,
+   "text": "Then we found a little iron door. Behind it was a big wheel. And holding the wheel was Grandpa.",
+   "gap": 0.35
+  },
+  {
+   "id": 30,
+   "text": "He'd sleepwalked to work, like always. But nobody else came. And if he let go, the whole dam would open.",
+   "gap": 0.25
+  },
+  {
+   "id": 31,
+   "text": "So he held on. For a year. He ate fish. And he sang into the pipe.",
+   "gap": 0.4
+  },
+  {
+   "id": 32,
+   "text": "Now Grandpa sings to the whole town, every night.",
+   "gap": 0.25
+  },
+  {
+   "id": 33,
+   "text": "But all the spoons are in the dam. So in this town, you eat soup with a fork.",
+   "gap": 0.3
+  }
+ ]
+}

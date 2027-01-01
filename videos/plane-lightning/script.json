@@ -1,0 +1,87 @@
+{
+ "engine": "kokoro",
+ "kokoro_voice": "am_puck",
+ "kokoro_speed": 1.0,
+ "lines": [
+  {
+   "id": 0,
+   "text": "In a few seconds, lightning is going to hit your plane. And it won't be the storm's fault.",
+   "gap": 0.3
+  },
+  {
+   "id": 1,
+   "text": "You're in the window seat. There are tons of fuel in that wing.",
+   "gap": 0.2
+  },
+  {
+   "id": 2,
+   "text": "And this plane isn't made of metal. It's carbon fibre. Lightning can burn a hole in that.",
+   "gap": 0.25
+  },
+  {
+   "id": 3,
+   "text": "Outside, the tip of the wing begins to glow.",
+   "gap": 0.5
+  },
+  {
+   "id": 4,
+   "text": "Bang.",
+   "gap": 0.5
+  },
+  {
+   "id": 5,
+   "text": "Thirty thousand amps, straight into the nose. Five times hotter than the surface of the sun.",
+   "gap": 0.25
+  },
+  {
+   "id": 6,
+   "text": "So why are you still breathing?",
+   "gap": 0.3
+  },
+  {
+   "id": 7,
+   "text": "Look under the paint. There's a skin of copper, as thin as foil.",
+   "gap": 0.2
+  },
+  {
+   "id": 8,
+   "text": "The lightning takes the easy way. It races around you, not through you. Past your window. Over the fuel. And off the tail.",
+   "gap": 0.3
+  },
+  {
+   "id": 9,
+   "text": "Your coffee didn't even spill.",
+   "gap": 0.35
+  },
+  {
+   "id": 10,
+   "text": "But here's the strange part. A moment ago, there was no lightning in that cloud.",
+   "gap": 0.2
+  },
+  {
+   "id": 11,
+   "text": "Just charge, with nowhere to go. Then your plane flew into it.",
+   "gap": 0.2
+  },
+  {
+   "id": 12,
+   "text": "The charge crowds onto its sharp ends, until the air tears open.",
+   "gap": 0.25
+  },
+  {
+   "id": 13,
+   "text": "About nine times out of ten, the plane doesn't get hit by lightning. It starts it.",
+   "gap": 0.3
+  },
+  {
+   "id": 14,
+   "text": "It happens to every airliner about once a year.",
+   "gap": 0.2
+  },
+  {
+   "id": 15,
+   "text": "So when the wing begins to glow, don't blame the storm.",
+   "gap": 0.3
+  }
+ ]
+}
