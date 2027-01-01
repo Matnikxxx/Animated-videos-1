@@ -1,0 +1,77 @@
+{
+ "engine": "kokoro",
+ "kokoro_voice": "am_puck",
+ "kokoro_speed": 1.0,
+ "lines": [
+  {
+   "id": 0,
+   "text": "Thirty metres out. He doesn't look up. And he scores. In his own net.",
+   "gap": 0.25
+  },
+  {
+   "id": 1,
+   "text": "It's the longest own goal in the Premier League for six years.",
+   "gap": 0.25
+  },
+  {
+   "id": 2,
+   "text": "Boxing Day. Villa Park. Leeds are one nil down. And Ilia Gruev gets the ball.",
+   "gap": 0.25
+  },
+  {
+   "id": 3,
+   "text": "So he does the safest thing in football. He passes back to his keeper.",
+   "gap": 0.2
+  },
+  {
+   "id": 4,
+   "text": "But the keeper isn't there.",
+   "gap": 0.35
+  },
+  {
+   "id": 5,
+   "text": "James Trafford has moved to the side of his goal.",
+   "gap": 0.15
+  },
+  {
+   "id": 6,
+   "text": "That's normal now. Keepers step out wide, to give the team one more man to pass to.",
+   "gap": 0.2
+  },
+  {
+   "id": 7,
+   "text": "It works. As long as everybody looks first.",
+   "gap": 0.3
+  },
+  {
+   "id": 8,
+   "text": "Gruev aims for the middle. Trafford turns. He runs. Too late. Two nil.",
+   "gap": 0.3
+  },
+  {
+   "id": 9,
+   "text": "Here's the crazy part. Opta checked every normal goal in the league this season. Only three came from further out.",
+   "gap": 0.3
+  },
+  {
+   "id": 10,
+   "text": "And the last own goal from further away? December, twenty twenty. Romaine Sawyers, for West Brom.",
+   "gap": 0.2
+  },
+  {
+   "id": 11,
+   "text": "Guess who they were playing. Leeds.",
+   "gap": 0.35
+  },
+  {
+   "id": 12,
+   "text": "So six years ago, Leeds got the gift. On Boxing Day, they gave it back.",
+   "gap": 0.25
+  },
+  {
+   "id": 13,
+   "text": "But whose fault was it? The man who didn't look? Or the keeper who wasn't home?",
+   "gap": 0.3
+  }
+ ]
+}
