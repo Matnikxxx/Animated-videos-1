@@ -42,7 +42,7 @@ def spl(P_): # smooth closed outline through the points
         for t in np.linspace(0,1,10,endpoint=False): out_.append(.5*((2*b)+(-a+c)*t+(2*a-5*b+4*c-d)*t*t+(-a+3*b-3*c+d)*t**3))
     return np.array(out_)
 half=[(0,-392),(70,-400),(128,-430),(240,-392),(330,-340),(392,-240),(452,-110),(470,-60),(400,-20),(330,12),(296,-60),(284,-110),(282,60),(292,260),(300,430),(296,470),(150,486),(0,490)]; out_=half+[(-x,y) for x,y in half[::-1][1:-1]]
-an=-.075; R_=np.array([[math.cos(an),math.sin(an)],[-math.sin(an),math.cos(an)]]); SX,SY,SK=1478,415,.86; wp=spl(out_)@R_*SK+(SX,SY); m=np.zeros((H,W),np.float32); cv2.fillPoly(m,[(wp*16).astype(np.int32)],1.,cv2.LINE_AA,4)
+an=-.075; R_=np.array([[math.cos(an),math.sin(an)],[-math.sin(an),math.cos(an)]]); SX,SY,SK=1478,355,.80; wp=spl(out_)@R_*SK+(SX,SY); m=np.zeros((H,W),np.float32); cv2.fillPoly(m,[(wp*16).astype(np.int32)],1.,cv2.LINE_AA,4)
 lx=((xx-SX)*math.cos(an)+(yy-SY)*math.sin(an)*1)/SK; ly=(-(xx-SX)*math.sin(an)+(yy-SY)*math.cos(an))/SK
 hm=np.zeros((H,W),np.float32); w1=fbm(); w2=fbm()
 for cx,sl,am,f in ((-210,.25,26,26),(-120,-.10,20,30),(30,.06,24,34),(150,-.18,26,28),(235,.12,22,24)): hm+=am*np.exp(-((lx-cx-sl*ly-60*(w1-.5))/f)**2)*np.clip((ly+330)/420,0,1)
@@ -59,5 +59,5 @@ base=him.astype(np.float32)/255; lum=base.mean(2,keepdims=True); lit=255*base**.
 rl=np.clip(face-np.roll(cv2.GaussianBlur(face,(0,0),18),-22,1),0,1)[...,None]; lit=scr(lit,rl*np.array([20,105,255],np.float32)*1.05)
 im=lit*(1-B[...,None])+bg*B[...,None]; im=scr(im,cv2.GaussianBlur(bg*B[...,None],(0,0),45)*.16); im=np.clip(im,0,255).astype(np.uint8)
 sp=fx('3463_154.png',620,700,-10)*1.3*np.clip((xx-900)/150,0,1)[...,None]; im=scr(im.astype(np.float32),sp).astype(np.uint8)
-glowtext(im,'WHY?!',1880,700,330,'#ffe21f','r',26)
+glowtext(im,'WHY',1880,555,265,'#ffffff','r',24); glowtext(im,'MADRID?!',1880,775,265,'#ffe21f','r',24)
 cv2.imwrite(S+'tC.png',im); cv2.imwrite(S+'tC.jpg',im,[1,95])
