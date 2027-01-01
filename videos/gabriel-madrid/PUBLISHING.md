@@ -113,7 +113,7 @@ Licences: http://creativecommons.org/publicdomain/zero/1.0/deed.en, http://www.g
 - The Carrick line from March ("He's not allowed. He's too young.") is shown as a quote, because there was no clip of it.
 - Gabriel is a minor. The film has no family gossip and no opinion on him. Keep the comments moderated.
 - Made for kids: No. Language: English. Upload `output/gabriel-madrid.srt` as the subtitles.
-- Three thumbnails: `gabriel-madrid_thumbnail_jj.jpg` (Gabriel himself, the user's choice; the face is a frame of his own farewell video, so it carries the same claim risk as the clips), `gabriel-madrid_thumbnail.jpg` (Mourinho, free-licence photo) and `gabriel-madrid_thumbnail_b.jpg`. Use "Test & compare". The small figure in the Mourinho one is a silhouette, not a photo of Gabriel.
+- Three thumbnails: `gabriel-madrid_thumbnail_jj.jpg` (Gabriel himself, the user's choice; the face is a frame of his own farewell video, so it carries the same claim risk as the clips; the plain burning No. 10 shirt is drawn in code and the fire is Mixkit stock video 48288, 52304, 45676, 48299 and 3463), `gabriel-madrid_thumbnail.jpg` (Mourinho, free-licence photo) and `gabriel-madrid_thumbnail_b.jpg`. Use "Test & compare". The small figure in the Mourinho one is a silhouette, not a photo of Gabriel.
 
 ## Search keywords
 jj gabriel, jj gabriel real madrid, jj gabriel manchester united, real madrid castilla, mourinho jj gabriel, martin odegaard real madrid, endrick lyon, mastantuono fiorentina, carrick jj gabriel, gary neville jj gabriel
