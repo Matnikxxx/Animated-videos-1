@@ -196,6 +196,8 @@ Tell me in the comments: are they safe, yes or no?
 
 ## Clips to send me
 
+### The three quotes
+
 Save the video without a TikTok logo if you can. A few seconds each is enough.
 
 | | Who | What to look for | Where to search |
@@ -206,3 +208,23 @@ Save the video without a TikTok logo if you can. A few seconds each is enough.
 
 If you can't find one, tell me. I will show the quote as text, and you read one extra line.
 These clips belong to the club, the broadcaster or the podcast, so a copyright claim is possible. That is your risk to accept, as before.
+
+### Real footage for the rest of the film (new)
+
+The film should show the real team, not stock clips. I use as many real free-licence photos and videos as I can find. The shots below would fill the gaps. 5 to 15 seconds each is enough, in the best quality you can get, without a watermark.
+
+| | Shot | Where it plays | What to search |
+|---|---|---|---|
+| A | The team bus arriving at Old Trafford, or players walking in | Part 1 and part 7 | "Man Utd arrive Old Trafford" |
+| B | Players training at Carrington | Part 3 | "Man Utd training December 2026" |
+| C | Pochettino walking, clapping or talking at training | Part 2 and part 3 | "Pochettino training Man Utd" |
+| D | Fans outside Old Trafford, singing or leaving early | Part 2 | "Old Trafford fans walk in", "fans leaving Old Trafford" |
+| E | Players thanking the fans after the final whistle, not the goals | Part 3 | "Man Utd players full time fans" |
+| F | Players getting out of cars or signing shirts | Part 4 | "Man Utd players leaving Carrington" |
+
+**Safest first:**
+1. Videos you film yourself, or a fan's video when the fan says yes in writing. Keep the message.
+2. YouTube videos with a Creative Commons licence: search, then Filters, then "Creative Commons". Use them only if the channel filmed the video itself, and send me the link so that I can credit it.
+3. Clips from the club, Sky, TNT or a podcast. These are not free of copyright, even when they show training, a bus or a celebration. A claim or a strike is possible, so we use few of them, keep them short and talk over them.
+
+Goals and match play stay out completely.
