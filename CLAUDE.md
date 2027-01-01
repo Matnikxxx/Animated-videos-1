@@ -63,6 +63,12 @@ Reference frames from the user's examples are in `docs/style-refs/` (ex1: channe
 - Style: semi-realistic 3D CGI. Every shot is 3D: no still pictures or AI pictures, also not as backgrounds (the user disliked them in the heart video).
 - Captions: `tools/captions.py`, 1–3 words, white with yellow keywords.
 - **3D quality (the user called the first smooth-finger version low quality):** use real scanned materials, models and light from Poly Haven (CC0), soft shadows and ambient occlusion, as in `videos/smooth-finger/real.js`. No plain single-colour walls, boxy houses or ball-shaped trees.
+- **People and models must look better than in `videos/haunted-house` (user's feedback: "the models look a bit not nice").** What was wrong there: hair like a hard black helmet with a jagged edge, eyebrows as thin black lines, waxy skin, skin showing through the shirt, arms held stiffly away from the body, people burned white by lamps. From now on:
+  - Hair: soft strands or layered hair cards with smooth, see-through edges and a natural hairline. Full, soft eyebrows. No hard cut-out (`alphaTest`) edges in a close-up.
+  - Skin: fine pores, uneven shine, light glowing softly through ears and nose, wet eyes with a reflection. Clothes: real fabric texture, seams and folds, and no body showing through.
+  - Natural poses with relaxed arms and weight on the feet. Every important object has rounded edges, small details and wear, with no plain shapes.
+  - Render at a higher resolution than 1080×1920 and scale down, with soft shadows, light bounced from the surroundings, and no burned-out faces.
+  - **Gate before the full render:** make a full-size test still of the main person's face, of the whole body and of each important object. Fix them until they look right next to a good 3D animated film, then build the scenes. If a close-up of a face still looks cheap, change the model or film that moment from behind, from further away or on the hands.
 - Two render faults to look for: one over-bright pixel that the glow pass turns into a white ball (clamp the picture before the glow), and see-through sprites such as steam that the ambient-occlusion pass draws as dark blocks (set `isPoints = true` on them).
 - Also: labels, badges and a gauge.
 - **Two types.** The normal "how it works" explainer, and the **story educational** video, made when the user says "create a story educational vid for channel 1". Both follow the Shorts rules above.
