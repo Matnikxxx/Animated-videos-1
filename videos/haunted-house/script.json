@@ -1,0 +1,92 @@
+{
+ "engine": "kokoro",
+ "kokoro_voice": "am_puck",
+ "kokoro_speed": 1.0,
+ "lines": [
+  {
+   "id": 0,
+   "text": "You wake up at three in the morning, and somebody is standing at the end of your bed.",
+   "gap": 0.3
+  },
+  {
+   "id": 1,
+   "text": "You can't move. You blink. And it's gone.",
+   "gap": 0.34
+  },
+  {
+   "id": 2,
+   "text": "You live alone.",
+   "gap": 0.47
+  },
+  {
+   "id": 3,
+   "text": "Then come the footsteps upstairs. And a headache that won't stop.",
+   "gap": 0.21
+  },
+  {
+   "id": 4,
+   "text": "Even the alarm in the hall keeps beeping, so you pull out the battery.",
+   "gap": 0.34
+  },
+  {
+   "id": 5,
+   "text": "But here's the strange part. The moment you go outside, you feel fine.",
+   "gap": 0.34
+  },
+  {
+   "id": 6,
+   "text": "In nineteen twelve, a family had the same ghosts. Then somebody checked their furnace.",
+   "gap": 0.3
+  },
+  {
+   "id": 7,
+   "text": "So check yours. This flame should be blue. It's yellow.",
+   "gap": 0.26
+  },
+  {
+   "id": 8,
+   "text": "And a bird has built a nest in the pipe that takes the fumes outside.",
+   "gap": 0.26
+  },
+  {
+   "id": 9,
+   "text": "So they come back in. You can't see it. You can't smell it. Carbon monoxide.",
+   "gap": 0.34
+  },
+  {
+   "id": 10,
+   "text": "You breathe it in, and it steals oxygen's seat on your red blood cells.",
+   "gap": 0.26
+  },
+  {
+   "id": 11,
+   "text": "So your brain is running out of oxygen. And a starving brain can see things that aren't there.",
+   "gap": 0.38
+  },
+  {
+   "id": 12,
+   "text": "That was never a ghost. That was you, being poisoned.",
+   "gap": 0.38
+  },
+  {
+   "id": 13,
+   "text": "So you crawl. The stairs. The door. Air.",
+   "gap": 0.51
+  },
+  {
+   "id": 14,
+   "text": "And the footsteps stop.",
+   "gap": 0.42
+  },
+  {
+   "id": 15,
+   "text": "Your house was never haunted. But something in it was trying to save you.",
+   "gap": 0.38
+  },
+  {
+   "id": 16,
+   "text": "You took out its battery.",
+   "gap": 0.59
+  }
+ ]
+}
