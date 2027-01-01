@@ -26,5 +26,5 @@ if __name__ == '__main__':
         assert t == '1\n00:00:00,000 --> 00:00:00,700\nOne day.\n\n2\n00:00:00,700 --> 00:00:01,400\nThen\n\n3\n01:01:01,500 --> 01:01:02,400\nrain\n', t
         print('ok')
     else:
-        words = json.load(open(sys.argv[1]))['words']; text = srt(words, int(sys.argv[3]) if len(sys.argv) > 3 else 24)
+        tm = json.load(open(sys.argv[1])); words = sorted(tm['words'] + tm.get('clipwords', []), key=lambda w: w['s']); text = srt(words, int(sys.argv[3]) if len(sys.argv) > 3 else 24)
         open(sys.argv[2], 'w').write(text); print(text.count('-->'), 'cues')

@@ -216,6 +216,7 @@ Checked on 31 December 2026. I could read search summaries of these articles, no
 
 | Claim | Where |
 |---|---|
+| Signing announced by Real Madrid on 31 December 2026, subject to international clearance | Infobae, Milenio, Yahoo Sports, Sports Illustrated |
 | Deal agreed between the clubs, sell-on clause, Madrid player from 1 January, not announced by the clubs yet | ESPN (story 50929590), Sky Sports (13628940), Flashscore, Fabrizio Romano |
 | Three-year contract, the maximum at 16 | BBC through Yahoo Sports, Sky Sports |
 | About £300,000 under standard rules; seven-figure fee reported, exact amount unknown | The Athletic through Goal, Daily Mirror through Sky Sports |

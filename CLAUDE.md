@@ -109,6 +109,8 @@ Reference frames from the user's examples are in `docs/style-refs/` (ex1: channe
   - Real photos and real video fill nearly every shot. Mix full-frame shots, framed clips on a plain dark or light background, cut-out people, dark frames with one big number, league tables, short on-screen quotes and simple tactics boards. One accent colour and two typefaces for each film. No cartoon props, no anime, no toy-like 3D.
   - About 15 cuts a minute, slower for weighty lines. Vary the layout, size and movement so that no two shots in a row feel the same. Small uneven camera moves, light film grain, hard cuts on words, and silence before a big line.
   - **Never use the same picture twice in a video, or a picture from an earlier video.** Collect them all before editing and list them in the video's folder.
+  - **How to build it:** write `film.py` on top of `videos/_shared/doc.py` (shots on the spoken word, photo and clip moves, cut-outs, quotes, name tags, captions), as in `videos/gabriel-madrid`. Look at `film.py board` first: check every face is in the frame, no stock clip shows the wrong sport, and no shot starts empty. Render four parts to four different files.
+  - **Thumbnail code:** `videos/gabriel-madrid/thumbs.py`.
 - **Long-form script:** about 10 minutes.
   1. A contradiction in the first 5 s ("How does the best goalkeeper in Europe lose his place?"), then the proof.
   2. "But here is the strangest part", the stakes, and three questions the film will answer. All inside 90 s.
