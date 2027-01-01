@@ -26,37 +26,34 @@ L_=np.zeros((H,W),np.float32); bolt(620,0,0,9); bolt(180,0,0,6); G=cv2.GaussianB
 g=np.clip((yy-800)/280,0,1); n=fbm(); fire=np.clip((n-.38)*3.4,0,1)*g; im=np.clip(im*(1-g[...,None]*.55)+fire[...,None]*np.array([20,90,255],np.float32),0,255).astype(np.uint8)
 a=cv2.imread(S+'ph/ode_cas.cut.png',-1); a=a[:int(a.shape[0]*.74)]; s=1120/a.shape[0]; print('scale',s); a=cv2.resize(a,None,fx=s,fy=s,interpolation=cv2.INTER_LANCZOS4); a[...,:3]=grade(a[...,:3],1.15,(.95,.95,1)); a=rim(a,(30,90,255),-1); a=rim(a,(255,170,90),1); over(im,a,W*.79-a.shape[1]/2,0)
 glowtext(im,'THEY SAID',60,230,190,'#ffffff'); glowtext(im,'THIS BEFORE',60,430,190,'#ffe03a'); cv2.imwrite(S+'tB.jpg',cv2.resize(im,(1280,720),interpolation=cv2.INTER_AREA),[1,95])
-# C: Gabriel himself (a frame of his own farewell video, supplied by the user) and an empty red No. 10 shirt on fire. Fire is real footage from Mixkit
+# C: Gabriel himself (a frame of his own farewell video, supplied by the user) and red glass smashing open onto white and gold light. Sparks are real footage from Mixkit
 r=np.random.default_rng(11); k=1.17; OX,OY=-235,0; P=cv2.imread(S+'ph/jj.jpg'); M=np.float32([[k,0,OX],[0,k,OY]]); him=cv2.warpAffine(P,M,(W,H),flags=cv2.INTER_LANCZOS4)
 cut=cv2.imread(S+'ph/jj.cut.png',-1); q=cv2.matchTemplate(P,cut[200:400,300:600,:3],cv2.TM_CCOEFF_NORMED); _,_,_,(px,py)=cv2.minMaxLoc(q); px-=300; py-=200; full=np.zeros(P.shape[:2],np.uint8); full[py:py+cut.shape[0],px:px+cut.shape[1]]=cut[...,3]; face=cv2.warpAffine(full,M,(W,H)).astype(np.float32)/255
 pt=lambda L:np.array([(x*1.35*k+OX,y*1.35*k+OY) for x,y in L],np.int32); B=np.zeros((H,W),np.float32); cv2.fillPoly(B,[pt(((560,-20),(560,330),(385,500),(470,478),(560,500),(620,478),(700,470),(770,500),(812,575),(830,612),(905,640),(960,820),(1700,820),(1700,-20)))],1.); B=cv2.GaussianBlur(B,(0,0),9)*(1-face)
 def fx(f,w,x,y,flip=0,g=1.): a=cv2.imread(S+'../jj/'+f); a=a[:,::-1] if flip else a; h=int(a.shape[0]*w/a.shape[1]); a=cv2.resize(a,(w,h),interpolation=cv2.INTER_CUBIC).astype(np.float32)*g; u,v=np.arange(w),np.arange(h); a*=(np.clip(np.minimum(u,w-1-u)/(w*.16),0,1)[None,:]*np.clip(np.minimum(v,h-1-v)/(h*.10),0,1)[:,None])[...,None]; return cv2.warpAffine(a,np.float32([[1,0,x],[0,1,y]]),(W,H))
 scr=lambda a,b:255-(255-a)*(255-np.clip(b,0,255))/255
-def sat(a,v): g=a.mean(2,keepdims=True); return np.clip(g+(a-g)*v,0,255)
-bg=sat(fx('48288_62.png',2900,60,-330),1.35)*np.array([.55,.78,1.08],np.float32); bg=bg*np.clip(1.25-np.hypot((xx-1480)/1150,(yy-420)/850)*.75,.1,1)[...,None]; bg=255*(bg/255)**1.7*.95
-# the shirt: a silhouette, folds as a height map, light from the normals, then a burnt, glowing edge
-def spl(P_): # smooth closed outline through the points
-    P_=np.array(P_,float); n=len(P_); out_=[]
-    for i in range(n):
-        a,b,c,d=P_[i-1],P_[i],P_[(i+1)%n],P_[(i+2)%n]
-        for t in np.linspace(0,1,10,endpoint=False): out_.append(.5*((2*b)+(-a+c)*t+(2*a-5*b+4*c-d)*t*t+(-a+3*b-3*c+d)*t**3))
-    return np.array(out_)
-half=[(0,-392),(70,-400),(128,-430),(240,-392),(330,-340),(392,-240),(452,-110),(470,-60),(400,-20),(330,12),(296,-60),(284,-110),(282,60),(292,260),(300,430),(296,470),(150,486),(0,490)]; out_=half+[(-x,y) for x,y in half[::-1][1:-1]]
-an=-.075; R_=np.array([[math.cos(an),math.sin(an)],[-math.sin(an),math.cos(an)]]); SX,SY,SK=1478,355,.80; wp=spl(out_)@R_*SK+(SX,SY); m=np.zeros((H,W),np.float32); cv2.fillPoly(m,[(wp*16).astype(np.int32)],1.,cv2.LINE_AA,4)
-lx=((xx-SX)*math.cos(an)+(yy-SY)*math.sin(an)*1)/SK; ly=(-(xx-SX)*math.sin(an)+(yy-SY)*math.cos(an))/SK
-hm=np.zeros((H,W),np.float32); w1=fbm(); w2=fbm()
-for cx,sl,am,f in ((-210,.25,26,26),(-120,-.10,20,30),(30,.06,24,34),(150,-.18,26,28),(235,.12,22,24)): hm+=am*np.exp(-((lx-cx-sl*ly-60*(w1-.5))/f)**2)*np.clip((ly+330)/420,0,1)
-for sg in (-1,1): hm+=18*np.sin((lx*sg*.9+ly*.55+70*w2)/24)*np.clip((lx*sg-180)/110,0,1)*np.clip((60-ly)/200,0,1); hm+=14*np.sin((ly+lx*sg*.5+50*w1)/21)*np.exp(-((lx*sg-235)/70)**2-((ly+150)/120)**2)
-ds=cv2.distanceTransform((m>.5).astype(np.uint8),2,5); hm=cv2.GaussianBlur(hm*1.5+26*(1-np.exp(-ds/34)),(0,0),2.2); gx,gy=np.gradient(hm,axis=1),np.gradient(hm,axis=0); nz=1/np.sqrt(1+(gx*1.5)**2+(gy*1.5)**2); nx,ny=-gx*1.5*nz,-gy*1.5*nz
-key=np.clip(nx*-.55+ny*-.45+nz*.70,0,1); back=np.clip(nx*.75+ny*.35+nz*.12,0,1); weave=1+.05*np.sin(lx*2.1)*np.sin(ly*2.1); col=np.zeros((H,W,3),np.float32)+np.array([26,18,196],np.float32)
-L1=np.zeros((H,W,3),np.uint8); text(L1,'10',960,300,500,'head','#ffffff',1,'c'); ys_,xs_=np.where(L1[...,0]>128); cx_,cy_=xs_.mean(),ys_.mean(); num=cv2.remap(L1[...,0],(lx+cx_+gx*7).astype(np.float32),((ly+90)+cy_+gy*7).astype(np.float32),cv2.INTER_LINEAR).astype(np.float32)[...,None]/255; col=col*(1-num)+np.array([236,240,246],np.float32)*num
-neck=np.exp(-(((lx)/118)**2+((ly+408)/26)**2)**2); cloth=col*(weave*(.10+1.25*key**1.5))[...,None]+col*(back**2)[...,None]*np.array([.25,.55,1.1],np.float32)*.9; cloth*=(1-.75*neck)[...,None]
-bn=fbm(); eat=np.clip((ds+150*(bn-.52)-22*np.clip((ly-120)/100,0,3)+70*(bn-.5)*np.clip((ly-120)/100,0,3))/10,0,1)*m; hole=np.clip((bn-.60-.0*ly)*30,0,1)*np.clip((ly-40)/120,0,1); eat*=1-hole; rim_=np.clip(cv2.GaussianBlur(eat,(0,0),5)-.0,0,1); edge=4*rim_*(1-rim_)*(m>.02)*(.12+.88*np.clip((ly+40)/260,0,1)); char=np.clip(cv2.GaussianBlur(eat,(0,0),22)*1.9-.85,0,1); cloth=np.clip(cloth*(.06+.94*char)[...,None],0,255)
-bg=bg*(1-.8*cv2.GaussianBlur(m,(0,0),45)[...,None]); bg=bg*(1-eat[...,None])+cloth*eat[...,None]; bg=scr(bg,(edge**1.5)[...,None]*np.array([40,150,255],np.float32)*1.1); bg=scr(bg,cv2.GaussianBlur(edge,(0,0),16)[...,None]*np.array([8,70,230],np.float32)*1.0)
-fl=cv2.imread(S+'../jj/45676_100.png')[0:330,400:800].astype(np.float32); fl=cv2.resize(fl,(620,560),interpolation=cv2.INTER_CUBIC); fl*=np.clip(np.minimum(np.arange(620),619-np.arange(620))/60,0,1)[None,:,None]*np.clip(np.arange(560)/60,0,1)[:,None,None]; bg=scr(bg,cv2.warpAffine(fl,np.float32([[1,0,1190],[0,1,330]]),(W,H))*1.1); mf=np.clip((yy-430)/330,0,1)[...,None]; warm=np.array([.50,.80,1.05],np.float32); bg=scr(bg,fx('52304_134.png',1900,420,290)*warm*mf*.75); bg=scr(bg,fx('52304_344.png',1700,560,300,1)*warm*np.clip((yy-560)/200,0,1)[...,None]*.9)
-bg=scr(bg,np.clip(fx('48299_193.png',2500,200,-60)-95,0,255)*1.5*(1-.8*cv2.GaussianBlur(m,(0,0),12))[...,None])
+# red glass smashing open, white and gold light behind it
+CX,CY=1400,330; dx,dy=xx-CX,yy-CY; rad=np.hypot(dx,dy); ang=np.arctan2(dy,dx); n1=fbm(); n2=fbm()
+ray=sum(a*np.cos(ang*f+p_) for f,a,p_ in ((9,.5,1.),(23,.35,2.),(41,.25,.3),(67,.2,4.)))*.5+.5; core=np.exp(-rad/210); halo=np.exp(-rad/620); L_=np.clip(core*1.5+halo*(.45+.85*ray)*(.75+.5*n1),0,2)
+bg=np.stack([255*np.clip(L_*1.0-.28,0,1),255*np.clip(L_*1.12-.10,0,1),255*np.clip(L_*1.35+.05,0,1)],-1).astype(np.float32)
+spokes=np.sort(np.linspace(0,2*np.pi,27,endpoint=False)+r.uniform(-.09,.09,27)); rings=[150,250,390,590,880,1350]; P2=lambda a,q:np.array([CX+math.cos(a)*q,CY+math.sin(a)*q])
+jit={(i_,k_):(spokes[i_]+r.uniform(-.05,.05),q*r.uniform(.84,1.16)) for i_ in range(27) for k_,q in enumerate(rings)}
+def shard(im,pts,shade,th,dark):
+    m=np.zeros((H,W),np.float32); cv2.fillPoly(m,[(pts*16).astype(np.int32)],1.,cv2.LINE_AA,4); c_=pts.mean(0); v=(np.array([CX,CY])-c_); v=v/(np.linalg.norm(v)+1e-6)
+    sh=np.zeros((H,W),np.float32); cv2.fillPoly(sh,[((pts-v*th*1.2+np.array([6,16]))*16).astype(np.int32)],1.,cv2.LINE_AA,4); im*=(1-.55*cv2.GaussianBlur(sh,(0,0),9)*(1-m))[...,None]
+    side=np.zeros((H,W),np.float32); cv2.fillPoly(side,[((pts+v*th)*16).astype(np.int32)],1.,cv2.LINE_AA,4); cv2.fillConvexPoly(side,cv2.convexHull((np.vstack([pts,pts+v*th])*16).astype(np.int32)),1.,cv2.LINE_AA,4); side*=1-m; im[:]=im*(1-side[...,None])+side[...,None]*np.array([120,205,255],np.float32)*(.72+.28*n2[...,None])
+    a_=r.uniform(0,6.28); g=((xx-c_[0])*math.cos(a_)+(yy-c_[1])*math.sin(a_))/(np.ptp(pts,0).max()+1); streak=np.exp(-((g-r.uniform(-.25,.25))/.07)**2)*.5+np.exp(-((g-r.uniform(-.3,.3))/.02)**2)*.35; lum_=shade*(1+.55*g)*(1+.25*(n1-.5)); col=np.stack([30*lum_,16*lum_,222*lum_],-1)+streak[...,None]*np.array([120,110,235],np.float32)*shade; near=np.exp(-rad/300)[...,None]; col=np.clip(col*(1-.35*near)+near*np.array([60,120,255],np.float32)*.8,0,255); al=m*(.93-.10*near[...,0]); im[:]=im*(1-al[...,None])+np.clip(col,0,255)*al[...,None]
+    e=np.zeros((H,W),np.float32); cv2.polylines(e,[(pts*16).astype(np.int32)],True,1.,3,cv2.LINE_AA,4); im[:]=255-(255-im)*(1-np.clip(e*.9*np.exp(-rad/900),0,1)[...,None]*np.array([.62,.85,1.],np.float32))
+for k_ in range(4,-1,-1):
+    for i_ in range(27):
+        i2=(i_+1)%27; q=[jit[i_,k_],jit[i2,k_],jit[i2,k_+1],jit[i_,k_+1]]; pts=np.array([P2(a,b) for a,b in q]); c_=pts.mean(0); d_=c_-np.array([CX,CY]); u_=d_/np.linalg.norm(d_); push=(95,62,34,16,7)[k_]*r.uniform(.5,1.5); f=(.72,.80,.90,.95,.975)[k_]; t_=r.normal(0,(.30,.16,.06,.02,.008)[k_]); rt=np.array([[math.cos(t_),math.sin(t_)],[-math.sin(t_),math.cos(t_)]]); pts=(pts-c_)@rt*f+c_+u_*push
+        if c_[0]<380 or c_[1]>1500: continue
+        shard(bg,pts.astype(np.float32),r.uniform(.55,1.08),(15,13,11,9,7)[k_],0)
+for _ in range(34): # loose splinters flying at the viewer
+    a=r.uniform(0,6.28); q=r.uniform(120,760); c_=P2(a,q); z=r.uniform(9,34)*(1+q/900); b=np.sort(r.uniform(0,6.28,3)); shard(bg,np.stack([c_[0]+np.cos(b)*z*1.5,c_[1]+np.sin(b)*z],-1).astype(np.float32),r.uniform(.7,1.2),5,0)
+bg=scr(bg,np.stack([255*np.exp(-rad/95)*.9,255*np.exp(-rad/120),255*np.exp(-rad/150)],-1)); bg=scr(bg,(halo*np.clip(ray-.35,0,1)*.55)[...,None]*np.array([120,205,255],np.float32)); bg=255*np.clip(bg/255,0,1)**np.array([1.75,1.75,1.3],np.float32)*(1-.35*np.clip(rad/1300,0,1))[...,None]; bg=scr(bg,np.clip(fx('48299_193.png',2500,200,-60)-110,0,255)*1.3)
 base=him.astype(np.float32)/255; lum=base.mean(2,keepdims=True); lit=255*base**.78*1.14; lit=lit+(lit-cv2.GaussianBlur(lit,(0,0),2.2))*.55+(lit-cv2.GaussianBlur(lit,(0,0),40))*.16; lit=np.clip(lit,0,255) # exposure, contrast and sharpness only: his face is not changed
-rl=np.clip(face-np.roll(cv2.GaussianBlur(face,(0,0),18),-22,1),0,1)[...,None]; lit=scr(lit,rl*np.array([20,105,255],np.float32)*1.05)
+rl=np.clip(face-np.roll(cv2.GaussianBlur(face,(0,0),18),-22,1),0,1)[...,None]; lit=scr(lit,rl*np.array([90,175,255],np.float32)*1.0)
 im=lit*(1-B[...,None])+bg*B[...,None]; im=scr(im,cv2.GaussianBlur(bg*B[...,None],(0,0),45)*.16); im=np.clip(im,0,255).astype(np.uint8)
 sp=fx('3463_154.png',620,700,-10)*1.3*np.clip((xx-900)/150,0,1)[...,None]; im=scr(im.astype(np.float32),sp).astype(np.uint8)
 glowtext(im,'WHY',1880,555,265,'#ffffff','r',24); glowtext(im,'MADRID?!',1880,775,265,'#ffe21f','r',24)
