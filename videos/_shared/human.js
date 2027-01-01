@@ -43,7 +43,7 @@ float folds(vec4 f){ float a=f.z, y=f.y; vec2 w=vec2(vn(vec3(y*2.6,a*6.,f.x*9.))
 float skinH(){ float px=length(fwidth(vRest)); float h=0.;
  h+=(vn(vRest*1500.)-.5)*.00006*smoothstep(.0007,.0002,px); h+=(fbm(vRest*420.)-.5)*.00016*smoothstep(.002,.0006,px);
 #ifdef FING
- if(vF.x>.5&&vF.x<5.5){ float a=vF.z; vec2 q=vec2(a*1.9,(vF.y-.55)*1.7); float rr=length(q*vec2(1.,.8)+.12*vec2(vn(vec3(q*4.,vF.x)),vn(vec3(q*4.,vF.x+7.)))); h+=sin(rr*78.)*.000035*smoothstep(.45,.85,vF.w)*smoothstep(-.1,.2,vF.y)*smoothstep(.00016,.00006,px); h+=vWr*folds(vF)*.0003; }
+ if(vF.x>.5&&vF.x<5.5){ float a=vF.z; vec2 q=vec2(a*1.9,(vF.y-.55)*1.7); float rr=length(q*vec2(1.,.8)+.12*vec2(vn(vec3(q*4.,vF.x)),vn(vec3(q*4.,vF.x+7.)))); h+=sin(rr*78.)*.000035*smoothstep(.45,.85,vF.w)*smoothstep(-.1,.2,vF.y)*smoothstep(.00016,.00006,px); h+=vWr*folds(vF)*.00055; }
 #endif
  h+=scarF()*.00022; return h*det; }
 vec3 bumped(vec3 n, vec3 p, float h){ vec3 dx=dFdx(p), dy=dFdy(p); float dhx=dFdx(h), dhy=dFdy(h); vec3 r1=cross(dy,n), r2=cross(n,dx); float d=dot(dx,r1); vec3 g=sign(d)*(dhx*r1+dhy*r2); return normalize(abs(d)*n-g); }`)
@@ -53,7 +53,7 @@ normal=bumped(normal,-vViewPosition,skinH());`)
 #include <color_fragment>
 { float b=fbm(vRest*70.); diffuseColor.rgb*=.93+.16*b; diffuseColor.r*=1.+.05*(vn(vRest*160.)-.5); diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.95,.62,.54),scarF()*.85);
 #ifdef FING
- if(vF.x>.5&&vF.x<5.5){ int i=int(vF.x+.5)-1; float tip=smoothstep(.15,.9,vF.y)*smoothstep(.35,.8,vF.w); diffuseColor.rgb*=mix(vec3(1.),vec3(1.08,.86,.8),tip*(1.-.75*vWr)); float f=folds(vF); diffuseColor.rgb=mix(diffuseColor.rgb,diffuseColor.rgb*mix(vec3(.72,.55,.5),vec3(1.16,1.13,1.12),smoothstep(.05,.6,f)),vWr*smoothstep(.5,.85,vF.w)*smoothstep(.05,.25,vF.y)*smoothstep(1.12,.9,vF.y)); }
+ if(vF.x>.5&&vF.x<5.5){ int i=int(vF.x+.5)-1; float tip=smoothstep(.15,.9,vF.y)*smoothstep(.35,.8,vF.w); diffuseColor.rgb*=mix(vec3(1.),vec3(1.08,.86,.8),tip*(1.-.75*vWr)); float f=folds(vF); diffuseColor.rgb=mix(diffuseColor.rgb,diffuseColor.rgb*mix(vec3(.84,.7,.65),vec3(1.12,1.1,1.09),smoothstep(.05,.6,f)),vWr*smoothstep(.5,.85,vF.w)*smoothstep(.05,.25,vF.y)*smoothstep(1.12,.9,vF.y)); }
 #endif
 }`)
       .replace('#include <roughnessmap_fragment>', `#include <roughnessmap_fragment>
@@ -78,7 +78,7 @@ export async function loadPerson(url, { tint, detail = 1, cloth } = {}) {
   const sk = parts.skin, hasF = !!sk.geometry.attributes._finger; sk.material = skinMaterial(sk.material.map, { tint, detail, fingers: hasF });
   if (sk.material.map) sk.material.map.anisotropy = 8;
   if (parts.eyes) { const e = parts.eyes.material; parts.eyes.material = new THREE.MeshPhysicalMaterial({ map: e.map, alphaTest: .3, roughness: .06, clearcoat: 1, clearcoatRoughness: .03, envMapIntensity: 1.4 }); }
-  for (const k of ['hair', 'eyebrows', 'eyelashes']) if (parts[k]) { const m = parts[k].material; m.alphaTest = k === 'hair' ? .42 : .3; m.side = THREE.DoubleSide; m.roughness = .55; if (k !== 'hair') m.color.set('#6b4a38'); }
+  for (const k of ['hair', 'eyebrows', 'eyelashes']) if (parts[k]) { const m = parts[k].material; m.alphaTest = k === 'hair' ? .42 : k === 'eyebrows' ? .4 : .3; m.side = THREE.DoubleSide; m.roughness = .55; if (k !== 'hair') m.color.set('#6b4a38'); }
   if (cloth) cloth(parts.outfit?.material);
   const H = {}; // resting hand frames
   for (const s of ['L', 'R']) { const up = at('finger3-1.' + s).clone().sub(at('wrist.' + s)).normalize(), sd = at('finger5-1.' + s).clone().sub(at('finger2-1.' + s)), palm = up.clone().cross(sd).normalize().multiplyScalar(s === 'R' ? 1 : -1); H[s] = { up, palm }; }

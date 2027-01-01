@@ -55,4 +55,4 @@ So months later, you're back at the sink. Staring at one smooth finger. Waiting 
 Pages were read through search results, because the build machine cannot open most news and health sites.
 
 ## Assets
-The people are built from the MakeHuman community's public-domain (CC0) body data. Everything else is made from code. Music and sound effects are synthesised.
+The people are built from the MakeHuman community's public-domain (CC0) body data. The room materials, plants, props and light come from Poly Haven (CC0, no credit needed). Everything else is made from code. Music and sound effects are synthesised.

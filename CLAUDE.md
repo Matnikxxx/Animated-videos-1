@@ -62,6 +62,8 @@ Reference frames from the user's examples are in `docs/style-refs/` (ex1: channe
 - Voice (user's choice, permanent, from the rocket video on): Kokoro "am_puck", the same voice as channel 3 (`"engine": "kokoro", "kokoro_voice": "am_puck", "kokoro_speed": 1.0` in script.json). Every channel now uses this voice.
 - Style: semi-realistic 3D CGI. Every shot is 3D: no still pictures or AI pictures, also not as backgrounds (the user disliked them in the heart video).
 - Captions: `tools/captions.py`, 1–3 words, white with yellow keywords.
+- **3D quality (the user called the first smooth-finger version low quality):** use real scanned materials, models and light from Poly Haven (CC0), soft shadows and ambient occlusion, as in `videos/smooth-finger/real.js`. No plain single-colour walls, boxy houses or ball-shaped trees.
+- Two render faults to look for: one over-bright pixel that the glow pass turns into a white ball (clamp the picture before the glow), and see-through sprites such as steam that the ambient-occlusion pass draws as dark blocks (set `isPoints = true` on them).
 - Also: labels, badges and a gauge.
 - **Two types.** The normal "how it works" explainer, and the **story educational** video, made when the user says "create a story educational vid for channel 1". Both follow the Shorts rules above.
 - **Story educational type** (the user's examples are Zack D. Films Shorts; make our own look, do not copy theirs):
