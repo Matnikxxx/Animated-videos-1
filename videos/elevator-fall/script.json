@@ -1,0 +1,91 @@
+{
+ "engine": "kokoro",
+ "kokoro_voice": "am_puck",
+ "kokoro_speed": 1.0,
+ "lines": [
+  {
+   "id": 0,
+   "text": "Seventy-five floors up, every cable on your elevator just snapped.",
+   "gap": 0.25
+  },
+  {
+   "id": 1,
+   "text": "That shouldn't kill you. It shouldn't even drop you.",
+   "gap": 0.25
+  },
+  {
+   "id": 2,
+   "text": "Under your feet, there are steel jaws. Fall too fast, and one thin rope makes them bite the rails. You stop.",
+   "gap": 0.3
+  },
+  {
+   "id": 3,
+   "text": "But this is nineteen forty-five. You run an elevator in the Empire State Building.",
+   "gap": 0.2
+  },
+  {
+   "id": 4,
+   "text": "And that morning, a bomber got lost in the fog.",
+   "gap": 0.35
+  },
+  {
+   "id": 5,
+   "text": "Its engine tore into the elevator shaft. It wrecked your cables. And it cut that one thin rope.",
+   "gap": 0.25
+  },
+  {
+   "id": 6,
+   "text": "So the jaws never bite.",
+   "gap": 0.3
+  },
+  {
+   "id": 7,
+   "text": "Your feet leave the floor. A thousand feet. Straight down.",
+   "gap": 1.5
+  },
+  {
+   "id": 8,
+   "text": "Broken back. Broken neck. And somehow, still breathing.",
+   "gap": 0.3
+  },
+  {
+   "id": 9,
+   "text": "How? The shaft was so tight, the air below you got trapped. It pushed back.",
+   "gap": 0.25
+  },
+  {
+   "id": 10,
+   "text": "But look under the elevator. Your cables got there first. A thousand feet of steel, piled up like a giant spring.",
+   "gap": 0.3
+  },
+  {
+   "id": 11,
+   "text": "The thing that dropped you is the thing that caught you.",
+   "gap": 0.3
+  },
+  {
+   "id": 12,
+   "text": "Months later, you came back to that building. And you took the elevator.",
+   "gap": 0.2
+  }
+ ],
+ "highlight": [
+  "snapped",
+  "jaws",
+  "rope",
+  "stop",
+  "bomber",
+  "fog",
+  "engine",
+  "cut",
+  "never",
+  "thousand",
+  "breathing",
+  "air",
+  "cables",
+  "spring",
+  "dropped",
+  "caught",
+  "elevator"
+ ]
+}
