@@ -1,0 +1,77 @@
+{
+ "engine": "kokoro",
+ "kokoro_voice": "am_puck",
+ "kokoro_speed": 1.0,
+ "lines": [
+  {
+   "id": 0,
+   "text": "This goalkeeper is hurt. So his own teammate has to leave the pitch.",
+   "gap": 0.18
+  },
+  {
+   "id": 1,
+   "text": "That's a real rule in England now. And it's there because of one sneaky trick.",
+   "gap": 0.18
+  },
+  {
+   "id": 2,
+   "text": "See, football has no timeouts. The manager can't just stop the game to talk to his team.",
+   "gap": 0.18
+  },
+  {
+   "id": 3,
+   "text": "Unless his goalkeeper sits down.",
+   "gap": 0.18
+  },
+  {
+   "id": 4,
+   "text": "Because without a keeper, everybody has to wait.",
+   "gap": 0.18
+  },
+  {
+   "id": 5,
+   "text": "Last season. Manchester City are two nil up on Leeds. Leeds change shape, they score, and now they want another.",
+   "gap": 0.18
+  },
+  {
+   "id": 6,
+   "text": "And then, Donnarumma goes down.",
+   "gap": 0.18
+  },
+  {
+   "id": 7,
+   "text": "The physio runs on. And where do the City players go? Straight over to Pep Guardiola.",
+   "gap": 0.18
+  },
+  {
+   "id": 8,
+   "text": "A full team talk, in the middle of a match.",
+   "gap": 0.18
+  },
+  {
+   "id": 9,
+   "text": "City won it in stoppage time. The Leeds manager said, everyone knows why he went down. Guardiola said the injury was real.",
+   "gap": 0.18
+  },
+  {
+   "id": 10,
+   "text": "Either way, England had seen enough. So now, if your keeper goes down, and nobody fouled him, you pick a teammate. And he's off for a minute.",
+   "gap": 0.18
+  },
+  {
+   "id": 11,
+   "text": "You get ten seconds to choose. Too slow? They take your captain.",
+   "gap": 0.18
+  },
+  {
+   "id": 12,
+   "text": "So that free team talk now costs you a man.",
+   "gap": 0.18
+  },
+  {
+   "id": 13,
+   "text": "Okay. Your keeper's down. The clock's running. Who are you sending off?",
+   "gap": 0.18
+  }
+ ]
+}

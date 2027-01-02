@@ -1,0 +1,7 @@
+import * as THREE from 'three';
+import { V, M, env, draw, look, spot, light, canvas } from './kit.js';
+import { nozzle, TIP, HOLE, THROAT } from './nozzle.js';
+import { tank } from './tank.js';
+const TK = tank(); const s = new THREE.Scene(); s.environment = env('poly_haven_studio'); s.environmentIntensity = .7; s.background = new THREE.Color('#5fb6c9'); const A = nozzle(), B = nozzle({ cut: 1 }); s.add(A.g, B.g, TK.g); spot(s, '#fff0dc', 5200, .5, V(-20, 50, 60), V(0, 0, 0), .6, 300);
+window.renderAt = t => { A.g.visible = t < 1; B.g.visible = t >= 1; const st = [{ squeeze: 1 }, { squeeze: 1, flow: 1, air: 1, t: 1.3 }, { squeeze: 1, flow: 1, air: 1, t: 1.3 }, { squeeze: 1, flow: 0, air: 0, suck: 1, trip: 1, t: 1 }, { squeeze: 1, flow: 1, air: 1, t: 1.3 }, { squeeze: 1, flow: 1, air: 1, t: 1.3 }, { squeeze: 1, t: 1 }][Math.floor(t)]; (t < 1 ? A : B).set(st); const k = Math.floor(t * 10) % 10;
+  if (t < .05) look(V(10, 12, 78), V(1, -2, 0), 45); else if (t < 1) look(V(45, -10, 16), V(24, -5, 0), 45); else if (t < 2) look(V(0, 3, 82), V(0, -1, 0), 45); else if (t < 3) look(V(6, 4, 16), V(5, 3.2, 0), 45); else if (t < 4) look(V(0, 4, 24), V(0, 2.5, 0), 45); else if (t < 5) look(V(24, -4, 16), V(24, -5, 0), 45); else if (t < 6) look(V(60, -20, 150), V(62, -28, 0), 45); else look(V(30, -5, 30), V(30, -8, 0), 45); TK.g.visible = t >= 1; TK.set(t < 6 ? { k: .3, t: 1 } : { k: 1, t: 1, on: 0, bubbles: 1 }); draw(s, { a: false }); }; window.ready = true;
