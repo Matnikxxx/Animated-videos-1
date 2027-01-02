@@ -1,0 +1,72 @@
+{
+ "engine": "kokoro",
+ "kokoro_voice": "am_puck",
+ "kokoro_speed": 1.0,
+ "lines": [
+  {
+   "id": 0,
+   "text": "This goalkeeper picks up the ball. And he gets a red card for it.",
+   "gap": 0.25
+  },
+  {
+   "id": 1,
+   "text": "No shot. No foul. Nobody fell over.",
+   "gap": 0.3
+  },
+  {
+   "id": 2,
+   "text": "Ibrox, Scotland. Ten minutes in. Dundee clear a corner, and the ball hits the referee.",
+   "gap": 0.25
+  },
+  {
+   "id": 3,
+   "text": "When that happens, he has to stop the game, and drop the ball.",
+   "gap": 0.25
+  },
+  {
+   "id": 4,
+   "text": "And he drops it here. Just outside the box.",
+   "gap": 0.25
+  },
+  {
+   "id": 5,
+   "text": "Owen Goodman thinks it's a free kick. So he picks it up.",
+   "gap": 0.25
+  },
+  {
+   "id": 6,
+   "text": "But it's not a free kick. The moment that ball touched the grass, the game was on.",
+   "gap": 0.25
+  },
+  {
+   "id": 7,
+   "text": "So now he's a keeper, outside his box, with a live ball in his hands.",
+   "gap": 0.25
+  },
+  {
+   "id": 8,
+   "text": "And there's a striker right in front of him, and an empty goal behind. So it's not a yellow. It's red.",
+   "gap": 0.35
+  },
+  {
+   "id": 9,
+   "text": "Ten men for eighty minutes. Rangers win three nil.",
+   "gap": 0.25
+  },
+  {
+   "id": 10,
+   "text": "And here's the silly part. One step back, inside the box, and he's allowed to pick it up.",
+   "gap": 0.25
+  },
+  {
+   "id": 11,
+   "text": "So why was the ball outside? Because that's where it hit the referee.",
+   "gap": 0.4
+  },
+  {
+   "id": 12,
+   "text": "Dundee have appealed. So you decide. Red card? Or an honest mistake?",
+   "gap": 0.25
+  }
+ ]
+}

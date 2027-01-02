@@ -1,0 +1,77 @@
+{
+ "engine": "kokoro",
+ "kokoro_voice": "am_puck",
+ "kokoro_speed": 1.0,
+ "lines": [
+  {
+   "id": 0,
+   "text": "There's no computer in here. No sensor. No wire. And it still knows when your tank is full.",
+   "gap": 0.25
+  },
+  {
+   "id": 1,
+   "text": "So you lock the handle, and you look at your phone.",
+   "gap": 0.25
+  },
+  {
+   "id": 2,
+   "text": "Ten gallons a minute, pouring into a dark hole. And nobody is watching.",
+   "gap": 0.25
+  },
+  {
+   "id": 3,
+   "text": "Two seconds too long, and you're standing in gasoline.",
+   "gap": 0.3
+  },
+  {
+   "id": 4,
+   "text": "But look at the tip. There's a tiny hole.",
+   "gap": 0.25
+  },
+  {
+   "id": 5,
+   "text": "It's the end of a thin pipe. And the pipe runs all the way back, up into the handle.",
+   "gap": 0.25
+  },
+  {
+   "id": 6,
+   "text": "In there, the gas has to squeeze through a narrow gap. So it speeds up. And fast liquid pulls in air.",
+   "gap": 0.25
+  },
+  {
+   "id": 7,
+   "text": "So the whole time, this thing is breathing. Through that one little hole.",
+   "gap": 0.25
+  },
+  {
+   "id": 8,
+   "text": "Then your tank fills up. The gas climbs. And it covers the hole.",
+   "gap": 0.35
+  },
+  {
+   "id": 9,
+   "text": "Now it can't breathe.",
+   "gap": 0.45
+  },
+  {
+   "id": 10,
+   "text": "It sucks, and nothing comes. So it pulls on a rubber skin instead. The skin jumps. A pin slips. Click.",
+   "gap": 0.4
+  },
+  {
+   "id": 11,
+   "text": "That click isn't a computer. That's a machine choking.",
+   "gap": 0.25
+  },
+  {
+   "id": 12,
+   "text": "And when you squeeze it again, for that last little bit? You're holding its head under.",
+   "gap": 0.35
+  },
+  {
+   "id": 13,
+   "text": "So next time you hear the click, let it breathe. It did all that alone.",
+   "gap": 0.25
+  }
+ ]
+}

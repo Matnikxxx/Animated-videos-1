@@ -1,0 +1,177 @@
+{
+ "engine": "kokoro",
+ "kokoro_voice": "am_puck",
+ "kokoro_speed": 1.0,
+ "lines": [
+  {
+   "id": 0,
+   "text": "In this town, anything you bury comes back by morning. Bigger.",
+   "gap": 0.3
+  },
+  {
+   "id": 1,
+   "text": "And one night, my grandma buried the wrong thing.",
+   "gap": 0.3
+  },
+  {
+   "id": 2,
+   "text": "You see, our dentist buried a tooth. Now it's the bus stop.",
+   "gap": 0.25
+  },
+  {
+   "id": 3,
+   "text": "My cousin buried one french fry. We ate it for a month.",
+   "gap": 0.25
+  },
+  {
+   "id": 4,
+   "text": "You never know how big. So there's one rule. Never bury anything alive.",
+   "gap": 0.25
+  },
+  {
+   "id": 5,
+   "text": "But here's the weird part. One thing never came back. Grandma's tortoise.",
+   "gap": 0.25
+  },
+  {
+   "id": 6,
+   "text": "His name was Button. One November, when she was six, he went cold. He stopped moving. So she buried him, and cried all night.",
+   "gap": 0.25
+  },
+  {
+   "id": 7,
+   "text": "That same night, the river burst. Everybody ran up the nearest hill, in the dark. And they stayed. That's our town.",
+   "gap": 0.25
+  },
+  {
+   "id": 8,
+   "text": "Grandma always says, before that night, there was no hill. People say, you were six.",
+   "gap": 0.25
+  },
+  {
+   "id": 9,
+   "text": "So every evening, she takes a lettuce to the cave at the bottom. In case he's hungry. And I carry the basket.",
+   "gap": 0.25
+  },
+  {
+   "id": 10,
+   "text": "The kids at school call me Salad.",
+   "gap": 0.25
+  },
+  {
+   "id": 11,
+   "text": "I told her once, Button's gone. She said, then why is the cave warm?",
+   "gap": 0.35
+  },
+  {
+   "id": 12,
+   "text": "Then came Monday. Mister Ode buried his alarm clock, because he hated it.",
+   "gap": 0.25
+  },
+  {
+   "id": 13,
+   "text": "At seven, it came back. As big as a church. And it rang.",
+   "gap": 0.3
+  },
+  {
+   "id": 14,
+   "text": "Every window broke. And then the ground moved.",
+   "gap": 0.3
+  },
+  {
+   "id": 15,
+   "text": "The street split into perfect six-sided pieces. Houses slid. The whole hill was moving. Straight towards the cliff.",
+   "gap": 0.25
+  },
+  {
+   "id": 16,
+   "text": "The mayor tied it down with steel ropes. They snapped like spaghetti.",
+   "gap": 0.25
+  },
+  {
+   "id": 17,
+   "text": "Twenty diggers pushed back. It didn't even notice.",
+   "gap": 0.25
+  },
+  {
+   "id": 18,
+   "text": "Everybody ran. But Grandma was still in the cave.",
+   "gap": 0.25
+  },
+  {
+   "id": 19,
+   "text": "I found her with her ear on the wall. Listen, she said.",
+   "gap": 0.4
+  },
+  {
+   "id": 20,
+   "text": "Boom. Boom.",
+   "gap": 0.5
+  },
+  {
+   "id": 21,
+   "text": "That's not a cave.",
+   "gap": 0.5
+  },
+  {
+   "id": 22,
+   "text": "Tortoises don't die in November. They go to sleep.",
+   "gap": 0.25
+  },
+  {
+   "id": 23,
+   "text": "And he did come back. That very same night. Bigger.",
+   "gap": 0.25
+  },
+  {
+   "id": 24,
+   "text": "We never lived on a hill. We live on Button.",
+   "gap": 0.5
+  },
+  {
+   "id": 25,
+   "text": "Now he was awake. He hadn't eaten for seventy years. And he was walking off a cliff.",
+   "gap": 0.25
+  },
+  {
+   "id": 26,
+   "text": "I had one lettuce. For a tortoise as big as a town.",
+   "gap": 0.25
+  },
+  {
+   "id": 27,
+   "text": "So I ran ahead, to the edge. And I buried it.",
+   "gap": 0.25
+  },
+  {
+   "id": 28,
+   "text": "All night, he walked. A hundred steps to go. Then ten. Then one.",
+   "gap": 0.5
+  },
+  {
+   "id": 29,
+   "text": "And then the sun came up. So did the lettuce.",
+   "gap": 0.4
+  },
+  {
+   "id": 30,
+   "text": "He stopped. And he took a bite.",
+   "gap": 0.25
+  },
+  {
+   "id": 31,
+   "text": "Grandma put her hand on his nose. You're late, she said.",
+   "gap": 0.6
+  },
+  {
+   "id": 32,
+   "text": "Now we follow the summer. Some mornings, we wake up at the beach.",
+   "gap": 0.3
+  },
+  {
+   "id": 33,
+   "text": "And every November, he goes back to sleep. So we call him the Snooze Button.",
+   "gap": 0.25
+  }
+ ]
+}
